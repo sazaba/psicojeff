@@ -1,6 +1,7 @@
 import { MetadataRoute } from "next";
 import { prisma } from "@/lib/prisma";
 import { glossaryTerms } from "@/lib/seo/glossary";
+import { cityLandings, onlineCityOrder } from "@/lib/seo/onlineCityLandings";
 
 const baseUrl = "https://psicologojeffersonbastidas.com";
 
@@ -57,6 +58,12 @@ const pillarRoutes: MetadataRoute.Sitemap = [
   },
 ];
 
+const cityOnlineRoutes: MetadataRoute.Sitemap = onlineCityOrder.map((key) => ({
+  url: `${baseUrl}${cityLandings[key].path}`,
+  changeFrequency: "monthly",
+  priority: 0.85,
+}));
+
 const glossaryRoutes: MetadataRoute.Sitemap = [
   {
     url: `${baseUrl}/glosario`,
@@ -107,6 +114,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         priority: 1,
       },
       ...pillarRoutes,
+      ...cityOnlineRoutes,
       ...glossaryRoutes,
       ...trustRoutes,
       {
@@ -137,6 +145,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         priority: 1,
       },
       ...pillarRoutes,
+      ...cityOnlineRoutes,
       ...glossaryRoutes,
       ...trustRoutes,
       {

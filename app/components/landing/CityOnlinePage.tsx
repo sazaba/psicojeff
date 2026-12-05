@@ -5,7 +5,7 @@ import CityOnlineLandingClient from "./CityOnlineLandingClient";
 export function getCityOnlineMetadata(cityKey: CityKey) {
   const city = cityLandings[cityKey];
   return buildSeoMetadata({
-    title: `Psicólogo online en ${city.name} | Psicoterapia para adultos`,
+    title: `Psicólogo online en ${city.name}`,
     description: city.description,
     path: city.path,
   });

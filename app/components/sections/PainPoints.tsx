@@ -20,7 +20,7 @@ const painPoints = [
   {
     icon: Flame,
     title: "Estrés Laboral y Burnout",
-    desc: "Sobrecarga que no termina al salir del trabajo, agotamiento físico y emocional profundo y sensación de vivir en modo supervivencia.",
+    desc: "Sobrecarga que no termina al salir del trabajo, agotamiento físico y emocional profundo o síndrome de burnout que te mantiene en modo supervivencia.",
     href: "/estres-burnout-manizales",
   },
   {

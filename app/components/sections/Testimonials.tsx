@@ -59,12 +59,18 @@ interface TestimonialsProps {
 
 export default function Testimonials({ dbReviewCount = 88 }: TestimonialsProps) {
   return (
-    <section className="py-20 md:py-24 relative w-full overflow-hidden border-t border-stone-200/60 bg-transparent">
+    <section
+      className="py-20 md:py-24 relative w-full overflow-hidden border-t border-stone-200/60 bg-transparent"
+      aria-labelledby="testimonios-heading"
+    >
       <div className="max-w-7xl mx-auto px-6 relative z-10">
+        <h2 id="testimonios-heading" className="sr-only">
+          Reseñas de pacientes en Google
+        </h2>
         <div className="mb-14 flex flex-col items-center">
           <div className="bg-white/80 backdrop-blur-md border border-stone-200/80 p-8 md:p-9 rounded-3xl shadow-sm flex flex-col items-center text-center max-w-md w-full">
             <div className="mb-3 relative w-24 h-8">
-              <Image src={google} alt="Google Logo" fill className="object-contain" />
+              <Image src={google} alt="Google Logo" fill sizes="96px" className="object-contain" />
             </div>
 
             <div className="flex flex-col items-center gap-2 mb-5">

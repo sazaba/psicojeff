@@ -15,7 +15,9 @@ const siteUrl = "https://psicologojeffersonbastidas.com";
 const homeSocialImage = `${siteUrl}/Logo.webp`;
 
 export const metadata: Metadata = {
-  title: "Psicólogo en Manizales | Jefferson Bastidas",
+  title: {
+    absolute: "Psicólogo en Manizales | Jefferson Bastidas",
+  },
   description:
     "Psicólogo en Manizales y psicoterapia online para adultos en Colombia. Acompañamiento en ansiedad, estrés y regulación emocional con enfoque ACT y DBT.",
   alternates: {
@@ -49,7 +51,7 @@ export const metadata: Metadata = {
 const BlogCarousel = dynamic(() => import("@/app/components/sections/BlogCarousel"));
 const Testimonials = dynamic(() => import("@/app/components/sections/Testimonials"));
 const Location = dynamic(() => import("@/app/components/sections/Location"), {
-  loading: () => <div className="h-96 w-full bg-stone-50 animate-pulse rounded-3xl" />,
+  loading: () => <div className="min-h-[680px] w-full bg-stone-50 animate-pulse rounded-3xl" />,
 });
 
 export const revalidate = 86400;
@@ -114,10 +116,16 @@ export default async function Home() {
           addressRegion: "Caldas",
           addressCountry: "CO",
         },
-        areaServed: {
-          "@type": "City",
-          name: "Manizales",
-        },
+        areaServed: [
+          {
+            "@type": "City",
+            name: "Manizales",
+          },
+          {
+            "@type": "Country",
+            name: "Colombia",
+          },
+        ],
       },
     ],
   };
