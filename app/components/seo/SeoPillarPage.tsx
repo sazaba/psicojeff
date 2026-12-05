@@ -32,6 +32,7 @@ interface SeoPillarPageProps {
   areaServed?: string;
   areaServedType?: "Country" | "AdministrativeArea";
   heroImage?: { src: StaticImageData; alt: string };
+  showHeroOrbit?: boolean;
   showOnlineCities?: boolean;
 }
 
@@ -98,11 +99,12 @@ export default function SeoPillarPage({
   areaServed = "Manizales, Caldas, Colombia",
   areaServedType = "AdministrativeArea",
   heroImage,
+  showHeroOrbit,
   showOnlineCities = false,
 }: SeoPillarPageProps) {
   const pageUrl = `${SITE_URL}${canonicalPath}`;
   const personId = `${SITE_URL}/#person`;
-  const showHeroOrbit = canonicalPath === "/psicoterapia-online";
+  const renderHeroOrbit = showHeroOrbit ?? canonicalPath === "/psicoterapia-online";
   const glossaryLinks = (pillarGlossaryMap[canonicalPath] || [])
     .map((slug) => getGlossaryTerm(slug))
     .filter((value): value is NonNullable<typeof value> => Boolean(value));
@@ -231,7 +233,7 @@ export default function SeoPillarPage({
                       className="absolute inset-x-5 top-8 bottom-12 rounded-full bg-teal-100/50 blur-3xl"
                       aria-hidden="true"
                     />
-                    {showHeroOrbit && (
+                    {renderHeroOrbit && (
                       <div className={orbitStyles.orbitStage} aria-hidden="true">
                         <span className={orbitStyles.orbitAura} />
                         <span className={orbitStyles.orbitOuter}>
@@ -252,7 +254,7 @@ export default function SeoPillarPage({
                       sizes="(max-width: 1024px) 340px, 360px"
                     />
                   </div>
-                  {showHeroOrbit && (
+                  {renderHeroOrbit && (
                     <p className="relative z-10 mt-4 w-full px-4 text-center font-serif text-lg font-semibold italic leading-relaxed text-teal-800 md:text-xl">
                       Impactar vidas a través del bienestar mental con significado y propósito
                     </p>
