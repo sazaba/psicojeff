@@ -22,12 +22,18 @@ export default function SobreJeffersonBastidasPage() {
       lead="Psicólogo egresado de la Universidad de Manizales, con 21 años de experiencia laboral específica y continua y formación complementaria en salud ocupacional, psicología clínica basada en la evidencia y terapias de tercera generación. Ofrece atención presencial en Manizales y psicoterapia online para adultos en Colombia."
       canonicalPath="/sobre-jefferson-bastidas"
       schemaType="ProfilePage"
-      highlights={["21 años de experiencia laboral específica y continua", "Universidad de Manizales", "Especialista en Salud Ocupacional", "ACT y DBT"]}
+      highlights={[
+        "Tarjeta Profesional N.° 143530 · Colegio Colombiano de Psicólogos",
+        "21 años de experiencia laboral específica y continua",
+        "Universidad de Manizales",
+        "Especialista en Salud Ocupacional",
+        "ACT y DBT",
+      ]}
       sections={[
         {
           heading: "Formación y trayectoria",
           paragraphs: [
-            "Jefferson Bastidas es psicólogo egresado de la Universidad de Manizales. Su trayectoria profesional combina experiencia clínica y una mirada del bienestar que también considera el contexto laboral y social de cada persona.",
+            "Jefferson Bastidas es psicólogo egresado de la Universidad de Manizales, con Tarjeta Profesional N.° 143530 del Colegio Colombiano de Psicólogos. Su trayectoria profesional combina experiencia clínica y una mirada del bienestar que también considera el contexto laboral y social de cada persona.",
             "Es Especialista en Salud Ocupacional de la Universidad Libre y ha complementado su formación con estudios en psicología clínica basada en la evidencia, terapias complementarias y terapias contextuales de tercera generación.",
           ],
           bullets: [

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { BadgeCheck } from "lucide-react";
 import profesionalpsicojeff from "@/app/assets/profesionalpsicojeff.webp";
 import ProfessionalCredentialsClient, {
   type CredentialItem,
@@ -58,10 +59,16 @@ export default function ProfessionalProfile() {
           <h2 className="text-4xl md:text-5xl font-serif text-stone-800 mb-2">
             Jefferson Bastidas Mejía
           </h2>
-          <p className="text-lg md:text-xl text-stone-500 font-sans font-light mb-8 flex items-center gap-2">
+          <p className="text-lg md:text-xl text-stone-500 font-sans font-light mb-4 flex items-center gap-2">
             <span className="w-8 h-px bg-teal-500 inline-block" aria-hidden="true" />
             Psicólogo & Especialista en Salud Ocupacional
           </p>
+          <div className="inline-flex items-center gap-2.5 px-3.5 py-2 rounded-xl bg-stone-50 border border-stone-200/80 text-stone-700 text-xs md:text-sm mb-8">
+            <BadgeCheck className="w-4 h-4 text-teal-700 flex-shrink-0" aria-hidden="true" />
+            <span>
+              Tarjeta Profesional <strong className="font-semibold text-stone-800">N.° 143530</strong> · Colegio Colombiano de Psicólogos
+            </span>
+          </div>
 
           <div className="prose prose-stone text-stone-600 mb-10 leading-relaxed text-sm md:text-base">
             <p className="mb-4">
