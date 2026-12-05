@@ -21,27 +21,24 @@
 
 .orbitAura {
   width: 75%;
-  background: radial-gradient(circle, rgba(153, 246, 228, 0.32), rgba(153, 246, 228, 0) 72%);
+  background: radial-gradient(circle, rgba(153, 246, 228, 0.28), rgba(153, 246, 228, 0) 72%);
   filter: blur(18px);
-  animation: heroOrbitBreathe 9s ease-in-out infinite;
 }
 
 .orbitOuter,
 .orbitInner {
   position: relative;
-  border: 1px solid rgba(20, 184, 166, 0.28);
+  border: 1px solid rgba(20, 184, 166, 0.24);
   transform-origin: center;
 }
 
 .orbitOuter {
   width: min(111%, 570px);
-  animation: heroOrbitClockwise 36s linear infinite;
 }
 
 .orbitInner {
   width: min(87%, 450px);
-  border-color: rgba(45, 212, 191, 0.36);
-  animation: heroOrbitCounterclockwise 27s linear infinite;
+  border-color: rgba(45, 212, 191, 0.32);
 }
 
 .orbitDotOuter,

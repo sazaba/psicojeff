@@ -1,150 +1,154 @@
-"use client";
+import { Compass, Gem, Sparkles, Target, Waves, Wind } from "lucide-react";
 
-import React, { useRef } from "react";
-import { motion, useScroll, useTransform } from "framer-motion";
-import { Target, Gem, Clock, Sparkles, Zap } from "lucide-react";
-
-// --- DATOS DE LA PROPUESTA DE VALOR ---
-const features = [
+const approachPillars = [
   {
-    id: 1,
-    icon: <Target className="w-8 h-8 text-teal-400" />,
+    icon: Target,
     title: "Psicología de Precisión",
-    subtitle: 'Del "¿Por qué?" al "¿Cómo?"',
-    text: "Comprender tu historia no basta para transformarla. Mientras otros se pierden en interpretaciones filosóficas del pasado, yo te entrego herramientas de cambio. Menos discurso teórico, más estrategia para destrabar tu presente.",
-    gradient: "from-teal-900/40 to-stone-900"
+    subtitle: 'Del "¿por qué?" al "¿cómo?"',
+    text: "Comprender tu historia es un punto de partida, pero no basta. Trabajamos con estrategias concretas para destrabar patrones actuales y actuar con claridad.",
+    accent: "text-teal-400",
   },
   {
-    id: 2,
-    icon: <Gem className="w-8 h-8 text-purple-400" />,
-    title: "Modelo Boutique",
-    subtitle: "Psicoterapia artesanal, no masiva.",
-    text: "Atiendo un máximo de 4 pacientes por día. Esto no es una fábrica de citas; es un espacio de alta dedicación. Garantizo estar completamente presente, sin el desgaste del sistema tradicional.",
-    gradient: "from-purple-900/40 to-stone-900"
+    icon: Gem,
+    title: "Atención Personalizada",
+    subtitle: "Máximo 4 consultantes al día",
+    text: "Un espacio de dedicación real, lejos del ritmo acelerado de las consultas masivas, para profundizar con calma en lo que estás viviendo.",
+    accent: "text-cyan-300",
   },
   {
-    id: 3,
-    icon: <Clock className="w-8 h-8 text-amber-400" />,
-    title: "Tiempo Real",
-    subtitle: "Sesiones de 60 a 90 minutos.",
-    text: "Aquí no hay prisas. No trabajo con sesiones 'exprés'. Cada encuentro tiene el tiempo necesario para generar una inmersión profunda y un avance verdadero.",
-    gradient: "from-amber-900/40 to-stone-900"
-  },
-  {
-    id: 4,
-    icon: <Sparkles className="w-8 h-8 text-cyan-400" />,
+    icon: Sparkles,
     title: "Síntesis Integral",
-    subtitle: "Ciencia + Valores + Espiritualidad",
-    text: "Fusiono la evidencia científica de las Terapias de Tercera Generación (ACT & DBT) con una visión humanista y espiritual. No vienes solo a ser escuchado; vienes a ser entrenado.",
-    gradient: "from-cyan-900/40 to-stone-900"
-  }
-];
+    subtitle: "Ciencia, valores y propósito",
+    text: "Integración de terapias contextuales de tercera generación (ACT y DBT) con una mirada humana orientada a lo que realmente importa para ti.",
+    accent: "text-emerald-300",
+  },
+] as const;
+
+const calmPillars = [
+  {
+    icon: Compass,
+    title: "Enfocarte",
+    subtitle: "Claridad y valores",
+    description:
+      "Dejar atrás el ruido mental para reconocer tu norte y avanzar en coherencia con tus valores.",
+  },
+  {
+    icon: Waves,
+    title: "Centrarte",
+    subtitle: "Presencia y gestión",
+    description:
+      "Desarrollar herramientas para regular emociones y pensamientos difíciles sin quedar atrapado en la reactividad.",
+  },
+  {
+    icon: Wind,
+    title: "Tranquilizarte",
+    subtitle: "Estabilidad y confianza",
+    description:
+      "Recuperar una serenidad práctica que te permita decidir y actuar desde la calma, no desde la urgencia.",
+  },
+] as const;
 
 export default function ValueProposition() {
-  const containerRef = useRef<HTMLDivElement>(null);
-  const { scrollYProgress } = useScroll({
-    target: containerRef,
-    offset: ["start start", "end end"]
-  });
-
   return (
-    <section 
-        ref={containerRef} 
-        // CAMBIO: Se ajustó el padding en desktop de md:py-2 a md:py-32
-        className="relative bg-stone-950 text-stone-200 py-24 md:py-32 overflow-hidden"
-    >
-      
-      {/* Fondo Animado "Nebula" */}
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-teal-900/20 via-stone-950 to-stone-950 pointer-events-none" />
-      <motion.div 
-         animate={{ opacity: [0.3, 0.6, 0.3], scale: [1, 1.2, 1] }}
-         transition={{ duration: 10, repeat: Infinity, ease: "easeInOut" }}
-         className="absolute top-1/4 left-1/4 w-[500px] h-[500px] bg-teal-500/5 rounded-full blur-[100px] pointer-events-none"
+    <section className="relative bg-stone-950 text-stone-200 py-20 md:py-28 px-6 overflow-hidden">
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(13,148,136,0.16),transparent_48%)] pointer-events-none"
       />
 
-      <div className="max-w-6xl mx-auto px-6 md:flex md:gap-16 md:min-h-[250vh]"> 
-        
-        {/* --- COLUMNA IZQUIERDA (STICKY) --- */}
-        <div className="md:w-5/12 md:h-screen md:sticky md:top-0 flex flex-col justify-center py-12 md:py-0 z-10">
-            
-            <motion.div
-                initial={{ opacity: 0, x: -50 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.8 }}
-            >
-                <div className="flex items-center gap-3 mb-6">
-                    <span className="h-[1px] w-12 bg-teal-500"></span>
-                    <span className="text-teal-400 font-bold tracking-[0.2em] text-xs uppercase">
-                        Diferenciación
-                    </span>
-                </div>
+      <div className="max-w-7xl mx-auto relative z-10">
+        <div className="max-w-3xl">
+          <div className="flex items-center gap-3 mb-5">
+            <span className="h-px w-10 bg-teal-500" aria-hidden="true" />
+            <span className="text-teal-400 font-bold tracking-[0.2em] text-xs uppercase">
+              Enfoque y proceso
+            </span>
+          </div>
 
-                <h2 className="text-4xl md:text-5xl lg:text-6xl font-serif text-white leading-tight mb-8">
-                    No te ofrezco una <span className="text-stone-500 line-through decoration-teal-500/50">consulta psicológica</span>.
-                    <br />
-                    Te ofrezco una <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-200 to-cyan-400">inmersión en tu salud mental</span>.
-                </h2>
+          <h2 className="text-3xl md:text-5xl font-serif text-white leading-tight mb-5">
+            Más que alivio momentáneo: herramientas claras para tu vida cotidiana
+          </h2>
 
-                <p className="text-lg md:text-xl text-stone-400 max-w-md leading-relaxed mb-8">
-                    En mis 21 años de experiencia laboral específica y continua he confirmado algo importante: entender tu historia es solo una parte del proceso. También necesitamos explorar estrategias que tengan sentido en tu vida cotidiana.
-                </p>
-
-                {/* Badge Disruptivo */}
-                <div className="inline-flex items-center gap-3 px-5 py-3 rounded-full bg-white/5 border border-white/10 backdrop-blur-md">
-                    <Zap className="text-yellow-400 fill-yellow-400" size={20} />
-                    <span className="text-sm font-bold text-white tracking-wide">
-                        Entrenamiento, no solo escucha.
-                    </span>
-                </div>
-            </motion.div>
+          <p className="text-base md:text-lg text-stone-400 leading-relaxed max-w-2xl">
+            No vienes solo a ser escuchado; vienes a entrenar estrategias prácticas y sostenibles que te permitan avanzar con calma y dirección.
+          </p>
         </div>
 
-        {/* --- COLUMNA DERECHA (SCROLLABLE CARDS) --- */}
-        <div className="md:w-7/12 flex flex-col justify-center gap-6 md:gap-32 py-12 md:py-32">
-            
-            {features.map((item, index) => (
-                <Card key={item.id} item={item} index={index} />
-            ))}
+        {/* Cómo trabajamos */}
+        <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
+          {approachPillars.map((item) => {
+            const Icon = item.icon;
+            return (
+              <article
+                key={item.title}
+                className="p-7 rounded-3xl bg-stone-900/75 border border-white/10 hover:border-teal-500/30 transition-colors"
+              >
+                <div className="mb-5 inline-flex p-3 rounded-2xl bg-white/5 border border-white/10">
+                  <Icon className={`w-6 h-6 ${item.accent}`} aria-hidden="true" />
+                </div>
+                <h3 className="text-xl md:text-2xl font-serif text-white mb-1.5">
+                  {item.title}
+                </h3>
+                <p className="text-teal-400 font-semibold text-xs uppercase tracking-wider mb-4">
+                  {item.subtitle}
+                </p>
+                <p className="text-stone-400 leading-relaxed text-sm md:text-base">
+                  {item.text}
+                </p>
+              </article>
+            );
+          })}
+        </div>
 
+        {/* Calma Vitalizada */}
+        <div
+          id="proceso"
+          className="mt-12 pt-10 border-t border-white/10"
+        >
+          <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-3 mb-7">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-teal-400">
+                Calma Vitalizada
+              </p>
+              <h3 className="mt-1.5 text-2xl md:text-3xl font-serif text-white">
+                Tres ejes que trabajamos en cada proceso
+              </h3>
+            </div>
+            <p className="text-sm text-stone-400 max-w-md">
+              Arquitectura interna para pasar de la sobrecarga a una vida más enfocada, centrada y tranquila.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+            {calmPillars.map((pillar) => {
+              const Icon = pillar.icon;
+              return (
+                <div
+                  key={pillar.title}
+                  className="rounded-2xl bg-white/[0.03] border border-white/10 p-6"
+                >
+                  <div className="flex items-center gap-3 mb-3">
+                    <span className="p-2 rounded-xl bg-teal-500/10 text-teal-300">
+                      <Icon className="w-5 h-5" aria-hidden="true" />
+                    </span>
+                    <div>
+                      <h4 className="font-serif text-xl text-white leading-tight">
+                        {pillar.title}
+                      </h4>
+                      <p className="text-[11px] font-bold uppercase tracking-wider text-stone-400">
+                        {pillar.subtitle}
+                      </p>
+                    </div>
+                  </div>
+                  <p className="text-sm text-stone-300 leading-relaxed">
+                    {pillar.description}
+                  </p>
+                </div>
+              );
+            })}
+          </div>
         </div>
       </div>
     </section>
   );
-}
-
-// --- SUBCOMPONENTE CARD (Para aislar animaciones) ---
-function Card({ item, index }: { item: any, index: number }) {
-    return (
-        <motion.div
-            initial={{ opacity: 0, y: 50, scale: 0.9 }}
-            whileInView={{ opacity: 1, y: 0, scale: 1 }}
-            viewport={{ once: true, margin: "-10%" }} 
-            transition={{ duration: 0.6, delay: 0.1 }}
-            className="group relative"
-        >
-            <div className={`absolute -inset-1 rounded-3xl bg-gradient-to-r ${item.gradient} opacity-0 group-hover:opacity-100 blur-xl transition-opacity duration-700`} />
-            
-            <div className="relative p-8 md:p-10 rounded-3xl bg-stone-900/80 backdrop-blur-xl border border-white/10 hover:border-teal-500/30 transition-colors duration-500">
-                
-                <div className="mb-6 inline-flex p-3 rounded-2xl bg-white/5 border border-white/10 shadow-lg shadow-black/20 group-hover:scale-110 transition-transform duration-300">
-                    {item.icon}
-                </div>
-
-                <h3 className="text-2xl md:text-3xl font-serif text-white mb-2">
-                    {item.title}
-                </h3>
-                
-                <p className="text-teal-400 font-medium text-sm uppercase tracking-wider mb-6">
-                    {item.subtitle}
-                </p>
-
-                <p className="text-stone-400 leading-relaxed text-base md:text-lg">
-                    {item.text}
-                </p>
-
-                <div className="absolute top-4 right-4 w-2 h-2 rounded-full bg-white/20 group-hover:bg-teal-400 transition-colors" />
-            </div>
-        </motion.div>
-    );
 }

@@ -69,7 +69,7 @@ export default function TerapiaDialecticoConductualDbtPage() {
         {
           heading: "Atención online en Colombia y presencial en Manizales",
           paragraphs: [
-            "Jefferson ofrece psicoterapia por videollamada a personas adultas de Colombia, incluidas Bogotá, Medellín, Pereira, Armenia y el Eje Cafetero. La consulta presencial anunciada en el sitio se encuentra únicamente en Manizales.",
+            "Jefferson ofrece psicoterapia por videollamada a personas adultas de Colombia, incluidas Bogotá, Medellín, Cali, Pereira, Armenia y el Eje Cafetero. La consulta presencial anunciada en el sitio se encuentra únicamente en Manizales.",
             "Puedes conocer cómo se desarrolla el proceso virtual, consultar disponibilidad y preguntar por la pertinencia de los recursos de DBT dentro de tu acompañamiento, sin asumir que una sesión equivale a un programa DBT integral.",
           ],
         },

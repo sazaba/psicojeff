@@ -111,7 +111,7 @@ export default function MotivosDeConsultaPage() {
                 </h2>
                 <p className="mt-3 max-w-2xl leading-7 text-stone-600">
                   Si buscas acompañamiento psicológico virtual desde Bogotá, Medellín,
-                  Pereira, Armenia, el Eje Cafetero o cualquier otra ciudad de Colombia,
+                  Cali, Pereira, Armenia, el Eje Cafetero o cualquier otra ciudad de Colombia,
                   conoce cómo funciona la modalidad online y cómo solicitar información.
                   El consultorio presencial se encuentra únicamente en Manizales.
                 </p>

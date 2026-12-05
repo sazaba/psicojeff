@@ -5,7 +5,7 @@ import { buildSeoMetadata } from "@/lib/seo/metadata";
 export const metadata = buildSeoMetadata({
   title: "Psicólogo online en Colombia",
   description:
-    "Psicólogo online en Colombia: psicoterapia virtual para adultos con Jefferson Bastidas. Atención desde Bogotá, Medellín, Pereira, Armenia y el Eje Cafetero.",
+    "Psicólogo online en Colombia: psicoterapia virtual para adultos con Jefferson Bastidas. Atención desde Bogotá, Medellín, Cali, Pereira, Armenia y el Eje Cafetero.",
   path: "/psicoterapia-online",
 });
 
@@ -18,7 +18,7 @@ export default function PsicoterapiaOnlinePage() {
       }}
       eyebrow="Psicoterapia virtual · Atención en Colombia"
       title="Psicólogo online en Colombia: psicoterapia virtual para adultos"
-      lead="Atención psicológica por videollamada con Jefferson Bastidas Mejía para personas adultas en Colombia. Puedes consultar desde Bogotá, Medellín, Pereira, Armenia, el Eje Cafetero u otras ciudades. En Manizales también se ofrece consulta presencial."
+      lead="Atención psicológica por videollamada con Jefferson Bastidas Mejía para personas adultas en Colombia. Puedes consultar desde Bogotá, Medellín, Cali, Pereira, Armenia, el Eje Cafetero u otras ciudades. En Manizales también se ofrece consulta presencial."
       canonicalPath="/psicoterapia-online"
       areaServed="Colombia"
       areaServedType="Country"
@@ -58,10 +58,10 @@ export default function PsicoterapiaOnlinePage() {
           ],
         },
         {
-          heading: "Psicólogo virtual en Bogotá, Medellín, Pereira, Armenia y otras ciudades",
+          heading: "Psicólogo virtual en Bogotá, Medellín, Cali, Pereira, Armenia y otras ciudades",
           paragraphs: [
-            "El servicio de psicoterapia online está dirigido a personas adultas que se encuentran en distintas ciudades de Colombia. Si buscas un psicólogo virtual en Bogotá, Medellín, Armenia o Pereira, puedes informarte sobre el mismo proceso de acompañamiento por videollamada.",
-            "La ubicación no cambia el enfoque clínico ni obliga a crear tratamientos distintos para cada ciudad. La atención para estas localidades es exclusivamente virtual: Jefferson no anuncia consultorios presenciales en Bogotá, Medellín, Pereira ni Armenia. La disponibilidad y la pertinencia de cada consulta se confirman antes de agendar.",
+            "El servicio de psicoterapia online está dirigido a personas adultas que se encuentran en distintas ciudades de Colombia. Si buscas un psicólogo virtual en Bogotá, Medellín, Cali, Armenia o Pereira, puedes informarte sobre el mismo proceso de acompañamiento por videollamada.",
+            "La ubicación no cambia el enfoque clínico ni obliga a crear tratamientos distintos para cada ciudad. La atención para estas localidades es exclusivamente virtual: Jefferson no anuncia consultorios presenciales en Bogotá, Medellín, Cali, Pereira ni Armenia. La disponibilidad y la pertinencia de cada consulta se confirman antes de agendar.",
           ],
         },
         {

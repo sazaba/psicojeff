@@ -85,17 +85,11 @@ export default function Footer() {
                     Atención presencial únicamente en Manizales. En las demás
                     ciudades, la atención es exclusivamente por videollamada.
                   </p>
-                  <Link
-                    href="/psicoterapia-online"
-                    className="mt-4 inline-block text-sm font-bold text-teal-300 underline underline-offset-4 hover:text-teal-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-300"
-                  >
-                    Conocer la psicoterapia online en Colombia →
-                  </Link>
                   <a
                     href="https://wa.link/2x3i8s"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-3 block text-sm font-bold text-teal-300 hover:text-teal-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-300"
+                    className="mt-4 inline-block text-sm font-bold text-teal-300 hover:text-teal-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-300"
                   >
                     Consultar disponibilidad por WhatsApp →
                   </a>

@@ -63,7 +63,7 @@ export default function TerapiasContextualesActPage() {
           heading: "¿Se puede trabajar este enfoque en psicoterapia online?",
           paragraphs: [
             "Los principios y ejercicios de ACT pueden formar parte de un proceso de psicoterapia por videollamada cuando la modalidad es apropiada. Jefferson ofrece atención virtual a adultos en Colombia y consulta presencial en Manizales.",
-            "Si estás en Bogotá, Medellín, Pereira, Armenia o cualquier otra ciudad, puedes consultar por la modalidad online, su disponibilidad y las condiciones de atención antes de comenzar.",
+            "Si estás en Bogotá, Medellín, Cali, Pereira, Armenia o cualquier otra ciudad, puedes consultar por la modalidad online, su disponibilidad y las condiciones de atención antes de comenzar.",
           ],
         },
       ]}

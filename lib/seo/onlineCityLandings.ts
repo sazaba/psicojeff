@@ -1,4 +1,4 @@
-export type CityKey = "pereira" | "armenia" | "medellin" | "bogota";
+export type CityKey = "pereira" | "armenia" | "medellin" | "bogota" | "cali";
 
 export interface CityLandingConfig {
   key: CityKey;
@@ -105,6 +105,28 @@ export const cityLandings: Record<CityKey, CityLandingConfig> = {
     ],
     finalLead: "Desde Bogotá puedes consultar cómo funciona el acompañamiento online, confirmar la disponibilidad y decidir si deseas empezar un proceso.",
   },
+  cali: {
+    key: "cali",
+    name: "Cali",
+    department: "Valle del Cauca",
+    path: "/psicologo-online-cali",
+    description: "Psicoterapia online para adultos en Cali, Valle del Cauca. Sesiones por videollamada con Jefferson Bastidas para ansiedad, depresión, estrés laboral y burnout.",
+    heroSubtitle: "Psicoterapia online para adultos en Cali.",
+    heroLead: "Si vives en Cali y estás atravesando ansiedad, desánimo, estrés laboral o agotamiento emocional, puedes explorar un proceso de psicoterapia online con Jefferson Bastidas Mejía desde un espacio privado, sin necesidad de trasladarte a otra ciudad.",
+    contextualIntro: "Entre el ritmo laboral, los compromisos familiares y los desplazamientos diarios en Cali, reservar un espacio para el bienestar emocional puede resultar complejo. La atención por videollamada facilita iniciar una conversación profesional desde un lugar tranquilo.",
+    contextTitle: "Atención psicológica virtual desde Cali y el Valle del Cauca",
+    contextLead: "Cuidar tu salud mental no requiere sumar traslados a tu semana ni esperar a tenerlo todo resuelto.",
+    situations: [
+      { title: "Desde Cali, sin desplazamientos", description: "La atención dirigida a residentes de Cali es exclusivamente por videollamada. No necesitas viajar a Manizales para conocer el enfoque ni acordar tu proceso." },
+      { title: "Para abordar la sobrecarga cotidiana", description: "Puedes trabajar situaciones de ansiedad, estrés laboral, agotamiento o regulación emocional a partir de una valoración individual." },
+      { title: "Con claridad y acuerdos previos", description: "Antes de empezar puedes preguntar por horarios, tarifas y condiciones del acompañamiento virtual para decidir con calma." },
+    ],
+    localQuestions: [
+      { question: "¿Jefferson tiene consultorio presencial en Cali?", answer: "No. Para residentes de Cali y el Valle del Cauca el servicio se ofrece exclusivamente por videollamada. El único consultorio presencial anunciado en este sitio está en Manizales." },
+      { question: "¿Puedo conectarme desde otro municipio del Valle del Cauca?", answer: "Sí, la modalidad online permite consultar desde Cali u otros municipios del Valle del Cauca. Antes de agendar se revisan la disponibilidad, las condiciones de conexión y la pertinencia del servicio." },
+    ],
+    finalLead: "Si estás en Cali o en el Valle del Cauca, puedes escribir para conocer cómo funciona la psicoterapia online y consultar disponibilidad antes de agendar.",
+  },
 };
 
-export const onlineCityOrder: CityKey[] = ["pereira", "armenia", "medellin", "bogota"];
+export const onlineCityOrder: CityKey[] = ["pereira", "armenia", "medellin", "bogota", "cali"];

@@ -19,10 +19,10 @@ export default function HomeOnlineCities({ showExploreLink = true }: HomeOnlineC
             Psicoterapia virtual desde tu ciudad
           </h2>
           <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-stone-600 sm:text-lg sm:leading-8">
-            Atención online para adultos en Pereira, Armenia, Medellín, Bogotá y otras ciudades de Colombia. El consultorio presencial de Jefferson está en Manizales.
+            Atención online para adultos en Pereira, Armenia, Medellín, Bogotá, Cali y otras ciudades de Colombia. El consultorio presencial de Jefferson está en Manizales.
           </p>
         </div>
-        <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
+        <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
           {onlineCityOrder.map((key) => {
             const city = cityLandings[key];
             return (
@@ -38,8 +38,7 @@ export default function HomeOnlineCities({ showExploreLink = true }: HomeOnlineC
                   <h3 className="font-serif text-[1.55rem] font-semibold leading-tight text-stone-900">
                     {city.name}
                   </h3>
-                  <p className="mt-1 text-sm text-stone-500">{city.department} · Atención por videollamada</p>
-                  <p className="mt-3 text-xs font-semibold text-teal-800">Disponible en modalidad virtual</p>
+                  <p className="mt-1 text-sm text-stone-500">{city.department} · Modalidad virtual</p>
                 </div>
               </div>
             );

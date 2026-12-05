@@ -48,7 +48,7 @@ export default function SobreJeffersonBastidasPage() {
           heading: "¿Dónde atiende? Manizales presencial y Colombia online",
           paragraphs: [
             "La atención presencial se presta en el Centro Médico Santa Elena, Avenida Paralela #49-46, Manizales. Esta es la única sede presencial anunciada en el sitio.",
-            "Para personas adultas que se encuentran en Bogotá, Medellín, Pereira, Armenia, el Eje Cafetero u otras ciudades de Colombia, la atención se ofrece por videollamada. Antes de comenzar se confirma la disponibilidad y si esta modalidad es pertinente para el motivo de consulta.",
+            "Para personas adultas que se encuentran en Bogotá, Medellín, Cali, Pereira, Armenia, el Eje Cafetero u otras ciudades de Colombia, la atención se ofrece por videollamada. Antes de comenzar se confirma la disponibilidad y si esta modalidad es pertinente para el motivo de consulta.",
           ],
         },
         {

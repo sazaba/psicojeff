@@ -2,13 +2,10 @@ import type { Metadata } from "next";
 import { prisma } from "@/lib/prisma";
 import Navbar from "@/app/components/ui/Navbar";
 import Hero from "@/app/components/sections/Hero";
-import HomeOnlineCities from "@/app/components/sections/HomeOnlineCities";
 import PainPoints from "@/app/components/sections/PainPoints";
-import HomeSeoServices from "@/app/components/sections/HomeSeoServices";
 import ProfessionalProfile from "@/app/components/sections/ProfessionalProfile";
 import ValueProposition from "@/app/components/sections/ValueProposition";
 import TargetAudience from "@/app/components/sections/TargetAudience";
-import Transformation from "@/app/components/sections/Transformation";
 import FAQ from "@/app/components/sections/Faq";
 import Footer from "@/app/components/sections/Footer";
 import dynamic from "next/dynamic";
@@ -139,13 +136,9 @@ export default async function Home() {
           <Hero />
         </section>
 
-        <HomeOnlineCities />
-
         <section id="motivos">
           <PainPoints />
         </section>
-
-        <HomeSeoServices />
 
         <section>
           <TargetAudience />
@@ -157,10 +150,6 @@ export default async function Home() {
 
         <section id="diferencial">
           <ValueProposition />
-        </section>
-
-        <section id="proceso">
-          <Transformation />
         </section>
 
         <section id="ubicacion">

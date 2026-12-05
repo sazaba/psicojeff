@@ -1,5 +1,3 @@
-import Link from "next/link";
-
 const cards = [
   {
     title: "Adultos en etapa productiva",
@@ -121,82 +119,6 @@ export default function TargetAudience() {
               </div>
             </article>
           ))}
-        </div>
-
-        <div className="mt-10 md:mt-14 rounded-3xl border border-teal-100 bg-gradient-to-b from-white to-teal-50/40 p-7 md:p-10 shadow-sm">
-          <div className="mx-auto max-w-4xl text-center">
-            <span className="text-xs font-bold uppercase tracking-[0.18em] text-teal-700">
-              Motivos de consulta
-            </span>
-            <h3 className="mt-3 text-2xl md:text-3xl font-serif text-teal-950">
-              Explora el motivo que más se acerca a lo que estás viviendo
-            </h3>
-
-            <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
-              <Link
-                href="/ansiedad-manizales"
-                className="group rounded-2xl border border-stone-200 bg-white px-5 py-5 text-left transition-all hover:-translate-y-0.5 hover:border-teal-300 hover:shadow-md"
-              >
-                <span className="block font-serif text-xl text-stone-900 group-hover:text-teal-800">
-                  Ansiedad
-                </span>
-                <span className="mt-1 block text-sm text-stone-500">
-                  Preocupación y alerta
-                </span>
-              </Link>
-
-              <Link
-                href="/depresion-manizales"
-                className="group rounded-2xl border border-stone-200 bg-white px-5 py-5 text-left transition-all hover:-translate-y-0.5 hover:border-teal-300 hover:shadow-md"
-              >
-                <span className="block font-serif text-xl text-stone-900 group-hover:text-teal-800">
-                  Depresión
-                </span>
-                <span className="mt-1 block text-sm text-stone-500">
-                  Ánimo bajo y desconexión
-                </span>
-              </Link>
-
-              <Link
-                href="/estres-burnout-manizales"
-                className="group rounded-2xl border border-stone-200 bg-white px-5 py-5 text-left transition-all hover:-translate-y-0.5 hover:border-teal-300 hover:shadow-md"
-              >
-                <span className="block font-serif text-xl text-stone-900 group-hover:text-teal-800">
-                  Estrés
-                </span>
-                <span className="mt-1 block text-sm text-stone-500">
-                  Sobrecarga y tensión
-                </span>
-              </Link>
-
-              <Link
-                href="/estres-burnout-manizales"
-                className="group rounded-2xl border border-stone-200 bg-white px-5 py-5 text-left transition-all hover:-translate-y-0.5 hover:border-teal-300 hover:shadow-md"
-              >
-                <span className="block font-serif text-xl text-stone-900 group-hover:text-teal-800">
-                  Síndrome de burnout
-                </span>
-                <span className="mt-1 block text-sm text-stone-500">
-                  Agotamiento laboral
-                </span>
-              </Link>
-            </div>
-
-            <div className="mt-7 flex flex-col sm:flex-row justify-center gap-3">
-              <Link
-                href="/motivos-de-consulta"
-                className="rounded-full bg-teal-600 px-6 py-3 font-bold text-white hover:bg-teal-700 transition-colors"
-              >
-                Ver todos los motivos
-              </Link>
-              <Link
-                href="/terapias-contextuales-act"
-                className="rounded-full border border-stone-200 bg-white px-6 py-3 font-bold text-stone-700 hover:border-teal-300 hover:text-teal-700 transition-colors"
-              >
-                Conocer el enfoque
-              </Link>
-            </div>
-          </div>
         </div>
       </div>
     </section>
