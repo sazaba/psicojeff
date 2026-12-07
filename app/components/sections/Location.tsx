@@ -149,12 +149,12 @@ export default function Location() {
             <div className="shrink-0">
               <Link
                 href="/psicoterapia-online"
-                className="group inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-teal-700 px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-teal-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-200"
+                className="group inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-teal-700 px-6 py-3 text-sm font-bold !text-white hover:!text-white visited:!text-white shadow-sm transition hover:bg-teal-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-200"
               >
-                <span>Conoce la psicoterapia online</span>
+                Conoce la psicoterapia online
                 <ArrowRight
                   size={17}
-                  className="group-hover:translate-x-1 transition-transform"
+                  className="text-white group-hover:translate-x-1 transition-transform"
                   aria-hidden="true"
                 />
               </Link>
