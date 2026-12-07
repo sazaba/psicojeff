@@ -53,7 +53,7 @@ export default function SobreJeffersonBastidasPage() {
           heading: "Terapias contextuales y atención personalizada",
           paragraphs: [
             "El trabajo clínico se apoya en Terapia de Aceptación y Compromiso (ACT), Terapia Dialéctico Conductual (DBT) y otras terapias contextuales de tercera generación.",
-            "La propuesta de atención limita el número de pacientes diarios para favorecer una práctica personalizada. Las sesiones publicadas en el sitio tienen una duración aproximada de 60 a 90 minutos y pueden realizarse de manera presencial en Manizales o en modalidad online.",
+            "La propuesta de atención limita el número de pacientes diarios para favorecer una práctica personalizada. Las sesiones publicadas en el sitio tienen una duración aproximada de 90 a 120 minutos y pueden realizarse de manera presencial en Manizales o en modalidad online.",
           ],
         },
         {

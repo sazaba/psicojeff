@@ -77,7 +77,7 @@ export default function OnlineConsultationCta() {
 
             <div className="mt-6 border-t border-[#c6e3da] pt-6">
               <p className="text-xl font-bold leading-snug text-[#123b3b]">
-                60 a 90 minutos
+                90 a 120 minutos
               </p>
               <p className="mt-3 text-base leading-7 text-stone-700">
                 Sesión individual para adultos, por videollamada. Confirma la

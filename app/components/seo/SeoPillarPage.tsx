@@ -306,7 +306,7 @@ export default function SeoPillarPage({
               </h2>
               <p className="text-stone-600 leading-7 mb-6">
                 {canonicalPath === "/psicoterapia-online"
-                  ? "Atención para adultos en Colombia. Tarifa publicada: $100.000 COP por sesión de 60 a 90 minutos. Consulta horarios y confirma las condiciones antes de agendar."
+                  ? "Atención para adultos en Colombia. Tarifa publicada: $100.000 COP por sesión de 90 a 120 minutos. Consulta horarios y confirma las condiciones antes de agendar."
                   : "Puedes solicitar información sobre modalidad, disponibilidad y el proceso de atención antes de agendar."}
               </p>
               <a

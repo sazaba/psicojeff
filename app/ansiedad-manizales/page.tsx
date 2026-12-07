@@ -40,7 +40,7 @@ export default function AnsiedadManizalesPage() {
           heading: "Atención en Manizales y modalidad online",
           paragraphs: [
             "Jefferson Bastidas atiende presencialmente en el Centro Médico Santa Elena, Avenida Paralela #49-46, Manizales. También existe modalidad online para quienes necesitan mayor flexibilidad.",
-            "Las sesiones tienen una duración aproximada de 60 a 90 minutos, de acuerdo con la información de atención publicada en el sitio.",
+            "Las sesiones tienen una duración aproximada de 90 a 120 minutos, de acuerdo con la información de atención publicada en el sitio.",
           ],
         },
       ]}

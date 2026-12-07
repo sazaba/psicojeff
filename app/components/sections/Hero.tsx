@@ -85,7 +85,7 @@ export default function Hero() {
             </div>
 
             <p className="mt-4 text-sm text-stone-500 text-center md:text-left">
-              Sesiones de 60 a 90 minutos · Tarifa publicada en Colombia: $100.000 COP. Confirma las condiciones al contactar.
+              Sesiones de 90 a 120 minutos · Tarifa publicada en Colombia: $100.000 COP. Confirma las condiciones al contactar.
             </p>
 
             <div className="mt-6 flex flex-col items-center gap-3 md:items-start">

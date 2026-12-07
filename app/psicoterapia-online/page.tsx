@@ -95,7 +95,7 @@ export default function PsicoterapiaOnlinePage() {
         {
           heading: "¿Cuánto cuesta la psicoterapia online y cómo puedo comenzar?",
           paragraphs: [
-            "La tarifa publicada para residentes en Colombia es de $100.000 COP por sesión, con una duración aproximada de 60 a 90 minutos. Puedes confirmar el valor vigente, los horarios disponibles y las condiciones de atención antes de agendar.",
+            "La tarifa publicada para residentes en Colombia es de $100.000 COP por sesión, con una duración aproximada de 90 a 120 minutos. Puedes confirmar el valor vigente, los horarios disponibles y las condiciones de atención antes de agendar.",
             "Para comenzar, escribe por WhatsApp y comenta que estás interesado en psicoterapia online. Podrás consultar disponibilidad y resolver dudas sobre el proceso. Antes de iniciar se valora si la atención virtual es apropiada para tu situación; solicitar información no implica compromiso de empezar.",
           ],
         },
