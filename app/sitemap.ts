@@ -7,6 +7,16 @@ const baseUrl = "https://psicologojeffersonbastidas.com";
 
 const pillarRoutes: MetadataRoute.Sitemap = [
   {
+    url: `${baseUrl}/servicios/terapia-ansiedad-adultos`,
+    changeFrequency: "monthly",
+    priority: 0.9,
+  },
+  {
+    url: `${baseUrl}/servicios/estres-laboral-burnout`,
+    changeFrequency: "monthly",
+    priority: 0.9,
+  },
+  {
     url: `${baseUrl}/motivos-de-consulta`,
     changeFrequency: "monthly",
     priority: 0.95,

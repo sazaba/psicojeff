@@ -20,7 +20,7 @@ export const metadata: Metadata = buildSeoMetadata({
 
 const motivos = [
   {
-    href: "/ansiedad-manizales",
+    href: "/servicios/terapia-ansiedad-adultos",
     title: "Ansiedad",
     text: "Preocupación persistente, alerta, anticipación o evitación.",
     icon: ShieldAlert,
@@ -32,13 +32,13 @@ const motivos = [
     icon: CloudRain,
   },
   {
-    href: "/estres-burnout-manizales",
+    href: "/servicios/estres-laboral-burnout",
     title: "Estrés",
     text: "Sobrecarga, tensión sostenida y dificultad para recuperarse.",
     icon: BatteryLow,
   },
   {
-    href: "/estres-burnout-manizales",
+    href: "/servicios/estres-laboral-burnout",
     title: "Síndrome de burnout",
     text: "Agotamiento relacionado con el trabajo y pérdida de recursos.",
     icon: Flame,

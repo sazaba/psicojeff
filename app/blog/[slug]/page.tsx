@@ -48,15 +48,56 @@ function absoluteImageUrl(value?: string | null) {
   return `${siteUrl}${value.startsWith("/") ? value : `/${value}`}`;
 }
 
-export async function generateStaticParams() {
-  const posts = await prisma.post.findMany({
-    where: { slug: { not: null } },
-    select: { slug: true },
-  });
+function normalizeForMatch(value: string) {
+  return value
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase();
+}
 
-  return posts
-    .filter((post) => Boolean(post.slug))
-    .map((post) => ({ slug: post.slug as string }));
+function getContextualServiceLinks(text: string) {
+  const normalized = normalizeForMatch(text);
+  const links: { href: string; label: string }[] = [];
+
+  if (
+    /\b(ansiedad|rumiacion|evitacion experiencial|preocupacion|hipervigilancia|mente no para|panico)\b/.test(
+      normalized,
+    )
+  ) {
+    links.push({
+      href: "/servicios/terapia-ansiedad-adultos",
+      label: "Terapia para la ansiedad en adultos →",
+    });
+  }
+
+  if (
+    /\b(burnout|estres laboral|agotamiento laboral|apatia laboral|hiperproductividad|desgaste laboral|sobrecarga laboral|riesgo psicosocial)\b/.test(
+      normalized,
+    )
+  ) {
+    links.push({
+      href: "/servicios/estres-laboral-burnout",
+      label: "Psicoterapia para estrés laboral y burnout →",
+    });
+  }
+
+  return links;
+}
+
+export async function generateStaticParams() {
+  try {
+    const posts = await prisma.post.findMany({
+      where: { slug: { not: null } },
+      select: { slug: true },
+    });
+
+    return posts
+      .filter((post) => Boolean(post.slug))
+      .map((post) => ({ slug: post.slug as string }));
+  } catch (error) {
+    console.error("Error obteniendo slugs del blog para build estático:", error);
+    return [];
+  }
 }
 
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
@@ -145,9 +186,9 @@ export default async function BlogPostPage({ params }: { params: Params }) {
   const canonicalUrl = `${siteUrl}/blog/${post.slug}`;
   const description = cleanDescription(post.excerpt || post.content);
   const image = absoluteImageUrl(post.image);
-  const glossaryMatches = findGlossaryTermsInText(
-    `${post.title} ${post.excerpt || ""} ${post.content}`,
-  );
+  const fullPostText = `${post.title} ${post.excerpt || ""} ${tags.join(" ")} ${post.content}`;
+  const glossaryMatches = findGlossaryTermsInText(fullPostText);
+  const contextualServiceLinks = getContextualServiceLinks(fullPostText);
 
   const structuredData = {
     "@context": "https://schema.org",
@@ -338,12 +379,27 @@ export default async function BlogPostPage({ params }: { params: Params }) {
               Si estás considerando iniciar un proceso, puedes conocer la psicoterapia virtual
               para adultos en Colombia. La consulta presencial se ofrece únicamente en Manizales.
             </p>
-            <Link
-              href="/psicoterapia-online"
-              className="mt-5 inline-flex min-h-11 items-center rounded-full bg-teal-700 px-5 py-3 text-sm font-bold text-white transition hover:bg-teal-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-200"
-            >
-              Conocer la psicoterapia online →
-            </Link>
+            <div className="mt-5 flex flex-wrap gap-3">
+              {contextualServiceLinks.map((serviceLink) => (
+                <Link
+                  key={serviceLink.href}
+                  href={serviceLink.href}
+                  className="inline-flex min-h-11 items-center rounded-full bg-teal-700 px-5 py-3 text-sm font-bold text-white transition hover:bg-teal-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-200"
+                >
+                  {serviceLink.label}
+                </Link>
+              ))}
+              <Link
+                href="/psicoterapia-online"
+                className={
+                  contextualServiceLinks.length > 0
+                    ? "inline-flex min-h-11 items-center rounded-full border border-teal-200 bg-white px-5 py-3 text-sm font-bold text-teal-800 transition hover:border-teal-400 hover:text-teal-900 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-200"
+                    : "inline-flex min-h-11 items-center rounded-full bg-teal-700 px-5 py-3 text-sm font-bold text-white transition hover:bg-teal-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-200"
+                }
+              >
+                Conocer la psicoterapia online →
+              </Link>
+            </div>
           </section>
 
           <div className="mt-14">

@@ -5,8 +5,8 @@ import FooterAdminAccess from "@/app/components/sections/FooterAdminAccess";
 const exploreLinks = [
   { name: "Inicio", href: "/#inicio" },
   { name: "Psicoterapia online en Colombia", href: "/psicoterapia-online" },
-  { name: "Ansiedad en Manizales", href: "/ansiedad-manizales" },
-  { name: "Estrés y burnout", href: "/estres-burnout-manizales" },
+  { name: "Terapia para la ansiedad", href: "/servicios/terapia-ansiedad-adultos" },
+  { name: "Estrés laboral y burnout", href: "/servicios/estres-laboral-burnout" },
   { name: "Terapias ACT", href: "/terapias-contextuales-act" },
   { name: "Riesgo psicosocial empresas", href: "/riesgo-psicosocial-empresas" },
   { name: "Glosario", href: "/glosario" },

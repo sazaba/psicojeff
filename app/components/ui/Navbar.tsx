@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, type MouseEvent } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { Menu, X, ArrowRight } from "lucide-react";
+import { Menu, X, ArrowRight, ChevronDown } from "lucide-react";
 import logoImg from "@/public/Logo.webp";
 
 const HOME_SECTION_PREFIX = "/#";
@@ -28,6 +28,8 @@ export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isVisible, setIsVisible] = useState(true);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [isServicesOpen, setIsServicesOpen] = useState(false);
+  const servicesMenuRef = useRef<HTMLDivElement>(null);
   const lastScrollY = useRef(0);
 
   useEffect(() => {
@@ -94,8 +96,35 @@ export default function Navbar() {
     return () => window.clearTimeout(timeout);
   }, [pathname]);
 
-  const navLinks = [
+  useEffect(() => {
+    const handleClickOutside = (event: globalThis.MouseEvent) => {
+      if (
+        servicesMenuRef.current &&
+        event.target instanceof Node &&
+        !servicesMenuRef.current.contains(event.target)
+      ) {
+        setIsServicesOpen(false);
+      }
+    };
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setIsServicesOpen(false);
+    };
+    document.addEventListener("mousedown", handleClickOutside);
+    document.addEventListener("keydown", handleKeyDown);
+    return () => {
+      document.removeEventListener("mousedown", handleClickOutside);
+      document.removeEventListener("keydown", handleKeyDown);
+    };
+  }, []);
+
+  const serviceLinks = [
+    { name: "Terapia para la ansiedad", href: "/servicios/terapia-ansiedad-adultos" },
+    { name: "Estrés laboral y burnout", href: "/servicios/estres-laboral-burnout" },
     { name: "Psicoterapia online", href: "/psicoterapia-online" },
+    { name: "Motivos de consulta", href: "/motivos-de-consulta" },
+  ];
+
+  const navLinks = [
     { name: "Empresas", href: "/riesgo-psicosocial-empresas" },
     { name: "Perfil", href: "/#sobre-mi" },
     { name: "Blog", href: "/blog" },
@@ -165,6 +194,50 @@ export default function Navbar() {
 
           <div className="hidden lg:flex items-center gap-3 xl:gap-6 min-w-0">
             <div className="flex items-center gap-3 xl:gap-5">
+              <div
+                ref={servicesMenuRef}
+                className="relative"
+                onMouseEnter={() => setIsServicesOpen(true)}
+                onMouseLeave={() => setIsServicesOpen(false)}
+              >
+                <button
+                  type="button"
+                  aria-expanded={isServicesOpen}
+                  aria-haspopup="menu"
+                  onClick={() => setIsServicesOpen((prev) => !prev)}
+                  className="inline-flex items-center gap-1 text-sm font-bold text-stone-600 hover:text-teal-700 transition-colors tracking-wide font-sans whitespace-nowrap"
+                >
+                  Servicios
+                  <ChevronDown
+                    size={15}
+                    className={`transition-transform duration-200 ${isServicesOpen ? "rotate-180" : ""}`}
+                    aria-hidden="true"
+                  />
+                </button>
+                <div
+                  role="menu"
+                  className={`absolute left-0 top-full pt-3 w-60 transition-all duration-200 ${
+                    isServicesOpen
+                      ? "opacity-100 visible translate-y-0"
+                      : "opacity-0 invisible -translate-y-1 pointer-events-none"
+                  }`}
+                >
+                  <div className="rounded-2xl border border-teal-100 bg-white/95 backdrop-blur-md p-2 shadow-xl shadow-stone-900/10">
+                    {serviceLinks.map((item) => (
+                      <Link
+                        key={item.href}
+                        href={item.href}
+                        role="menuitem"
+                        onClick={() => setIsServicesOpen(false)}
+                        className="block rounded-xl px-3.5 py-2.5 text-sm font-semibold text-stone-700 hover:bg-teal-50 hover:text-teal-800 transition-colors"
+                      >
+                        {item.name}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              </div>
+
               {navLinks.map((link) => (
                 <Link
                   key={link.name}
@@ -207,6 +280,19 @@ export default function Navbar() {
         }`}
       >
         <div className="flex flex-col items-center space-y-5 sm:space-y-6 p-4 w-full max-h-[100dvh] overflow-y-auto">
+          {serviceLinks.slice(0, 3).map((link, i) => (
+            <Link
+              key={link.href}
+              href={link.href}
+              onClick={() => setIsMobileMenuOpen(false)}
+              className={`text-2xl sm:text-3xl font-serif text-stone-700 hover:text-teal-700 transition-all duration-500 transform text-center ${
+                isMobileMenuOpen ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
+              }`}
+              style={{ transitionDelay: `${i * 60}ms` }}
+            >
+              {link.name}
+            </Link>
+          ))}
           {navLinks.map((link, i) => (
             <Link
               key={link.name}
@@ -215,7 +301,7 @@ export default function Navbar() {
               className={`text-2xl sm:text-3xl font-serif text-stone-700 hover:text-teal-700 transition-all duration-500 transform text-center ${
                 isMobileMenuOpen ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
               }`}
-              style={{ transitionDelay: `${i * 70}ms` }}
+              style={{ transitionDelay: `${(i + 3) * 60}ms` }}
             >
               {link.name}
             </Link>
