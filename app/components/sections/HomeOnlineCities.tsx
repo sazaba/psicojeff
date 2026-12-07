@@ -1,6 +1,13 @@
 import Link from "next/link";
 import { ArrowRight, MapPin, Video } from "lucide-react";
-import { cityLandings, onlineCityOrder } from "@/lib/seo/onlineCityLandings";
+
+const onlineCities = [
+  { key: "pereira", name: "Pereira", department: "Risaralda" },
+  { key: "armenia", name: "Armenia", department: "Quindío" },
+  { key: "medellin", name: "Medellín", department: "Antioquia" },
+  { key: "bogota", name: "Bogotá", department: "Bogotá D. C." },
+  { key: "cali", name: "Cali", department: "Valle del Cauca" },
+] as const;
 
 type HomeOnlineCitiesProps = {
   showExploreLink?: boolean;
@@ -23,11 +30,9 @@ export default function HomeOnlineCities({ showExploreLink = true }: HomeOnlineC
           </p>
         </div>
         <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
-          {onlineCityOrder.map((key) => {
-            const city = cityLandings[key];
-            return (
+          {onlineCities.map((city) => (
               <div
-                key={key}
+                key={city.key}
                 className="relative flex min-h-[158px] flex-col justify-between overflow-hidden rounded-[1.75rem] border border-teal-100 bg-white/95 p-6 shadow-[0_16px_46px_-34px_rgba(15,23,42,0.32)]"
               >
                 <div className="pointer-events-none absolute -right-8 -top-12 h-36 w-36 rounded-full bg-teal-50 opacity-70 blur-2xl" aria-hidden="true" />
@@ -41,8 +46,7 @@ export default function HomeOnlineCities({ showExploreLink = true }: HomeOnlineC
                   <p className="mt-1 text-sm text-stone-500">{city.department} · Modalidad virtual</p>
                 </div>
               </div>
-            );
-          })}
+          ))}
         </div>
         {showExploreLink ? (
           <div className="mt-9 flex flex-wrap items-center justify-center gap-3">

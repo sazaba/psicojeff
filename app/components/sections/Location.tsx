@@ -2,8 +2,7 @@
 
 import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, Globe, Loader2, MapPin, Navigation, Video } from "lucide-react";
-import { cityLandings, onlineCityOrder } from "@/lib/seo/onlineCityLandings";
+import { ArrowRight, Globe, Loader2, MapPin, Navigation, Video } from "lucide-react";
 
 const LOCATION = {
   name: "Centro Médico Santa Elena",
@@ -128,51 +127,38 @@ export default function Location() {
         </div>
 
         {/* Psicoterapia online en Colombia y exterior */}
-        <div
-          id="ciudades-online"
-          className="mt-8 rounded-3xl border border-teal-100 bg-gradient-to-b from-[#f6fcf9] to-white p-6 md:p-10 shadow-sm"
-        >
-          <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-6">
-            <div>
+        <div className="mt-8 rounded-3xl border border-teal-100 bg-gradient-to-b from-[#f6fcf9] to-white p-6 md:p-10 shadow-sm">
+          <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+            <div className="max-w-2xl">
               <span className="inline-flex items-center gap-2 text-teal-700 font-bold tracking-widest text-xs uppercase mb-2">
                 <Video size={15} aria-hidden="true" />
                 Online en Colombia y exterior
               </span>
               <h3 className="text-2xl md:text-3xl font-serif text-stone-800">
-                Psicoterapia virtual desde tu ciudad
+                Psicoterapia virtual desde cualquier ciudad
               </h3>
+              <p className="mt-3 text-sm md:text-base text-stone-600 leading-relaxed">
+                Atención psicológica por videollamada para adultos desde Bogotá, Medellín, Cali, Pereira, Armenia y cualquier otra ciudad de Colombia o el exterior.
+              </p>
+              <p className="mt-2 inline-flex items-center gap-2 text-xs font-medium text-stone-500">
+                <Globe size={15} className="text-teal-700 shrink-0" aria-hidden="true" />
+                Consulta presencial únicamente en Manizales · Modalidad 100 % online para el resto del país y el exterior.
+              </p>
             </div>
-            <p className="inline-flex items-center gap-2 text-sm text-stone-600">
-              <Globe size={16} className="text-teal-700 shrink-0" aria-hidden="true" />
-              Atención por videollamada en todo el país y en el exterior.
-            </p>
-          </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
-            {onlineCityOrder.map((key) => {
-              const city = cityLandings[key];
-              return (
-                <Link
-                  key={key}
-                  href={city.path}
-                  className="group flex flex-col justify-between rounded-2xl border border-teal-100/90 bg-white p-4 shadow-sm hover:border-teal-300 hover:shadow-md transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500"
-                >
-                  <div className="flex items-center justify-between gap-2">
-                    <h4 className="font-serif text-xl font-semibold text-stone-900 group-hover:text-teal-800 transition-colors">
-                      {city.name}
-                    </h4>
-                    <ArrowUpRight
-                      size={16}
-                      className="text-stone-400 group-hover:text-teal-700 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0"
-                      aria-hidden="true"
-                    />
-                  </div>
-                  <p className="mt-2 text-xs font-medium text-stone-500">
-                    {city.department} · Videollamada
-                  </p>
-                </Link>
-              );
-            })}
+            <div className="shrink-0">
+              <Link
+                href="/psicoterapia-online"
+                className="group inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-teal-700 px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-teal-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-200"
+              >
+                <span>Conoce la psicoterapia online</span>
+                <ArrowRight
+                  size={17}
+                  className="group-hover:translate-x-1 transition-transform"
+                  aria-hidden="true"
+                />
+              </Link>
+            </div>
           </div>
         </div>
       </div>
