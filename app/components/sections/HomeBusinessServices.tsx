@@ -5,18 +5,18 @@ import AnimatedLineIcon from "@/app/components/ui/AnimatedLineIcon";
 const services = [
   {
     icon: ClipboardCheck,
-    title: "Batería de riesgo psicosocial",
-    text: "Aplicación y acompañamiento técnico para la evaluación de factores de riesgo psicosocial en el trabajo.",
+    title: "Intervención post-batería y diagnóstico",
+    text: "Ejecución de planes de intervención conductual sobre áreas en riesgo alto o muy alto y aplicación técnica de la batería de riesgo psicosocial.",
   },
   {
     icon: GraduationCap,
-    title: "Capacitaciones para equipos",
-    text: "Espacios formativos sobre riesgo psicosocial, prevención, autocuidado, manejo del estrés y bienestar emocional.",
+    title: "Entrenamiento práctico para equipos",
+    text: "Ciclos y talleres aplicados a estrés bajo presión, autorregulación emocional, mandos medios, resolución de conflictos y primeros auxilios psicológicos.",
   },
   {
     icon: HeartPulse,
-    title: "Promoción y prevención",
-    text: "Acciones orientadas a fortalecer prácticas de cuidado y gestión psicosocial dentro de las organizaciones.",
+    title: "Paquetes B2B de psicoterapia",
+    text: "Paquetes cerrados de psicoterapia individual para líderes y colaboradores clave con enfoque ACT/DBT y estricta confidencialidad clínica.",
   },
 ];
 
@@ -51,15 +51,15 @@ export default function HomeBusinessServices() {
                 id="servicios-empresas"
                 className="mt-5 max-w-xl break-words font-serif text-[2rem] leading-[1.08] text-white sm:text-4xl md:text-5xl"
               >
-                Gestión del riesgo psicosocial y bienestar emocional en el trabajo
+                Gestión e intervención del riesgo psicosocial en el trabajo
               </h2>
 
               <p className="mt-5 max-w-xl text-base leading-7 text-stone-200 sm:mt-6 sm:text-lg sm:leading-8">
-                Acompañamiento para organizaciones que necesitan evaluar factores de riesgo psicosocial, fortalecer acciones de prevención y desarrollar capacidades de cuidado emocional en sus equipos.
+                Acompañamiento técnico y clínico para organizaciones que necesitan pasar del diagnóstico a la ejecución real: intervención post-batería, entrenamiento práctico para equipos y paquetes B2B de psicoterapia.
               </p>
 
               <p className="mt-4 max-w-xl text-sm leading-7 text-stone-400 sm:mt-5">
-                El servicio se estructura con referencia a la Resolución 2646 de 2008 y la Resolución 2764 de 2022, dentro del alcance aplicable a la gestión de los factores de riesgo psicosocial en Colombia.
+                El servicio se estructura con referencia a la Resolución 2646 de 2008 y la Resolución 2764 de 2022, dentro del alcance aplicable a la evaluación e intervención de los factores de riesgo psicosocial en Colombia.
               </p>
 
               <Link

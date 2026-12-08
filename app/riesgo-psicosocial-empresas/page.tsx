@@ -6,8 +6,9 @@ import {
   CheckCircle2,
   ClipboardCheck,
   GraduationCap,
-  HeartPulse,
+  Lock,
   ShieldCheck,
+  UserRound,
 } from "lucide-react";
 import Headerpsicojeff from "@/app/assets/Headerpsicojeff.webp";
 import orbitStyles from "@/app/components/sections/HeroOrbit.module.css";
@@ -16,69 +17,91 @@ import Footer from "@/app/components/sections/Footer";
 import AnimatedLineIcon from "@/app/components/ui/AnimatedLineIcon";
 import { buildSeoMetadata, SITE_URL } from "@/lib/seo/metadata";
 
+const WHATSAPP_URL = `https://api.whatsapp.com/send?phone=573143903651&text=${encodeURIComponent(
+  "Hola Jefferson, te escribo en nombre de mi empresa para solicitar diagnóstico o cotización sobre servicios corporativos (intervención post-batería de riesgo psicosocial, talleres de entrenamiento práctico o paquetes B2B de psicoterapia)."
+)}`;
+
 export const metadata = buildSeoMetadata({
-  title: "Batería de riesgo psicosocial para empresas",
+  title: "Gestión e intervención de riesgo psicosocial para empresas",
   description:
-    "Aplicación de batería de riesgo psicosocial, capacitación y bienestar emocional para empresas, con referencia a las Resoluciones 2646 de 2008 y 2764 de 2022.",
+    "Intervención post-batería de riesgo psicosocial, entrenamiento práctico para equipos y paquetes B2B de psicoterapia clínica para empresas en Colombia.",
   path: "/riesgo-psicosocial-empresas",
 });
 
-const serviceItems = [
+const b2bServiceItems = [
   {
     icon: ClipboardCheck,
     number: "01",
-    category: "Evaluación",
-    title: "Batería de riesgo psicosocial",
-    text: "Aplicación y acompañamiento técnico para organizar, evaluar y analizar los factores de riesgo psicosocial en el trabajo, según el alcance acordado con la organización.",
-    detail: "Hallazgos que ayudan a identificar prioridades de gestión.",
+    category: "Ejecución de hallazgos",
+    title: "Intervención post-batería y aplicación diagnóstica",
+    text: "Dirigida a empresas que ya aplicaron la batería de riesgo psicosocial con su ARL o un proveedor externo, pero necesitan ejecutar planes de intervención conductual reales sobre áreas y dominios con riesgo alto o muy alto, más allá de archivar un informe. También se realiza la aplicación técnica de la batería cuando se requiere diagnóstico inicial o actualización.",
+    detail: "Soluciona el vacío post-diagnóstico con acciones focalizadas en los hallazgos.",
   },
   {
     icon: GraduationCap,
     number: "02",
-    category: "Formación",
-    title: "Capacitaciones para equipos",
-    text: "Espacios formativos para equipos y líderes sobre riesgo psicosocial, prevención, autocuidado, manejo del estrés y bienestar emocional en el entorno laboral.",
-    detail: "Contenidos ajustados a las necesidades de cada equipo.",
+    category: "Entrenamiento aplicado",
+    title: "Programas corporativos de entrenamiento práctico",
+    text: "Ciclos y talleres técnicos diseñados para resolver problemas operativos concretos: manejo del estrés bajo presión, autorregulación emocional, comunicación asertiva para mandos medios, resolución de conflictos y primeros auxilios psicológicos. A diferencia de las charlas masivas genéricas de una hora, se enfocan en cambios medibles en equipos específicos.",
+    detail: "Intervención por grupos focalizados orientada a resultados observables en la operación.",
   },
   {
-    icon: HeartPulse,
+    icon: Lock,
     number: "03",
-    category: "Promoción y prevención",
-    title: "Promoción y prevención",
-    text: "Acciones orientadas a fortalecer prácticas de cuidado, prevención y gestión psicosocial en las organizaciones, articuladas con los hallazgos de la evaluación cuando corresponda.",
-    detail: "Orientación para dar continuidad al cuidado y al seguimiento.",
+    category: "Acompañamiento clínico B2B",
+    title: "Paquetes B2B de psicoterapia para colaboradores",
+    text: "Paquetes cerrados de psicoterapia individual para adultos financiados por la empresa, orientados a líderes, coordinadores o colaboradores clave que atraviesan desgaste laboral o crisis con impacto directo en la operación. Respaldados por terapias contextuales de tercera generación (ACT y DBT) bajo estricta confidencialidad clínica.",
+    detail: "Reserva clínica absoluta: la empresa administra el paquete, nunca accede al contenido de las sesiones.",
   },
 ];
 
+const trainingTopics = [
+  "Manejo del estrés bajo presión en áreas de alta demanda operativa.",
+  "Autorregulación emocional aplicada a la toma de decisiones y jornadas críticas.",
+  "Comunicación asertiva y gestión de conversaciones difíciles para mandos medios.",
+  "Resolución de conflictos en equipos con fricción operativa recurrente.",
+  "Primeros auxilios psicológicos y pautas de contención ante incidentes laborales.",
+];
+
 const steps = [
-  "Definición del alcance, población y condiciones de aplicación.",
-  "Planeación de la jornada y comunicación a los trabajadores.",
-  "Aplicación de los instrumentos que correspondan.",
-  "Procesamiento e interpretación de los resultados.",
-  "Presentación de hallazgos y prioridades de gestión.",
-  "Orientación sobre acciones de promoción, prevención o intervención.",
+  "Revisión del punto de partida: lectura de resultados previos de batería (ARL o proveedor externo) o definición del alcance para una nueva aplicación.",
+  "Priorización técnica de áreas, cargos y dominios con exposición en riesgo alto o muy alto.",
+  "Diseño del plan según necesidad operativa: intervención post-batería, entrenamiento práctico o paquetes B2B de psicoterapia.",
+  "Ejecución focalizada con equipos, mandos medios o colaboradores clave, resguardando siempre la confidencialidad clínica.",
+  "Seguimiento de indicadores de participación, transferencia práctica y ajuste frente a barreras reales del entorno laboral.",
+  "Entrega de informe ejecutivo de gestión y recomendaciones de monitoreo continuo para el SG-SST.",
 ];
 
 const faqs = [
   {
-    question: "¿Qué es la batería de riesgo psicosocial?",
+    question: "¿Podemos contratar la intervención si ya aplicamos la batería con la ARL u otro proveedor?",
     answer:
-      "Es un conjunto de instrumentos adoptados como referente técnico para evaluar factores de riesgo psicosocial en el trabajo. Su aplicación permite identificar condiciones que requieren gestión preventiva y seguimiento dentro de la organización.",
+      "Sí. La línea de intervención post-batería está pensada específicamente para organizaciones que ya cuentan con un diagnóstico y necesitan ejecutar planes de intervención conductual reales sobre las áreas y dominios con riesgo alto o muy alto, en lugar de dejar el informe archivado.",
   },
   {
-    question: "¿Qué relación tiene con la Resolución 2646 de 2008?",
+    question: "¿En qué se diferencian los programas de entrenamiento práctico de una charla tradicional?",
     answer:
-      "La Resolución 2646 de 2008 establece disposiciones y responsabilidades para la identificación, evaluación, prevención, intervención y monitoreo permanente de la exposición a factores de riesgo psicosocial en el trabajo.",
+      "A diferencia de las charlas masivas genéricas de una hora, los programas se estructuran como ciclos o talleres prácticos para equipos específicos alrededor de problemas operativos concretos —estrés bajo presión, autorregulación emocional, comunicación asertiva para mandos medios, resolución de conflictos y primeros auxilios psicológicos—, con foco en cambios medibles.",
   },
   {
-    question: "¿Qué establece la Resolución 2764 de 2022?",
+    question: "¿Cómo se garantiza la confidencialidad en los paquetes B2B de psicoterapia?",
     answer:
-      "La Resolución 2764 de 2022 adopta la Batería de Instrumentos para la Evaluación de Factores de Riesgo Psicosocial, la guía técnica general y protocolos específicos como referentes técnicos para la gestión de estos factores.",
+      "La empresa financia paquetes cerrados de psicoterapia individual para adultos dirigidos a líderes, coordinadores o colaboradores clave. El proceso se rige por el secreto profesional clínico: la organización recibe únicamente información administrativa sobre el uso del paquete, nunca datos clínicos ni contenido de las sesiones.",
   },
   {
-    question: "¿También se realizan capacitaciones para empresas?",
+    question: "¿Qué enfoque clínico respalda la psicoterapia B2B y la consulta privada?",
     answer:
-      "Sí. El servicio puede complementarse con capacitaciones y espacios formativos en riesgo psicosocial, prevención, manejo del estrés, bienestar emocional, autocuidado y habilidades aplicables al entorno laboral.",
+      "El acompañamiento clínico se apoya en terapias contextuales de tercera generación basadas en la evidencia, principalmente Terapia de Aceptación y Compromiso (ACT) y herramientas de Terapia Dialéctico Conductual (DBT). La atención corresponde exclusivamente a psicoterapia individual para adultos; no se realiza terapia de pareja ni de familia.",
+  },
+  {
+    question: "¿También realizan la aplicación de la batería de riesgo psicosocial?",
+    answer:
+      "Sí. Cuando la organización requiere levantar su diagnóstico por primera vez o actualizar la medición vigente, se acompaña la planeación, aplicación, procesamiento e interpretación técnica de la batería de riesgo psicosocial según el alcance acordado.",
+  },
+  {
+    question: "¿Qué relación tienen estos servicios con las Resoluciones 2646 de 2008 y 2764 de 2022?",
+    answer:
+      "La Resolución 2646 de 2008 define las responsabilidades de identificación, evaluación, prevención, intervención y monitoreo permanente del riesgo psicosocial en el trabajo. La Resolución 2764 de 2022 adopta la batería de instrumentos, la guía técnica general y los protocolos específicos que orientan tanto la evaluación como la ejecución posterior.",
   },
 ];
 
@@ -93,23 +116,26 @@ export default function RiesgoPsicosocialEmpresasPage() {
         "@type": "WebPage",
         "@id": `${pageUrl}#webpage`,
         url: pageUrl,
-        name: "Batería de riesgo psicosocial para empresas",
+        name: "Gestión e intervención de riesgo psicosocial para empresas",
         description:
-          "Aplicación de batería de riesgo psicosocial, capacitación y bienestar emocional para empresas en Colombia.",
+          "Intervención post-batería de riesgo psicosocial, entrenamiento práctico para equipos y paquetes B2B de psicoterapia clínica para empresas en Colombia.",
         inLanguage: "es-CO",
         about: {
           "@type": "Thing",
-          name: "Gestión de factores de riesgo psicosocial en el trabajo",
+          name: "Gestión e intervención de factores de riesgo psicosocial en el trabajo",
         },
       },
       {
         "@type": "Service",
         "@id": `${pageUrl}#service`,
-        name: "Aplicación de batería de riesgo psicosocial y capacitación para empresas",
+        name: "Gestión e intervención de riesgo psicosocial y programas clínicos para empresas",
+        description:
+          "Intervención post-batería de riesgo psicosocial, programas corporativos de entrenamiento práctico, paquetes B2B de psicoterapia individual (ACT/DBT) y aplicación de batería de riesgo psicosocial en Colombia.",
         serviceType: [
+          "Intervención post-batería de riesgo psicosocial",
           "Aplicación de batería de riesgo psicosocial",
-          "Capacitación en riesgo psicosocial",
-          "Bienestar emocional para empresas",
+          "Programas corporativos de entrenamiento práctico",
+          "Paquetes B2B de psicoterapia individual para colaboradores",
         ],
         provider: {
           "@type": "Person",
@@ -124,7 +150,40 @@ export default function RiesgoPsicosocialEmpresasPage() {
         },
         audience: {
           "@type": "BusinessAudience",
-          audienceType: "Empresas y organizaciones",
+          audienceType: "Empresas, áreas de talento humano y equipos de SG-SST",
+        },
+        hasOfferCatalog: {
+          "@type": "OfferCatalog",
+          name: "Líneas de servicio para empresas",
+          itemListElement: [
+            {
+              "@type": "Offer",
+              itemOffered: {
+                "@type": "Service",
+                name: "Intervención post-batería y aplicación de batería de riesgo psicosocial",
+                description:
+                  "Ejecución de planes de intervención conductual sobre hallazgos de riesgo alto o muy alto tras evaluaciones realizadas con ARL o proveedor externo, y aplicación técnica de la batería bajo Resoluciones 2646 de 2008 y 2764 de 2022.",
+              },
+            },
+            {
+              "@type": "Offer",
+              itemOffered: {
+                "@type": "Service",
+                name: "Programas corporativos de entrenamiento práctico",
+                description:
+                  "Ciclos y talleres focalizados en manejo del estrés bajo presión, autorregulación emocional, comunicación asertiva para mandos medios, resolución de conflictos y primeros auxilios psicológicos.",
+              },
+            },
+            {
+              "@type": "Offer",
+              itemOffered: {
+                "@type": "Service",
+                name: "Paquetes B2B de psicoterapia para colaboradores",
+                description:
+                  "Paquetes cerrados de psicoterapia individual para adultos financiados por la empresa para líderes, coordinadores y colaboradores clave, con confidencialidad clínica y enfoque en terapias de tercera generación (ACT y DBT).",
+              },
+            },
+          ],
         },
       },
       {
@@ -184,20 +243,20 @@ export default function RiesgoPsicosocialEmpresasPage() {
                   Servicios para empresas
                 </span>
                 <h1 className="text-4xl sm:text-5xl md:text-6xl font-serif leading-[1.04] tracking-tight text-stone-900 break-words">
-                  Batería de riesgo psicosocial y bienestar para empresas
+                  Gestión e intervención de riesgo psicosocial para empresas
                 </h1>
                 <p className="mt-5 md:mt-6 text-base sm:text-lg md:text-xl leading-7 sm:leading-8 text-stone-600 max-w-2xl">
-                  Acompañamiento profesional para organizaciones que necesitan evaluar factores de riesgo psicosocial, fortalecer su gestión preventiva y desarrollar acciones de bienestar emocional con sus equipos de trabajo.
+                  Acompañamiento técnico y clínico para organizaciones en Colombia que necesitan pasar del diagnóstico a la ejecución real: intervención post-batería, entrenamiento práctico para equipos, paquetes B2B de psicoterapia y aplicación de la batería de riesgo psicosocial.
                 </p>
 
                 <div className="mt-7 flex flex-col sm:flex-row gap-3.5 sm:items-center">
                   <a
-                    href="https://wa.link/2x3i8s"
+                    href={WHATSAPP_URL}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 rounded-full bg-teal-700 px-7 py-3.5 text-base font-bold !text-white shadow-lg shadow-teal-900/15 transition-all hover:-translate-y-0.5 hover:bg-teal-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-300"
                   >
-                    Solicitar cotización
+                    Solicitar diagnóstico o cotización
                     <ArrowRight size={18} aria-hidden="true" />
                   </a>
                   <a
@@ -209,10 +268,10 @@ export default function RiesgoPsicosocialEmpresasPage() {
                 </div>
 
                 <div className="mt-7 flex flex-wrap gap-2.5 text-xs sm:text-sm font-semibold text-stone-700">
-                  <span className="rounded-full border border-stone-200/90 bg-white/90 px-4 py-1.5">Batería de riesgo psicosocial</span>
-                  <span className="rounded-full border border-stone-200/90 bg-white/90 px-4 py-1.5">Capacitaciones</span>
-                  <span className="rounded-full border border-stone-200/90 bg-white/90 px-4 py-1.5">Bienestar emocional</span>
-                  <span className="rounded-full border border-stone-200/90 bg-white/90 px-4 py-1.5">SG-SST</span>
+                  <span className="rounded-full border border-stone-200/90 bg-white/90 px-4 py-1.5">Intervención post-batería</span>
+                  <span className="rounded-full border border-stone-200/90 bg-white/90 px-4 py-1.5">Entrenamiento práctico</span>
+                  <span className="rounded-full border border-stone-200/90 bg-white/90 px-4 py-1.5">Psicoterapia B2B (ACT/DBT)</span>
+                  <span className="rounded-full border border-stone-200/90 bg-white/90 px-4 py-1.5">Batería y SG-SST</span>
                 </div>
               </div>
 
@@ -262,10 +321,10 @@ export default function RiesgoPsicosocialEmpresasPage() {
                 </div>
                 <div className="grid gap-4 md:grid-cols-2 md:gap-8">
                   <p className="!text-stone-100/90 leading-7 md:leading-8">
-                    El servicio toma como referencia la Resolución 2646 de 2008, que establece responsabilidades frente a la identificación, evaluación, prevención, intervención y monitoreo de los factores de riesgo psicosocial en el trabajo.
+                    El trabajo se estructura con referencia a la Resolución 2646 de 2008, que establece responsabilidades no solo en la evaluación, sino en la intervención y el monitoreo permanente de la exposición a factores de riesgo psicosocial.
                   </p>
                   <p className="!text-stone-100/90 leading-7 md:leading-8">
-                    La Resolución 2764 de 2022 adopta la batería de instrumentos, la guía técnica general y protocolos específicos para la gestión de estos factores en la población trabajadora.
+                    La Resolución 2764 de 2022 adopta la batería de instrumentos, la guía técnica general y protocolos específicos para traducir los hallazgos en acciones concretas dentro del SG-SST.
                   </p>
                 </div>
               </div>
@@ -276,18 +335,18 @@ export default function RiesgoPsicosocialEmpresasPage() {
         <section aria-labelledby="servicios-empresas" className="px-5 sm:px-6 py-20 md:py-24 bg-white">
           <div className="max-w-7xl mx-auto">
             <div className="max-w-3xl">
-              <span className="text-xs uppercase tracking-[0.18em] font-bold text-teal-700">Servicios para empresas</span>
+              <span className="text-xs uppercase tracking-[0.18em] font-bold text-teal-700">Líneas de servicio</span>
               <h2 id="servicios-empresas" className="mt-4 text-3xl md:text-5xl font-serif leading-tight">
-                Evaluar, formar y prevenir: tres líneas de acompañamiento
+                Del informe diagnóstico a la intervención conductual real
               </h2>
               <p className="mt-5 text-lg leading-8 text-stone-600">
-                La batería de riesgo psicosocial, las capacitaciones y las acciones de promoción y prevención pueden desarrollarse de manera independiente o complementaria, según las necesidades de la organización. Cuando se articulan, los hallazgos orientan las prioridades y las acciones de cuidado.
+                Cada línea corporativa atiende una brecha operativa específica y puede contratarse de forma independiente o articulada según el estado actual de tu organización. A estas se suma una línea clínica privada complementaria para referenciación o acceso directo.
               </p>
             </div>
 
             <div className="mt-12 overflow-hidden rounded-[1.75rem] bg-[linear-gradient(145deg,#173d38_0%,#102c29_100%)] p-4 shadow-[0_30px_80px_-50px_rgba(13,55,50,0.65)] sm:p-6 md:rounded-[2rem] md:p-8">
               <div className="grid gap-4 lg:grid-cols-3 lg:gap-5">
-                {serviceItems.map((item, index) => {
+                {b2bServiceItems.map((item, index) => {
                   const Icon = item.icon;
                   return (
                     <article key={item.title} className="flex h-full flex-col rounded-[1.4rem] border border-white/15 bg-white/[0.045] p-6 sm:p-7">
@@ -310,6 +369,45 @@ export default function RiesgoPsicosocialEmpresasPage() {
                 })}
               </div>
             </div>
+
+            <article className="mt-6 rounded-[1.75rem] md:rounded-[2rem] border border-stone-200 bg-[#fffcf8] p-6 sm:p-8 md:p-10">
+              <div className="grid gap-6 lg:grid-cols-[1fr_auto] lg:items-center lg:gap-10">
+                <div>
+                  <div className="flex flex-wrap items-center gap-3">
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-teal-200 bg-teal-50 text-teal-800">
+                      <AnimatedLineIcon delayMs={200}>
+                        <UserRound size={20} aria-hidden="true" />
+                      </AnimatedLineIcon>
+                    </span>
+                    <span className="text-xs font-bold uppercase tracking-[0.16em] text-teal-700">
+                      04 · Línea clínica complementaria · Acceso directo o referenciación
+                    </span>
+                  </div>
+                  <h3 className="mt-4 font-serif text-2xl sm:text-3xl leading-tight text-stone-900">
+                    Psicoterapia individual privada (presencial en Manizales y online)
+                  </h3>
+                  <p className="mt-3 text-base leading-7 text-stone-600 max-w-3xl">
+                    Para adultos que buscan acompañamiento psicológico por cuenta propia —o colaboradores que talento humano prefiere referenciar fuera de un paquete corporativo—, está disponible la consulta clínica privada presencial en Manizales y online para toda Colombia. Se atiende exclusivamente psicoterapia individual para adultos (no se presta terapia de pareja ni terapia de familia), desde terapias contextuales de tercera generación (ACT y DBT).
+                  </p>
+                </div>
+
+                <div className="flex flex-col sm:flex-row lg:flex-col gap-3 shrink-0">
+                  <Link
+                    href="/psicoterapia-online"
+                    className="inline-flex items-center justify-center gap-2 rounded-full border border-teal-700 bg-teal-700 px-6 py-3 text-sm font-bold !text-white transition-all hover:-translate-y-0.5 hover:bg-teal-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-200"
+                  >
+                    Ver psicoterapia individual
+                    <ArrowRight size={16} aria-hidden="true" />
+                  </Link>
+                  <Link
+                    href="/motivos-de-consulta"
+                    className="inline-flex items-center justify-center gap-2 rounded-full border border-stone-300 bg-white px-6 py-3 text-sm font-semibold text-stone-700 transition-colors hover:border-teal-400 hover:text-teal-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-200"
+                  >
+                    Motivos de consulta
+                  </Link>
+                </div>
+              </div>
+            </article>
           </div>
         </section>
 
@@ -317,9 +415,9 @@ export default function RiesgoPsicosocialEmpresasPage() {
           <div className="max-w-7xl mx-auto grid lg:grid-cols-[0.8fr_1.2fr] gap-12 lg:gap-16">
             <div>
               <span className="text-xs uppercase tracking-[0.18em] font-bold text-teal-700">Proceso de trabajo</span>
-              <h2 className="mt-4 text-3xl md:text-5xl font-serif leading-tight">De la evaluación a una lectura útil para la empresa</h2>
+              <h2 className="mt-4 text-3xl md:text-5xl font-serif leading-tight">De los resultados de la batería a la ejecución medible</h2>
               <p className="mt-5 text-stone-600 text-lg leading-8">
-                Cada organización tiene una realidad distinta. Por eso el alcance se define antes de iniciar, considerando población, condiciones de trabajo, necesidades de comunicación y objetivos de la evaluación.
+                Tanto si tu empresa ya cuenta con la medición de su ARL como si necesita aplicar la batería desde cero, el alcance se define antes de iniciar según población, áreas críticas y prioridades operativas.
               </p>
             </div>
 
@@ -337,19 +435,13 @@ export default function RiesgoPsicosocialEmpresasPage() {
         <section className="px-5 sm:px-6 py-20 md:py-24 bg-white">
           <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
             <div>
-              <span className="text-xs uppercase tracking-[0.18em] font-bold text-teal-700">Capacitación y bienestar</span>
-              <h2 className="mt-4 text-3xl md:text-5xl font-serif leading-tight">Capacitaciones en riesgo psicosocial y bienestar emocional</h2>
+              <span className="text-xs uppercase tracking-[0.18em] font-bold text-teal-700">Entrenamiento práctico</span>
+              <h2 className="mt-4 text-3xl md:text-5xl font-serif leading-tight">Programas aplicados a problemas operativos, no charlas genéricas</h2>
               <p className="mt-5 text-lg leading-8 text-stone-600">
-                Las capacitaciones pueden desarrollarse como complemento de una evaluación o como actividades independientes de promoción y prevención. El contenido se ajusta al tipo de población y a las necesidades de la organización.
+                En lugar de conferencias masivas de una hora con bajo impacto en el puesto de trabajo, los ciclos de entrenamiento se trabajan con grupos acotados y escenarios reales del equipo para consolidar habilidades transferibles.
               </p>
               <ul className="mt-7 space-y-4">
-                {[
-                  "Comprensión de los factores de riesgo psicosocial en el trabajo.",
-                  "Manejo del estrés y recuperación frente a la sobrecarga.",
-                  "Bienestar emocional y autocuidado en contextos laborales.",
-                  "Herramientas para líderes y equipos frente a demandas psicosociales.",
-                  "Promoción de prácticas de trabajo más saludables.",
-                ].map((item, index) => (
+                {trainingTopics.map((item, index) => (
                   <li key={item} className="flex items-start gap-3 text-stone-700 leading-7">
                     <AnimatedLineIcon delayMs={Math.min(index, 4) * 70} className="mt-1 shrink-0">
                       <CheckCircle2 size={20} className="text-teal-700" aria-hidden="true" />
@@ -361,9 +453,17 @@ export default function RiesgoPsicosocialEmpresasPage() {
             </div>
 
             <div className="rounded-[1.75rem] md:rounded-[2rem] bg-[linear-gradient(145deg,#11100f_0%,#070706_100%)] text-white p-6 sm:p-8 md:p-10 ring-1 ring-white/10 shadow-xl shadow-stone-300/20">
-              <h3 className="text-2xl sm:text-3xl font-serif text-white leading-tight">Experiencia profesional aplicada al entorno laboral</h3>
+              <span className="text-xs font-bold uppercase tracking-[0.18em] text-teal-300">
+                Dirección técnica y reserva clínica
+              </span>
+              <h3 className="mt-3 text-2xl sm:text-3xl font-serif text-white leading-tight">
+                Respaldo clínico basado en evidencia y confidencialidad garantizada
+              </h3>
               <p className="mt-5 text-stone-200 leading-8">
-                El servicio es liderado por Jefferson Bastidas Mejía, psicólogo y especialista en Salud Ocupacional, con experiencia profesional y formación complementaria en psicología clínica basada en la evidencia y terapias de tercera generación.
+                Las intervenciones son dirigidas por Jefferson Bastidas Mejía, psicólogo y especialista en Salud Ocupacional, con formación en psicología clínica basada en la evidencia y terapias contextuales de tercera generación (ACT y DBT).
+              </p>
+              <p className="mt-4 text-stone-300 leading-7 text-sm sm:text-base border-t border-white/10 pt-4">
+                En los paquetes B2B de psicoterapia para colaboradores, la empresa financia un cupo cerrado de sesiones para líderes o cargos clave, mientras el contenido terapéutico y la historia clínica permanecen bajo estricto secreto profesional.
               </p>
               <Link
                 href="/sobre-jefferson-bastidas"
@@ -379,7 +479,7 @@ export default function RiesgoPsicosocialEmpresasPage() {
           <div className="max-w-4xl mx-auto">
             <div className="text-center max-w-2xl mx-auto mb-12">
               <span className="text-xs uppercase tracking-[0.18em] font-bold text-teal-700">Preguntas frecuentes</span>
-              <h2 className="mt-4 text-3xl md:text-5xl font-serif">Antes de solicitar el servicio</h2>
+              <h2 className="mt-4 text-3xl md:text-5xl font-serif">Criterios técnicos antes de iniciar</h2>
             </div>
 
             <div className="space-y-4">
@@ -398,20 +498,20 @@ export default function RiesgoPsicosocialEmpresasPage() {
 
         <section className="px-5 sm:px-6 pb-24 bg-[#fffcf8]">
           <div className="max-w-5xl mx-auto rounded-[1.75rem] md:rounded-[2rem] bg-[linear-gradient(145deg,#155e56_0%,#0f4f49_100%)] text-white p-7 sm:p-9 md:p-12 text-center ring-1 ring-white/10 shadow-2xl shadow-teal-900/10">
-            <span className="text-teal-100 text-xs font-bold uppercase tracking-[0.18em]">Para empresas y organizaciones</span>
+            <span className="text-teal-100 text-xs font-bold uppercase tracking-[0.18em]">Diagnóstico y cotización</span>
             <h2 className="mt-4 text-3xl sm:text-4xl md:text-5xl font-serif text-white leading-tight max-w-3xl mx-auto">
-              Conversemos sobre el alcance que necesita tu organización
+              Definamos el alcance que necesita tu operación
             </h2>
             <p className="mt-5 text-stone-100/90 text-base sm:text-lg leading-8 max-w-2xl mx-auto">
-              Puedes solicitar información sobre aplicación de batería de riesgo psicosocial, capacitaciones o actividades de bienestar emocional para equipos de trabajo.
+              Solicita un diagnóstico inicial o cotización para intervención post-batería, programas de entrenamiento práctico, paquetes B2B de psicoterapia o aplicación de batería de riesgo psicosocial.
             </p>
             <a
-              href="https://wa.link/2x3i8s"
+              href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-8 inline-flex w-full sm:w-auto items-center justify-center gap-3 rounded-full bg-white px-7 py-3.5 font-bold text-[#124c46] hover:bg-teal-50 transition-all hover:-translate-y-0.5 shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/80"
             >
-              Solicitar información <ArrowRight size={18} />
+              Solicitar diagnóstico o cotización <ArrowRight size={18} />
             </a>
           </div>
         </section>
