@@ -1,0 +1,74 @@
+.wrapper {
+  --icon-delay: 0ms;
+  --icon-draw-duration: 750ms;
+  --icon-fade-duration: 500ms;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 0;
+  flex-shrink: 0;
+}
+
+/* Pre-animation state (applied only on client when IntersectionObserver is supported) */
+.wrapper[data-anim-state="ready"] {
+  opacity: 0;
+  transform: translateY(4px);
+  will-change: opacity, transform;
+}
+
+.wrapper[data-anim-state="ready"][data-anim-mode="draw"] [data-line-draw="true"] {
+  stroke-dasharray: 1.05;
+  stroke-dashoffset: 1.05;
+  will-change: stroke-dashoffset;
+}
+
+/* Entering viewport: play once */
+.wrapper[data-anim-state="visible"] {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity var(--icon-fade-duration) cubic-bezier(0.22, 1, 0.36, 1) var(--icon-delay),
+    transform var(--icon-fade-duration) cubic-bezier(0.22, 1, 0.36, 1) var(--icon-delay);
+}
+
+.wrapper[data-anim-state="visible"][data-anim-mode="draw"] [data-line-draw="true"] {
+  stroke-dasharray: 1.05;
+  stroke-dashoffset: 0;
+  transition:
+    stroke-dashoffset var(--icon-draw-duration) cubic-bezier(0.22, 1, 0.36, 1) var(--icon-delay);
+}
+
+/* Completed: completely static, no lingering dasharray or GPU promotion */
+.wrapper[data-anim-state="done"] {
+  opacity: 1;
+  transform: none;
+  will-change: auto;
+}
+
+.wrapper[data-anim-state="done"] [data-line-draw="true"] {
+  stroke-dasharray: none;
+  stroke-dashoffset: 0;
+  will-change: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wrapper,
+  .wrapper[data-anim-state="ready"],
+  .wrapper[data-anim-state="visible"],
+  .wrapper[data-anim-state="done"] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    will-change: auto !important;
+  }
+
+  .wrapper [data-line-draw="true"],
+  .wrapper[data-anim-state="ready"] [data-line-draw="true"],
+  .wrapper[data-anim-state="visible"] [data-line-draw="true"],
+  .wrapper[data-anim-state="done"] [data-line-draw="true"] {
+    stroke-dasharray: none !important;
+    stroke-dashoffset: 0 !important;
+    transition: none !important;
+    will-change: auto !important;
+  }
+}

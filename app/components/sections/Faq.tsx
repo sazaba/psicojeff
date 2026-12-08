@@ -5,6 +5,7 @@ import {
   Video,
   Wallet,
 } from "lucide-react";
+import AnimatedLineIcon from "@/app/components/ui/AnimatedLineIcon";
 
 const faqData = [
   {
@@ -110,7 +111,7 @@ export default function FAQ() {
         </div>
 
         <div className="grid gap-4">
-          {faqData.map((item) => {
+          {faqData.map((item, index) => {
             const Icon = item.icon;
 
             return (
@@ -120,7 +121,9 @@ export default function FAQ() {
               >
                 <summary className="cursor-pointer list-none p-5 md:p-7 flex items-center gap-4 md:gap-5 [&::-webkit-details-marker]:hidden">
                   <span className="shrink-0 w-10 h-10 md:w-11 md:h-11 rounded-xl bg-stone-100 text-teal-700 flex items-center justify-center">
-                    <Icon size={20} aria-hidden="true" />
+                    <AnimatedLineIcon delayMs={index * 65}>
+                      <Icon size={20} aria-hidden="true" />
+                    </AnimatedLineIcon>
                   </span>
                   <h3 className="flex-1 font-serif text-lg md:text-xl font-medium text-stone-800 text-left">
                     {item.question}

@@ -8,6 +8,7 @@ import {
   Maximize2,
   X,
 } from "lucide-react";
+import AnimatedLineIcon from "@/app/components/ui/AnimatedLineIcon";
 
 export interface CredentialItem {
   icon: "evidence" | "holistic" | "contextual";
@@ -51,7 +52,7 @@ export default function ProfessionalCredentialsClient({
   return (
     <>
       <div className="flex flex-col gap-4 md:gap-6">
-        {credentials.map((credential) => {
+        {credentials.map((credential, index) => {
           const Icon = iconMap[credential.icon];
 
           return (
@@ -66,7 +67,9 @@ export default function ProfessionalCredentialsClient({
 
               <div className="flex flex-col md:flex-row gap-4 md:gap-5 items-center md:items-start text-center md:text-left pl-0 md:pl-3 relative z-10 pointer-events-none">
                 <div className="mt-1 opacity-70 group-hover:scale-110 group-hover:opacity-100 transition-all duration-300 flex-shrink-0">
-                  <Icon size={32} />
+                  <AnimatedLineIcon delayMs={index * 75}>
+                    <Icon size={32} aria-hidden="true" />
+                  </AnimatedLineIcon>
                 </div>
 
                 <div className="w-full relative pr-6">

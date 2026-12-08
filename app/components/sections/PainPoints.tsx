@@ -9,6 +9,7 @@ import {
   ShieldAlert,
   Waves,
 } from "lucide-react";
+import AnimatedLineIcon from "@/app/components/ui/AnimatedLineIcon";
 
 const painPoints = [
   {
@@ -66,7 +67,7 @@ export default function PainPoints() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6">
-          {painPoints.map((item) => {
+          {painPoints.map((item, index) => {
             const Icon = item.icon;
             return (
               <Link
@@ -77,7 +78,9 @@ export default function PainPoints() {
                 <div>
                   <div className="flex items-center justify-between mb-5">
                     <div className="w-12 h-12 rounded-2xl bg-teal-50 text-teal-700 flex items-center justify-center group-hover:bg-teal-100/80 transition-colors">
-                      <Icon size={24} strokeWidth={1.7} aria-hidden="true" />
+                      <AnimatedLineIcon delayMs={(index % 3) * 75}>
+                        <Icon size={24} strokeWidth={1.7} aria-hidden="true" />
+                      </AnimatedLineIcon>
                     </div>
                     <ArrowUpRight
                       size={18}

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, MapPin, Video } from "lucide-react";
+import AnimatedLineIcon from "@/app/components/ui/AnimatedLineIcon";
 import { ONLINE_CITY_ROUTES } from "@/lib/seo/onlineCities";
 
 type HomeOnlineCitiesProps = {
@@ -13,7 +14,10 @@ export default function HomeOnlineCities({ showExploreLink = true }: HomeOnlineC
       <div className="mx-auto max-w-7xl">
         <div className="mx-auto max-w-3xl text-center">
           <span className="inline-flex items-center gap-2 rounded-full border border-teal-200 bg-white px-4 py-2 text-xs font-bold uppercase tracking-[0.16em] text-teal-800 shadow-sm">
-            <Video size={15} aria-hidden="true" /> Psicoterapia 100 % online
+            <AnimatedLineIcon>
+              <Video size={15} aria-hidden="true" />
+            </AnimatedLineIcon>
+            Psicoterapia 100 % online
           </span>
           <h2 id="online-cities-heading" className="mt-6 font-serif text-3xl font-semibold leading-tight tracking-tight text-stone-900 sm:text-4xl md:text-5xl">
             Psicoterapia virtual desde tu ciudad
@@ -23,7 +27,7 @@ export default function HomeOnlineCities({ showExploreLink = true }: HomeOnlineC
           </p>
         </div>
         <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
-          {ONLINE_CITY_ROUTES.map((city) => (
+          {ONLINE_CITY_ROUTES.map((city, index) => (
               <Link
                 key={city.key}
                 href={city.path}
@@ -32,7 +36,9 @@ export default function HomeOnlineCities({ showExploreLink = true }: HomeOnlineC
                 <div className="pointer-events-none absolute -right-8 -top-12 h-36 w-36 rounded-full bg-teal-50 opacity-70 blur-2xl" aria-hidden="true" />
                 <div className="relative flex items-center justify-between">
                   <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-teal-50 text-teal-700">
-                    <MapPin size={21} aria-hidden="true" />
+                    <AnimatedLineIcon delayMs={index * 75}>
+                      <MapPin size={21} aria-hidden="true" />
+                    </AnimatedLineIcon>
                   </span>
                   <ArrowUpRight
                     size={18}

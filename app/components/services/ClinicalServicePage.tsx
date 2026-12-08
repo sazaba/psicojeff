@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, CheckCircle2, MessageCircle, MinusCircle } from "lucide-react";
+import AnimatedLineIcon from "@/app/components/ui/AnimatedLineIcon";
 import Navbar from "@/app/components/ui/Navbar";
 import Footer from "@/app/components/sections/Footer";
 import { AUTHOR_NAME, SITE_URL } from "@/lib/seo/metadata";
@@ -47,20 +48,24 @@ export function ServiceBulletList({
 }) {
   return (
     <ul className="mt-5 space-y-3.5 text-base leading-7 text-stone-700 md:text-[17px]">
-      {items.map((item) => (
+      {items.map((item, index) => (
         <li key={item.lead ? `${item.lead}-${item.text}` : item.text} className="flex items-start gap-3">
           {variant === "positive" ? (
-            <CheckCircle2
-              size={20}
-              className="mt-1 shrink-0 text-teal-700"
-              aria-hidden="true"
-            />
+            <AnimatedLineIcon delayMs={Math.min(index, 4) * 70} className="mt-1 shrink-0">
+              <CheckCircle2
+                size={20}
+                className="text-teal-700"
+                aria-hidden="true"
+              />
+            </AnimatedLineIcon>
           ) : variant === "negative" ? (
-            <MinusCircle
-              size={20}
-              className="mt-1 shrink-0 text-stone-400"
-              aria-hidden="true"
-            />
+            <AnimatedLineIcon delayMs={Math.min(index, 4) * 70} className="mt-1 shrink-0">
+              <MinusCircle
+                size={20}
+                className="text-stone-400"
+                aria-hidden="true"
+              />
+            </AnimatedLineIcon>
           ) : (
             <span
               className="mt-2.5 h-2 w-2 shrink-0 rounded-full bg-teal-600"

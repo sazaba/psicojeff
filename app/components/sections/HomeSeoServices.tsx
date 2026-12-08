@@ -14,6 +14,7 @@ import {
   Video,
   Waves,
 } from "lucide-react";
+import AnimatedLineIcon from "@/app/components/ui/AnimatedLineIcon";
 
 const pathways = [
   {
@@ -99,7 +100,9 @@ export default function HomeSeoServices() {
             transition={{ duration: 0.55 }}
           >
             <span className="inline-flex items-center gap-2 rounded-full border border-teal-200/80 bg-white/75 px-4 py-2 text-[11px] font-bold uppercase tracking-[0.18em] text-teal-800 shadow-sm backdrop-blur-xl">
-              <Sparkles size={15} aria-hidden="true" />
+              <AnimatedLineIcon>
+                <Sparkles size={15} aria-hidden="true" />
+              </AnimatedLineIcon>
               Explora tu camino
             </span>
             <h2
@@ -231,7 +234,9 @@ export default function HomeSeoServices() {
                       <div aria-hidden="true" className="pointer-events-none absolute -right-9 -top-10 h-28 w-28 rounded-full bg-teal-100/75 blur-2xl" />
                       <div className="relative flex items-center justify-between gap-3">
                         <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border border-white bg-white/90 text-teal-800 shadow-sm">
-                          <Icon size={21} strokeWidth={1.7} aria-hidden="true" />
+                          <AnimatedLineIcon delayMs={(index % 2) * 75}>
+                            <Icon size={21} strokeWidth={1.7} aria-hidden="true" />
+                          </AnimatedLineIcon>
                         </span>
                         <ArrowUpRight
                           size={19}

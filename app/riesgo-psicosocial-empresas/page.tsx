@@ -13,6 +13,7 @@ import Headerpsicojeff from "@/app/assets/Headerpsicojeff.webp";
 import orbitStyles from "@/app/components/sections/HeroOrbit.module.css";
 import Navbar from "@/app/components/ui/Navbar";
 import Footer from "@/app/components/sections/Footer";
+import AnimatedLineIcon from "@/app/components/ui/AnimatedLineIcon";
 import { buildSeoMetadata, SITE_URL } from "@/lib/seo/metadata";
 
 export const metadata = buildSeoMetadata({
@@ -177,7 +178,9 @@ export default function RiesgoPsicosocialEmpresasPage() {
             <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1.12fr)_minmax(0,0.88fr)] gap-10 lg:gap-14 items-center">
               <div className="min-w-0 text-left">
                 <span className="inline-flex items-center gap-2 text-teal-700 font-bold tracking-[0.18em] text-xs uppercase mb-4 md:mb-5">
-                  <Building2 size={17} aria-hidden="true" />
+                  <AnimatedLineIcon>
+                    <Building2 size={17} aria-hidden="true" />
+                  </AnimatedLineIcon>
                   Servicios para empresas
                 </span>
                 <h1 className="text-4xl sm:text-5xl md:text-6xl font-serif leading-[1.04] tracking-tight text-stone-900 break-words">
@@ -250,7 +253,9 @@ export default function RiesgoPsicosocialEmpresasPage() {
             <div className="mt-14 lg:mt-16 rounded-[1.75rem] md:rounded-[2rem] bg-[linear-gradient(145deg,#155e56_0%,#0f4f49_100%)] text-white p-6 sm:p-8 md:p-10 shadow-2xl shadow-teal-900/10 ring-1 ring-white/10">
               <div className="grid gap-6 lg:grid-cols-[auto_1fr] lg:items-start lg:gap-8">
                 <div className="flex items-center gap-4 lg:flex-col lg:items-start">
-                  <ShieldCheck size={34} className="shrink-0 text-teal-200" aria-hidden="true" />
+                  <AnimatedLineIcon>
+                    <ShieldCheck size={34} className="shrink-0 text-teal-200" aria-hidden="true" />
+                  </AnimatedLineIcon>
                   <h2 className="text-2xl sm:text-3xl font-serif !text-white leading-tight lg:max-w-[240px]">
                     Marco técnico y normativo
                   </h2>
@@ -282,13 +287,15 @@ export default function RiesgoPsicosocialEmpresasPage() {
 
             <div className="mt-12 overflow-hidden rounded-[1.75rem] bg-[linear-gradient(145deg,#173d38_0%,#102c29_100%)] p-4 shadow-[0_30px_80px_-50px_rgba(13,55,50,0.65)] sm:p-6 md:rounded-[2rem] md:p-8">
               <div className="grid gap-4 lg:grid-cols-3 lg:gap-5">
-                {serviceItems.map((item) => {
+                {serviceItems.map((item, index) => {
                   const Icon = item.icon;
                   return (
                     <article key={item.title} className="flex h-full flex-col rounded-[1.4rem] border border-white/15 bg-white/[0.045] p-6 sm:p-7">
                       <div className="flex items-center justify-between gap-4">
                         <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-teal-200/20 bg-teal-200/10 text-teal-200">
-                          <Icon size={23} aria-hidden="true" />
+                          <AnimatedLineIcon delayMs={index * 80}>
+                            <Icon size={23} aria-hidden="true" />
+                          </AnimatedLineIcon>
                         </span>
                         <span className="text-sm font-bold tracking-widest text-teal-200/75">{item.number}</span>
                       </div>
@@ -342,9 +349,11 @@ export default function RiesgoPsicosocialEmpresasPage() {
                   "Bienestar emocional y autocuidado en contextos laborales.",
                   "Herramientas para líderes y equipos frente a demandas psicosociales.",
                   "Promoción de prácticas de trabajo más saludables.",
-                ].map((item) => (
+                ].map((item, index) => (
                   <li key={item} className="flex items-start gap-3 text-stone-700 leading-7">
-                    <CheckCircle2 size={20} className="text-teal-700 mt-1 shrink-0" />
+                    <AnimatedLineIcon delayMs={Math.min(index, 4) * 70} className="mt-1 shrink-0">
+                      <CheckCircle2 size={20} className="text-teal-700" aria-hidden="true" />
+                    </AnimatedLineIcon>
                     {item}
                   </li>
                 ))}

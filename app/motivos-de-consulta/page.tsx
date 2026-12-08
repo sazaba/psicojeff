@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 import Navbar from "@/app/components/ui/Navbar";
 import Footer from "@/app/components/sections/Footer";
+import AnimatedLineIcon from "@/app/components/ui/AnimatedLineIcon";
 import { buildSeoMetadata, SITE_URL } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = buildSeoMetadata({
@@ -188,7 +189,7 @@ export default function MotivosDeConsultaPage() {
 
         <section className="px-6 pb-24">
           <div className="mx-auto grid max-w-6xl grid-cols-1 gap-5 md:grid-cols-3">
-            {motivos.map((motivo) => {
+            {motivos.map((motivo, index) => {
               const Icon = motivo.icon;
               const cardClasses =
                 "group relative flex h-full flex-col justify-between overflow-hidden rounded-[2rem] border border-white bg-white/80 p-6 shadow-[0_20px_60px_-42px_rgba(15,23,42,0.38)] backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:border-teal-200 hover:shadow-[0_28px_70px_-38px_rgba(13,148,136,0.28)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500 md:p-7";
@@ -198,7 +199,9 @@ export default function MotivosDeConsultaPage() {
                   <div>
                     <div className="flex items-start justify-between gap-4">
                       <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-stone-950 text-white">
-                        <Icon size={20} strokeWidth={1.7} aria-hidden="true" />
+                        <AnimatedLineIcon delayMs={(index % 3) * 75}>
+                          <Icon size={20} strokeWidth={1.7} aria-hidden="true" />
+                        </AnimatedLineIcon>
                       </span>
                       <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-stone-200 bg-white text-stone-500 transition-all group-hover:border-stone-950 group-hover:bg-stone-950 group-hover:text-white">
                         {motivo.external ? (

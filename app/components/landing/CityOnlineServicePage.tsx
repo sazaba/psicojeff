@@ -8,6 +8,7 @@ import {
 import Navbar from "@/app/components/ui/Navbar";
 import Footer from "@/app/components/sections/Footer";
 import AnimatedPsychologistPhoto from "@/app/components/ui/AnimatedPsychologistPhoto";
+import AnimatedLineIcon from "@/app/components/ui/AnimatedLineIcon";
 import { AUTHOR_NAME, SITE_URL } from "@/lib/seo/metadata";
 
 export interface CityFocusCard {
@@ -316,13 +317,15 @@ export default function CityOnlineServicePage({
               </p>
 
               <ul className="mt-6 space-y-4 text-base leading-7 text-stone-700 md:text-[17px]">
-                {reasonsSection.bullets.map((item) => (
+                {reasonsSection.bullets.map((item, index) => (
                   <li key={item.lead} className="flex items-start gap-3">
-                    <CheckCircle2
-                      size={20}
-                      className="mt-1 shrink-0 text-teal-700"
-                      aria-hidden="true"
-                    />
+                    <AnimatedLineIcon delayMs={Math.min(index, 4) * 70} className="mt-1 shrink-0">
+                      <CheckCircle2
+                        size={20}
+                        className="text-teal-700"
+                        aria-hidden="true"
+                      />
+                    </AnimatedLineIcon>
                     <span>
                       <strong className="font-bold text-stone-900">
                         {item.lead}{" "}

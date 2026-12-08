@@ -1,4 +1,5 @@
 import { Compass, Gem, Sparkles, Target, Waves, Wind } from "lucide-react";
+import AnimatedLineIcon from "@/app/components/ui/AnimatedLineIcon";
 
 const approachPillars = [
   {
@@ -76,7 +77,7 @@ export default function ValueProposition() {
 
         {/* Cómo trabajamos */}
         <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
-          {approachPillars.map((item) => {
+          {approachPillars.map((item, index) => {
             const Icon = item.icon;
             return (
               <article
@@ -84,7 +85,9 @@ export default function ValueProposition() {
                 className="p-7 rounded-3xl bg-stone-900/75 border border-white/10 hover:border-teal-500/30 transition-colors"
               >
                 <div className="mb-5 inline-flex p-3 rounded-2xl bg-white/5 border border-white/10">
-                  <Icon className={`w-6 h-6 ${item.accent}`} aria-hidden="true" />
+                  <AnimatedLineIcon delayMs={index * 80}>
+                    <Icon className={`w-6 h-6 ${item.accent}`} aria-hidden="true" />
+                  </AnimatedLineIcon>
                 </div>
                 <h3 className="text-xl md:text-2xl font-serif text-white mb-1.5">
                   {item.title}
@@ -120,7 +123,7 @@ export default function ValueProposition() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-            {calmPillars.map((pillar) => {
+            {calmPillars.map((pillar, index) => {
               const Icon = pillar.icon;
               return (
                 <div
@@ -129,7 +132,9 @@ export default function ValueProposition() {
                 >
                   <div className="flex items-center gap-3 mb-3">
                     <span className="p-2 rounded-xl bg-teal-500/10 text-teal-300">
-                      <Icon className="w-5 h-5" aria-hidden="true" />
+                      <AnimatedLineIcon delayMs={index * 80}>
+                        <Icon className="w-5 h-5" aria-hidden="true" />
+                      </AnimatedLineIcon>
                     </span>
                     <div>
                       <h4 className="font-serif text-xl text-white leading-tight">

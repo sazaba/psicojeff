@@ -3,6 +3,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Globe, Loader2, MapPin, Navigation, Video } from "lucide-react";
+import AnimatedLineIcon from "@/app/components/ui/AnimatedLineIcon";
 import { ONLINE_CITY_ROUTES } from "@/lib/seo/onlineCities";
 
 const LOCATION = {
@@ -60,7 +61,9 @@ export default function Location() {
         <div className="grid grid-cols-1 lg:grid-cols-2 min-h-[460px] rounded-3xl overflow-hidden shadow-xl shadow-stone-200/70 border border-stone-200/70 bg-white">
           <div className="p-8 md:p-12 flex flex-col justify-center">
             <span className="inline-flex items-center gap-2 text-teal-700 font-bold tracking-widest text-xs uppercase mb-4">
-              <MapPin size={15} aria-hidden="true" />
+              <AnimatedLineIcon>
+                <MapPin size={15} aria-hidden="true" />
+              </AnimatedLineIcon>
               Presencial en Manizales
             </span>
 
@@ -135,7 +138,9 @@ export default function Location() {
           <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
             <div className="max-w-2xl">
               <span className="inline-flex items-center gap-2 text-teal-700 font-bold tracking-widest text-xs uppercase mb-2">
-                <Video size={15} aria-hidden="true" />
+                <AnimatedLineIcon>
+                  <Video size={15} aria-hidden="true" />
+                </AnimatedLineIcon>
                 Online en Colombia y exterior
               </span>
               <h3 className="text-2xl md:text-3xl font-serif text-stone-800">
@@ -145,7 +150,9 @@ export default function Location() {
                 Atención psicológica por videollamada para adultos desde Bogotá, Medellín, Cali, Pereira, Armenia y cualquier otra ciudad de Colombia o el exterior.
               </p>
               <p className="mt-2 inline-flex items-center gap-2 text-xs font-medium text-stone-500">
-                <Globe size={15} className="text-teal-700 shrink-0" aria-hidden="true" />
+                <AnimatedLineIcon delayMs={80}>
+                  <Globe size={15} className="text-teal-700 shrink-0" aria-hidden="true" />
+                </AnimatedLineIcon>
                 Consulta presencial únicamente en Manizales · Modalidad 100 % online para el resto del país y el exterior.
               </p>
             </div>

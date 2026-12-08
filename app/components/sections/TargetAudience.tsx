@@ -1,3 +1,5 @@
+import AnimatedLineIcon from "@/app/components/ui/AnimatedLineIcon";
+
 const cards = [
   {
     title: "Adultos en etapa productiva",
@@ -107,7 +109,9 @@ export default function TargetAudience() {
               }`}
             >
               <div className={`w-16 h-12 ${card.primary ? "text-teal-200" : "text-teal-600"}`}>
-                <CardIcon index={index} primary={card.primary} />
+                <AnimatedLineIcon delayMs={(index % 3) * 75} className="w-full h-full">
+                  <CardIcon index={index} primary={card.primary} />
+                </AnimatedLineIcon>
               </div>
               <div className="mt-8">
                 <h3 className={`text-xl font-bold font-serif mb-3 ${card.primary ? "text-white" : "text-stone-800"}`}>

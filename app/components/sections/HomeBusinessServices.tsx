@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight, Building2, ClipboardCheck, GraduationCap, HeartPulse } from "lucide-react";
+import AnimatedLineIcon from "@/app/components/ui/AnimatedLineIcon";
 
 const services = [
   {
@@ -40,7 +41,9 @@ export default function HomeBusinessServices() {
 
             <div className="relative z-10">
               <span className="inline-flex items-center gap-2 text-[0.7rem] font-bold uppercase tracking-[0.16em] text-teal-200 sm:text-xs sm:tracking-[0.18em]">
-                <Building2 size={16} className="shrink-0" />
+                <AnimatedLineIcon>
+                  <Building2 size={16} className="shrink-0" aria-hidden="true" />
+                </AnimatedLineIcon>
                 Servicios para empresas
               </span>
 
@@ -71,7 +74,7 @@ export default function HomeBusinessServices() {
 
           <div className="min-w-0 bg-[linear-gradient(145deg,#173d38_0%,#102c29_100%)] p-3 sm:p-5 md:p-7 lg:p-8">
             <div className="h-full overflow-hidden rounded-[1.35rem] border border-white/15 bg-white/[0.035] shadow-inner sm:rounded-[1.6rem]">
-              {services.map((service) => {
+              {services.map((service, index) => {
                 const Icon = service.icon;
                 return (
                   <div
@@ -79,7 +82,9 @@ export default function HomeBusinessServices() {
                     className="grid min-w-0 grid-cols-[auto_1fr] gap-4 border-b border-white/10 p-5 last:border-b-0 sm:gap-5 sm:p-6 md:p-7"
                   >
                     <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border border-teal-100/15 bg-teal-200/10 text-teal-200 sm:h-12 sm:w-12">
-                      <Icon size={22} />
+                      <AnimatedLineIcon delayMs={index * 80}>
+                        <Icon size={22} aria-hidden="true" />
+                      </AnimatedLineIcon>
                     </div>
 
                     <div className="min-w-0">

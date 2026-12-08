@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { MapPin, Video } from "lucide-react";
+import AnimatedLineIcon from "@/app/components/ui/AnimatedLineIcon";
 import FooterAdminAccess from "@/app/components/sections/FooterAdminAccess";
 
 const exploreLinks = [
@@ -58,7 +59,9 @@ export default function Footer() {
             <div className="space-y-6">
               <div className="flex items-start gap-4">
                 <div className="p-2 bg-stone-900 rounded-lg border border-stone-800 text-teal-500">
-                  <MapPin size={20} />
+                  <AnimatedLineIcon>
+                    <MapPin size={20} aria-hidden="true" />
+                  </AnimatedLineIcon>
                 </div>
                 <div>
                   <p className="text-white font-medium">Atención presencial</p>
@@ -71,7 +74,9 @@ export default function Footer() {
               </div>
               <div className="flex items-start gap-4">
                 <div className="p-2 bg-stone-900 rounded-lg border border-stone-800 text-teal-400">
-                  <Video size={20} aria-hidden="true" />
+                  <AnimatedLineIcon delayMs={80}>
+                    <Video size={20} aria-hidden="true" />
+                  </AnimatedLineIcon>
                 </div>
                 <div>
                   <p className="text-white font-medium">Psicoterapia online en toda Colombia</p>
