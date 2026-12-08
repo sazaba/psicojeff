@@ -2,7 +2,8 @@
 
 import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { ArrowRight, Globe, Loader2, MapPin, Navigation, Video } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Globe, Loader2, MapPin, Navigation, Video } from "lucide-react";
+import { ONLINE_CITY_ROUTES } from "@/lib/seo/onlineCities";
 
 const LOCATION = {
   name: "Centro Médico Santa Elena",
@@ -127,7 +128,10 @@ export default function Location() {
         </div>
 
         {/* Psicoterapia online en Colombia y exterior */}
-        <div className="mt-8 rounded-3xl border border-teal-100 bg-gradient-to-b from-[#f6fcf9] to-white p-6 md:p-10 shadow-sm">
+        <div
+          id="ciudades-online"
+          className="mt-8 rounded-3xl border border-teal-100 bg-gradient-to-b from-[#f6fcf9] to-white p-6 md:p-10 shadow-sm"
+        >
           <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
             <div className="max-w-2xl">
               <span className="inline-flex items-center gap-2 text-teal-700 font-bold tracking-widest text-xs uppercase mb-2">
@@ -160,6 +164,29 @@ export default function Location() {
               </Link>
             </div>
           </div>
+
+          <nav
+            aria-label="Psicoterapia online por ciudad"
+            className="mt-6 pt-5 border-t border-teal-100/80 flex flex-wrap items-center gap-2.5"
+          >
+            <span className="text-xs font-semibold uppercase tracking-[0.14em] text-stone-500 mr-1">
+              Atención 100 % online en:
+            </span>
+            {ONLINE_CITY_ROUTES.map((city) => (
+              <Link
+                key={city.key}
+                href={city.path}
+                className="group inline-flex items-center gap-1.5 rounded-full border border-teal-200/80 bg-white px-3.5 py-1.5 text-xs font-semibold text-stone-700 transition hover:border-teal-400 hover:bg-teal-50/70 hover:text-teal-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500"
+              >
+                <span>{city.name}</span>
+                <ArrowUpRight
+                  size={13}
+                  className="text-teal-700/70 group-hover:text-teal-800 transition-colors"
+                  aria-hidden="true"
+                />
+              </Link>
+            ))}
+          </nav>
         </div>
       </div>
     </section>

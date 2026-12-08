@@ -48,31 +48,6 @@ const nextConfig: NextConfig = {
         destination: "https://psicologojeffersonbastidas.com/:path*",
         permanent: true,
       },
-      {
-        source: "/psicologo-online-pereira",
-        destination: "/psicoterapia-online",
-        statusCode: 301,
-      },
-      {
-        source: "/psicologo-online-armenia",
-        destination: "/psicoterapia-online",
-        statusCode: 301,
-      },
-      {
-        source: "/psicologo-online-medellin",
-        destination: "/psicoterapia-online",
-        statusCode: 301,
-      },
-      {
-        source: "/psicologo-online-bogota",
-        destination: "/psicoterapia-online",
-        statusCode: 301,
-      },
-      {
-        source: "/psicologo-online-cali",
-        destination: "/psicoterapia-online",
-        statusCode: 301,
-      },
     ];
   },
   async headers() {

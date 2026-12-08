@@ -1,13 +1,6 @@
 import Link from "next/link";
-import { ArrowRight, MapPin, Video } from "lucide-react";
-
-const onlineCities = [
-  { key: "pereira", name: "Pereira", department: "Risaralda" },
-  { key: "armenia", name: "Armenia", department: "Quindío" },
-  { key: "medellin", name: "Medellín", department: "Antioquia" },
-  { key: "bogota", name: "Bogotá", department: "Bogotá D. C." },
-  { key: "cali", name: "Cali", department: "Valle del Cauca" },
-] as const;
+import { ArrowRight, ArrowUpRight, MapPin, Video } from "lucide-react";
+import { ONLINE_CITY_ROUTES } from "@/lib/seo/onlineCities";
 
 type HomeOnlineCitiesProps = {
   showExploreLink?: boolean;
@@ -30,22 +23,30 @@ export default function HomeOnlineCities({ showExploreLink = true }: HomeOnlineC
           </p>
         </div>
         <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
-          {onlineCities.map((city) => (
-              <div
+          {ONLINE_CITY_ROUTES.map((city) => (
+              <Link
                 key={city.key}
-                className="relative flex min-h-[158px] flex-col justify-between overflow-hidden rounded-[1.75rem] border border-teal-100 bg-white/95 p-6 shadow-[0_16px_46px_-34px_rgba(15,23,42,0.32)]"
+                href={city.path}
+                className="group relative flex min-h-[158px] flex-col justify-between overflow-hidden rounded-[1.75rem] border border-teal-100 bg-white/95 p-6 shadow-[0_16px_46px_-34px_rgba(15,23,42,0.32)] transition hover:border-teal-300 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500"
               >
                 <div className="pointer-events-none absolute -right-8 -top-12 h-36 w-36 rounded-full bg-teal-50 opacity-70 blur-2xl" aria-hidden="true" />
-                <span className="relative flex h-11 w-11 items-center justify-center rounded-2xl bg-teal-50 text-teal-700">
-                  <MapPin size={21} aria-hidden="true" />
-                </span>
+                <div className="relative flex items-center justify-between">
+                  <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-teal-50 text-teal-700">
+                    <MapPin size={21} aria-hidden="true" />
+                  </span>
+                  <ArrowUpRight
+                    size={18}
+                    className="text-stone-400 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-teal-700"
+                    aria-hidden="true"
+                  />
+                </div>
                 <div className="relative mt-5">
-                  <h3 className="font-serif text-[1.55rem] font-semibold leading-tight text-stone-900">
+                  <h3 className="font-serif text-[1.55rem] font-semibold leading-tight text-stone-900 group-hover:text-teal-800 transition-colors">
                     {city.name}
                   </h3>
                   <p className="mt-1 text-sm text-stone-500">{city.department} · Modalidad virtual</p>
                 </div>
-              </div>
+              </Link>
           ))}
         </div>
         {showExploreLink ? (

@@ -1,6 +1,7 @@
 import { MetadataRoute } from "next";
 import { prisma } from "@/lib/prisma";
 import { glossaryTerms } from "@/lib/seo/glossary";
+import { ONLINE_CITY_ROUTES } from "@/lib/seo/onlineCities";
 
 const baseUrl = "https://psicologojeffersonbastidas.com";
 
@@ -25,6 +26,11 @@ const pillarRoutes: MetadataRoute.Sitemap = [
     changeFrequency: "monthly",
     priority: 0.9,
   },
+  ...ONLINE_CITY_ROUTES.map((city) => ({
+    url: `${baseUrl}${city.path}`,
+    changeFrequency: "monthly" as const,
+    priority: 0.75,
+  })),
   {
     url: `${baseUrl}/ansiedad-manizales`,
     changeFrequency: "monthly",
