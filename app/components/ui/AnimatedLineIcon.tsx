@@ -5,9 +5,9 @@ import styles from "./AnimatedLineIcon.module.css";
 
 export interface AnimatedLineIconProps {
   children: ReactNode;
-  /** Optional stagger delay in ms (recommended 60–90 ms per card in a row). */
+  /** Optional stagger delay in ms (recommended 80–100 ms per card in a row). */
   delayMs?: number;
-  /** Stroke drawing duration in ms (recommended 600–850 ms). Defaults to 750. */
+  /** Stroke drawing duration in ms. Defaults to 1500. */
   durationMs?: number;
   /** Force subtle fade+translateY entrance instead of stroke drawing. */
   variant?: "auto" | "fade";
@@ -58,7 +58,7 @@ function prepareDrawableShapes(svg: SVGSVGElement): number {
 export default function AnimatedLineIcon({
   children,
   delayMs = 0,
-  durationMs = 750,
+  durationMs = 1500,
   variant = "auto",
   className,
 }: AnimatedLineIconProps) {
@@ -104,7 +104,7 @@ export default function AnimatedLineIcon({
         rafId2 = window.requestAnimationFrame(() => {
           el.dataset.animState = "visible";
 
-          const totalDuration = Math.max(durationMs, 500) + Math.max(delayMs, 0) + 120;
+          const totalDuration = Math.max(durationMs, 450) + Math.max(delayMs, 0) + 150;
           doneTimer = setTimeout(() => {
             el.dataset.animState = "done";
           }, totalDuration);
@@ -120,7 +120,7 @@ export default function AnimatedLineIcon({
           triggerAnimation();
         }
       },
-      { threshold: 0.2 }
+      { rootMargin: "0px 0px -12% 0px", threshold: 0.4 }
     );
 
     observer.observe(el);

@@ -1,7 +1,8 @@
 .wrapper {
   --icon-delay: 0ms;
-  --icon-draw-duration: 750ms;
-  --icon-fade-duration: 500ms;
+  --icon-draw-duration: 1500ms;
+  --icon-fade-duration: 250ms;
+  --icon-move-duration: 450ms;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -27,15 +28,15 @@
   opacity: 1;
   transform: translateY(0);
   transition:
-    opacity var(--icon-fade-duration) cubic-bezier(0.22, 1, 0.36, 1) var(--icon-delay),
-    transform var(--icon-fade-duration) cubic-bezier(0.22, 1, 0.36, 1) var(--icon-delay);
+    opacity var(--icon-fade-duration) ease-out var(--icon-delay),
+    transform var(--icon-move-duration) cubic-bezier(0.22, 1, 0.36, 1) var(--icon-delay);
 }
 
 .wrapper[data-anim-state="visible"][data-anim-mode="draw"] [data-line-draw="true"] {
   stroke-dasharray: 1.05;
   stroke-dashoffset: 0;
   transition:
-    stroke-dashoffset var(--icon-draw-duration) cubic-bezier(0.22, 1, 0.36, 1) var(--icon-delay);
+    stroke-dashoffset var(--icon-draw-duration) cubic-bezier(0.37, 0, 0.63, 1) var(--icon-delay);
 }
 
 /* Completed: completely static, no lingering dasharray or GPU promotion */
