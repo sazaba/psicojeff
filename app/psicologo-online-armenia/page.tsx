@@ -64,6 +64,7 @@ export default function PsicologoOnlineArmeniaPage() {
       ]}
       heroCtaLabel="Solicitar espacio de 90 a 120 min"
       heroMetaNote="Modalidad 100 % virtual desde Manizales · Tarifa $100.000 COP por sesión"
+      photoAlt="Jefferson Bastidas Mejía, psicólogo clínico en modalidad online para adultos en Armenia"
       whatsappHref={WHATSAPP_HREF}
       focusSection={{
         heading: "Por qué 90 a 120 minutos cambian la calidad del trabajo clínico",

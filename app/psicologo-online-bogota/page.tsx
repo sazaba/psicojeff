@@ -64,6 +64,7 @@ export default function PsicologoOnlineBogotaPage() {
       ]}
       heroCtaLabel="Consultar agenda para Bogotá"
       heroMetaNote="100 % virtual desde Manizales · Sesiones de 90 a 120 min · $100.000 COP"
+      photoAlt="Jefferson Bastidas Mejía, psicólogo online para psicoterapia individual de adultos en Bogotá"
       whatsappHref={WHATSAPP_HREF}
       focusSection={{
         heading: "Estándares que sostienen la eficacia de la psicoterapia 100 % virtual",

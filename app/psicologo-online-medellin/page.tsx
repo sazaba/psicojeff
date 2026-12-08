@@ -64,6 +64,7 @@ export default function PsicologoOnlineMedellinPage() {
       ]}
       heroCtaLabel="Consultar disponibilidad desde Medellín"
       heroMetaNote="Atención 100 % online desde Manizales · Bloques de 90 a 120 min · $100.000 COP"
+      photoAlt="Jefferson Bastidas Mejía, psicólogo online para adultos en Medellín con enfoque ACT y DBT"
       whatsappHref={WHATSAPP_HREF}
       focusSection={{
         heading: "Intervención clínica frente a la autoexigencia y el agotamiento",

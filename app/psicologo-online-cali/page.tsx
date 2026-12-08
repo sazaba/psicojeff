@@ -64,6 +64,7 @@ export default function PsicologoOnlineCaliPage() {
       ]}
       heroCtaLabel="Iniciar valoración online desde Cali"
       heroMetaNote="Atención 100 % virtual desde Manizales · 90 a 120 min · $100.000 COP"
+      photoAlt="Jefferson Bastidas Mejía, psicólogo online para procesos individuales con adultos en Cali"
       whatsappHref={WHATSAPP_HREF}
       focusSection={{
         heading: "Pilares de un proceso individual orientado a resultados conductuales",

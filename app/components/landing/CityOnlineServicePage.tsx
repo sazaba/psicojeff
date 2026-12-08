@@ -7,6 +7,7 @@ import {
 } from "lucide-react";
 import Navbar from "@/app/components/ui/Navbar";
 import Footer from "@/app/components/sections/Footer";
+import AnimatedPsychologistPhoto from "@/app/components/ui/AnimatedPsychologistPhoto";
 import { AUTHOR_NAME, SITE_URL } from "@/lib/seo/metadata";
 
 export interface CityFocusCard {
@@ -51,6 +52,7 @@ export interface CityOnlineServicePageProps {
   introParagraphs: string[];
   heroCtaLabel: string;
   heroMetaNote: string;
+  photoAlt: string;
   whatsappHref: string;
   focusSection: {
     heading: string;
@@ -91,6 +93,7 @@ export default function CityOnlineServicePage({
   introParagraphs,
   heroCtaLabel,
   heroMetaNote,
+  photoAlt,
   whatsappHref,
   focusSection,
   reasonsSection,
@@ -200,8 +203,8 @@ export default function CityOnlineServicePage({
       <Navbar />
 
       <main>
-        <section className="border-b border-stone-200/70 bg-gradient-to-b from-teal-50/60 to-[#fffcf8] px-6 pb-16 pt-32 md:pb-20 md:pt-40">
-          <div className="mx-auto max-w-4xl">
+        <section className="overflow-x-clip border-b border-stone-200/70 bg-gradient-to-b from-teal-50/60 to-[#fffcf8] px-6 pb-16 pt-32 md:pb-20 md:pt-40">
+          <div className="mx-auto max-w-6xl">
             <nav
               aria-label="Migas de pan"
               className="mb-8 text-sm text-stone-500"
@@ -226,39 +229,53 @@ export default function CityOnlineServicePage({
               </span>
             </nav>
 
-            <p className="mb-4 text-xs font-bold uppercase tracking-[0.2em] text-teal-700">
-              {eyebrow}
-            </p>
+            <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
+              <div className="lg:col-span-7">
+                <p className="mb-4 text-xs font-bold uppercase tracking-[0.2em] text-teal-700">
+                  {eyebrow}
+                </p>
 
-            <h1 className="font-serif text-4xl font-semibold leading-[1.12] tracking-[-0.02em] text-stone-950 md:text-5xl">
-              {h1}
-            </h1>
+                <h1 className="font-serif text-4xl font-semibold leading-[1.12] tracking-[-0.02em] text-stone-950 md:text-5xl">
+                  {h1}
+                </h1>
 
-            <p className="mt-5 text-lg font-medium leading-8 text-stone-800 md:text-xl">
-              {subtitle}
-            </p>
+                <p className="mt-5 text-lg font-medium leading-8 text-stone-800 md:text-xl">
+                  {subtitle}
+                </p>
 
-            <div className="mt-6 space-y-4 text-base leading-8 text-stone-600 md:text-lg">
-              {introParagraphs.map((paragraph) => (
-                <p key={paragraph}>{paragraph}</p>
-              ))}
-            </div>
+                <div className="mt-6 space-y-4 text-base leading-8 text-stone-600 md:text-lg">
+                  {introParagraphs.map((paragraph) => (
+                    <p key={paragraph}>{paragraph}</p>
+                  ))}
+                </div>
 
-            <div className="mt-9 flex flex-wrap items-center gap-4">
-              <a
-                href={whatsappHref}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex min-h-12 items-center justify-center gap-2.5 rounded-full bg-teal-700 px-7 py-3.5 text-sm font-bold !text-white shadow-[0_12px_30px_-14px_rgba(15,118,110,0.65)] transition hover:-translate-y-0.5 hover:bg-teal-800 hover:!text-white visited:!text-white focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-300"
-              >
-                <MessageCircle size={18} aria-hidden="true" />
-                {heroCtaLabel}
-                <ArrowUpRight size={16} aria-hidden="true" />
-              </a>
+                <div className="mt-9 flex flex-wrap items-center gap-4">
+                  <a
+                    href={whatsappHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-12 items-center justify-center gap-2.5 rounded-full bg-teal-700 px-7 py-3.5 text-sm font-bold !text-white shadow-[0_12px_30px_-14px_rgba(15,118,110,0.65)] transition hover:-translate-y-0.5 hover:bg-teal-800 hover:!text-white visited:!text-white focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-300"
+                  >
+                    <MessageCircle size={18} aria-hidden="true" />
+                    {heroCtaLabel}
+                    <ArrowUpRight size={16} aria-hidden="true" />
+                  </a>
 
-              <span className="text-xs font-semibold uppercase tracking-[0.14em] text-stone-500">
-                {heroMetaNote}
-              </span>
+                  <span className="text-xs font-semibold uppercase tracking-[0.14em] text-stone-500">
+                    {heroMetaNote}
+                  </span>
+                </div>
+              </div>
+
+              <div className="flex justify-center lg:col-span-5 lg:justify-end">
+                <AnimatedPsychologistPhoto
+                  alt={photoAlt}
+                  priority
+                  showBackdropGlow
+                  sizes="(max-width: 640px) 260px, (max-width: 1024px) 320px, 400px"
+                  className="mx-auto max-w-[260px] sm:max-w-[320px] lg:mx-0 lg:max-w-[400px]"
+                />
+              </div>
             </div>
           </div>
         </section>

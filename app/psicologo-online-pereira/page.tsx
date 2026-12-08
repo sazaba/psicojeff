@@ -64,6 +64,7 @@ export default function PsicologoOnlinePereiraPage() {
       ]}
       heroCtaLabel="Consultar horarios para Pereira"
       heroMetaNote="100 % online desde Manizales · Sesiones de 90 a 120 min · $100.000 COP"
+      photoAlt="Jefferson Bastidas Mejía, psicólogo online que atiende adultos en Pereira desde Manizales"
       whatsappHref={WHATSAPP_HREF}
       focusSection={{
         heading: "Cómo sostener un proceso terapéutico con una agenda exigente",
