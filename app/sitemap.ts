@@ -2,6 +2,7 @@ import { MetadataRoute } from "next";
 import { prisma } from "@/lib/prisma";
 import { glossaryTerms } from "@/lib/seo/glossary";
 import { ONLINE_CITY_ROUTES } from "@/lib/seo/onlineCities";
+import { isRetiredBlogSlug, RETIRED_BLOG_SLUGS } from "@/lib/seo/retiredBlogSlugs";
 
 const baseUrl = "https://psicologojeffersonbastidas.com";
 
@@ -98,7 +99,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   try {
     const posts = await prisma.post.findMany({
       where: {
-        slug: { not: null },
+        slug: {
+          not: null,
+          notIn: [...RETIRED_BLOG_SLUGS],
+        },
       },
       select: {
         slug: true,
@@ -129,7 +133,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ];
 
     const dynamicRoutes: MetadataRoute.Sitemap = posts
-      .filter((post) => Boolean(post.slug))
+      .filter((post) => Boolean(post.slug) && !isRetiredBlogSlug(post.slug))
       .map((post) => ({
         url: `${baseUrl}/blog/${post.slug as string}`,
         lastModified: post.updatedAt,

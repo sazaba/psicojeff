@@ -10,6 +10,7 @@ import AuthorTrustCard from "@/app/components/seo/AuthorTrustCard";
 import RelatedPosts from "@/app/components/seo/RelatedPosts";
 import imageJeff from "@/app/assets/Jeffseo.webp";
 import { findGlossaryTermsInText } from "@/lib/seo/glossary";
+import { isRetiredBlogSlug, RETIRED_BLOG_SLUGS } from "@/lib/seo/retiredBlogSlugs";
 import Navbar from "@/app/components/ui/Navbar";
 import Footer from "@/app/components/sections/Footer";
 
@@ -87,12 +88,17 @@ function getContextualServiceLinks(text: string) {
 export async function generateStaticParams() {
   try {
     const posts = await prisma.post.findMany({
-      where: { slug: { not: null } },
+      where: {
+        slug: {
+          not: null,
+          notIn: [...RETIRED_BLOG_SLUGS],
+        },
+      },
       select: { slug: true },
     });
 
     return posts
-      .filter((post) => Boolean(post.slug))
+      .filter((post) => Boolean(post.slug) && !isRetiredBlogSlug(post.slug))
       .map((post) => ({ slug: post.slug as string }));
   } catch (error) {
     console.error("Error obteniendo slugs del blog para build estático:", error);

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { prisma } from "@/lib/prisma";
+import { RETIRED_BLOG_SLUGS } from "@/lib/seo/retiredBlogSlugs";
 
 function parseTags(category: string): string[] {
   try {
@@ -28,7 +29,10 @@ export default async function RelatedPosts({
   const candidates = await prisma.post.findMany({
     where: {
       id: { not: currentPostId },
-      slug: { not: null },
+      slug: {
+        not: null,
+        notIn: [...RETIRED_BLOG_SLUGS],
+      },
     },
     orderBy: { createdAt: "desc" },
     take: 100,

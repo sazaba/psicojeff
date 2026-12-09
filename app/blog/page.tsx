@@ -4,6 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { ArrowLeft, Calendar, Clock, ArrowRight, Star } from "lucide-react";
 import { prisma } from "@/lib/prisma";
+import { RETIRED_BLOG_SLUGS } from "@/lib/seo/retiredBlogSlugs";
 import imageJeff from "@/app/assets/Jeffseo.webp";
 import Navbar from "@/app/components/ui/Navbar";
 import Footer from "@/app/components/sections/Footer";
@@ -68,7 +69,10 @@ const formatDate = (date: Date) => {
 export default async function BlogIndex() {
   const posts = await prisma.post.findMany({
     where: {
-      slug: { not: null },
+      slug: {
+        not: null,
+        notIn: [...RETIRED_BLOG_SLUGS],
+      },
     },
     orderBy: [
       { isFeatured: "desc" },

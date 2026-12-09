@@ -53,6 +53,12 @@ const nextConfig: NextConfig = {
         destination: "/",
         permanent: true,
       },
+      {
+        source:
+          "/blog/psicoterapia-online-en-colombia-pereira-armenia-medellin-bogota-ejecafetero",
+        destination: "/psicoterapia-online",
+        permanent: true,
+      },
     ];
   },
   async headers() {
