@@ -125,7 +125,6 @@ export default function Navbar() {
   ];
 
   const navLinks = [
-    { name: "Empresas", href: "/riesgo-psicosocial-empresas" },
     { name: "Perfil", href: "/#sobre-mi" },
     { name: "Blog", href: "/blog" },
   ];

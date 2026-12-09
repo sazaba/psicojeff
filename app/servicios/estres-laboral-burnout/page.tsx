@@ -210,10 +210,6 @@ export default function EstresLaboralBurnoutPage() {
                 lead: "Aplica para:",
                 text: "Adultos (empleados, independientes, líderes de equipo o directivos) que buscan psicoterapia individual para abordar su desgaste laboral y recuperar equilibrio.",
               },
-              {
-                lead: "Aclaración importante:",
-                text: "Esta página corresponde a atención psicoterapéutica individual privada. Si representas a una empresa y buscas evaluación de Batería de Riesgo Psicosocial o capacitaciones corporativas, puedes consultarme directamente indicando que se trata de un requerimiento organizacional.",
-              },
             ]}
           />
         </div>

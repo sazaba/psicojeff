@@ -48,6 +48,11 @@ const nextConfig: NextConfig = {
         destination: "https://psicologojeffersonbastidas.com/:path*",
         permanent: true,
       },
+      {
+        source: "/riesgo-psicosocial-empresas",
+        destination: "/",
+        permanent: true,
+      },
     ];
   },
   async headers() {

@@ -9,7 +9,6 @@ const exploreLinks = [
   { name: "Terapia para la ansiedad", href: "/servicios/terapia-ansiedad-adultos" },
   { name: "Estrés laboral y burnout", href: "/servicios/estres-laboral-burnout" },
   { name: "Terapias ACT", href: "/terapias-contextuales-act" },
-  { name: "Riesgo psicosocial empresas", href: "/riesgo-psicosocial-empresas" },
   { name: "Glosario", href: "/glosario" },
   { name: "Perfil profesional", href: "/sobre-jefferson-bastidas" },
   { name: "Blog", href: "/blog" },
