@@ -5,18 +5,18 @@ import AnimatedLineIcon from "@/app/components/ui/AnimatedLineIcon";
 const services = [
   {
     icon: ClipboardCheck,
-    title: "Intervención post-batería y diagnóstico",
-    text: "Ejecución de planes de intervención conductual sobre áreas en riesgo alto o muy alto y aplicación técnica de la batería de riesgo psicosocial.",
+    title: "Talleres prácticos y experienciales de 2 horas",
+    text: "Sesiones enfocadas en vivo —presenciales en Manizales o virtuales— con hoja de trabajo individual, ejercicios prácticos y guía de una página aplicable desde el mismo día.",
   },
   {
     icon: GraduationCap,
-    title: "Entrenamiento práctico para equipos",
-    text: "Ciclos y talleres aplicados a estrés bajo presión, autorregulación emocional, mandos medios, resolución de conflictos y primeros auxilios psicológicos.",
+    title: "Temas aplicados para equipos y líderes",
+    text: "Manejo del estrés bajo presión y prevención del desgaste, manejo de emociones difíciles y toma de decisiones, comunicación clara y límites, y primeros auxilios psicológicos.",
   },
   {
     icon: HeartPulse,
-    title: "Paquetes B2B de psicoterapia",
-    text: "Paquetes cerrados de psicoterapia individual para líderes y colaboradores clave con enfoque ACT/DBT y estricta confidencialidad clínica.",
+    title: "Paquete de 5 sesiones de psicoterapia",
+    text: "Psicoterapia individual para adultos financiada por la empresa con precio preferencial por pago anticipado, orientada a cambios prácticos y bajo confidencialidad absoluta.",
   },
 ];
 
@@ -51,15 +51,15 @@ export default function HomeBusinessServices() {
                 id="servicios-empresas"
                 className="mt-5 max-w-xl break-words font-serif text-[2rem] leading-[1.08] text-white sm:text-4xl md:text-5xl"
               >
-                Gestión e intervención del riesgo psicosocial en el trabajo
+                Prevención práctica del estrés laboral y psicoterapia para empresas
               </h2>
 
               <p className="mt-5 max-w-xl text-base leading-7 text-stone-200 sm:mt-6 sm:text-lg sm:leading-8">
-                Acompañamiento técnico y clínico para organizaciones que necesitan pasar del diagnóstico a la ejecución real: intervención post-batería, entrenamiento práctico para equipos y paquetes B2B de psicoterapia.
+                Dos soluciones concretas para Gerencia y Talento Humano: talleres prácticos y experienciales de 2 horas para equipos, y paquetes de 5 sesiones de psicoterapia individual para trabajadores con precio preferencial por pago anticipado.
               </p>
 
               <p className="mt-4 max-w-xl text-sm leading-7 text-stone-400 sm:mt-5">
-                El servicio se estructura con referencia a la Resolución 2646 de 2008 y la Resolución 2764 de 2022, dentro del alcance aplicable a la evaluación e intervención de los factores de riesgo psicosocial en Colombia.
+                Acciones prácticas alineadas con la prevención del riesgo psicosocial en el trabajo (Resoluciones 2646 de 2008 y 2764 de 2022), en modalidad presencial en Manizales y virtual para empresas en Colombia.
               </p>
 
               <Link

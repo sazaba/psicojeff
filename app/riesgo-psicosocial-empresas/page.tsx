@@ -4,7 +4,6 @@ import {
   ArrowRight,
   Building2,
   CheckCircle2,
-  ClipboardCheck,
   GraduationCap,
   Lock,
   ShieldCheck,
@@ -18,90 +17,98 @@ import AnimatedLineIcon from "@/app/components/ui/AnimatedLineIcon";
 import { buildSeoMetadata, SITE_URL } from "@/lib/seo/metadata";
 
 const WHATSAPP_URL = `https://api.whatsapp.com/send?phone=573143903651&text=${encodeURIComponent(
-  "Hola Jefferson, te escribo en nombre de mi empresa para solicitar diagnóstico o cotización sobre servicios corporativos (intervención post-batería de riesgo psicosocial, talleres de entrenamiento práctico o paquetes B2B de psicoterapia)."
+  "Hola Jefferson, te escribo en nombre de mi empresa para solicitar información y cotización sobre los talleres corporativos experienciales de 2 horas o el paquete de 5 sesiones de psicoterapia para trabajadores."
 )}`;
 
 export const metadata = buildSeoMetadata({
-  title: "Gestión e intervención de riesgo psicosocial para empresas",
+  title: "Talleres corporativos y psicoterapia para empresas",
   description:
-    "Intervención post-batería de riesgo psicosocial, entrenamiento práctico para equipos y paquetes B2B de psicoterapia clínica para empresas en Colombia.",
+    "Prevención práctica del estrés laboral y el desgaste para empresas en Colombia: talleres corporativos prácticos y experienciales de 2 horas y paquetes de 5 sesiones de psicoterapia individual para trabajadores con precio preferencial por pago anticipado.",
   path: "/riesgo-psicosocial-empresas",
 });
 
-const b2bServiceItems = [
-  {
-    icon: ClipboardCheck,
-    number: "01",
-    category: "Ejecución de hallazgos",
-    title: "Intervención post-batería y aplicación diagnóstica",
-    text: "Dirigida a empresas que ya aplicaron la batería de riesgo psicosocial con su ARL o un proveedor externo, pero necesitan ejecutar planes de intervención conductual reales sobre áreas y dominios con riesgo alto o muy alto, más allá de archivar un informe. También se realiza la aplicación técnica de la batería cuando se requiere diagnóstico inicial o actualización.",
-    detail: "Soluciona el vacío post-diagnóstico con acciones focalizadas en los hallazgos.",
-  },
+const corporateLines = [
   {
     icon: GraduationCap,
-    number: "02",
-    category: "Entrenamiento aplicado",
-    title: "Programas corporativos de entrenamiento práctico",
-    text: "Ciclos y talleres técnicos diseñados para resolver problemas operativos concretos: manejo del estrés bajo presión, autorregulación emocional, comunicación asertiva para mandos medios, resolución de conflictos y primeros auxilios psicológicos. A diferencia de las charlas masivas genéricas de una hora, se enfocan en cambios medibles en equipos específicos.",
-    detail: "Intervención por grupos focalizados orientada a resultados observables en la operación.",
+    number: "01",
+    category: "Línea 1 · Equipos y líderes",
+    title: "Talleres corporativos prácticos y experienciales de 2 horas",
+    text: "Espacios enfocados de 2 horas —presenciales en Manizales o virtuales para empresas en Colombia— donde el equipo practica herramientas concretas para manejar el estrés laboral y tomar mejores decisiones bajo presión, sin teoría pasiva ni clichés motivacionales.",
+    detail: "Grupos enfocados, ejercicios en vivo y guía práctica de una página aplicable desde el mismo día.",
   },
   {
     icon: Lock,
-    number: "03",
-    category: "Acompañamiento clínico B2B",
-    title: "Paquetes B2B de psicoterapia para colaboradores",
-    text: "Paquetes cerrados de psicoterapia individual para adultos financiados por la empresa, orientados a líderes, coordinadores o colaboradores clave que atraviesan desgaste laboral o crisis con impacto directo en la operación. Respaldados por terapias contextuales de tercera generación (ACT y DBT) bajo estricta confidencialidad clínica.",
-    detail: "Reserva clínica absoluta: la empresa administra el paquete, nunca accede al contenido de las sesiones.",
+    number: "02",
+    category: "Línea 2 · Acompañamiento individual",
+    title: "Paquete corporativo de 5 sesiones de psicoterapia individual",
+    text: "Paquete cerrado de 5 sesiones individuales de psicoterapia para adultos (presencial en Manizales u online), pagado por la empresa para líderes, mandos medios o colaboradores que atraviesan desgaste laboral, estrés agudo o dificultades personales que afectan su desempeño.",
+    detail: "Precio preferencial por pago anticipado y confidencialidad absoluta protegida por secreto profesional.",
   },
 ];
 
-const trainingTopics = [
-  "Manejo del estrés bajo presión en áreas de alta demanda operativa.",
-  "Autorregulación emocional aplicada a la toma de decisiones y jornadas críticas.",
-  "Comunicación asertiva y gestión de conversaciones difíciles para mandos medios.",
-  "Resolución de conflictos en equipos con fricción operativa recurrente.",
-  "Primeros auxilios psicológicos y pautas de contención ante incidentes laborales.",
+const workshopSteps = [
+  {
+    title: "Entender por qué fallan las salidas habituales",
+    description:
+      "Revisamos de forma clara por qué intentar «calmarse a la fuerza» o «pensar en positivo» suele aumentar la tensión cuando hay presión real en el trabajo.",
+  },
+  {
+    title: "Ejercicio individual en hoja de trabajo",
+    description:
+      "Cada asistente identifica qué situaciones laborales lo detonan, qué reacciones automáticas le generan desgaste y qué acciones concretas sí le funcionan, sin tener que exponer asuntos personales frente a sus compañeros.",
+  },
+  {
+    title: "Práctica guiada en vivo",
+    description:
+      "Realizamos ejercicios experienciales breves de respiración y control físico del estrés para bajar la tensión en minutos.",
+  },
+  {
+    title: "Aplicación al día a día del equipo",
+    description:
+      "Llevamos las herramientas a situaciones reales de la operación y entregamos una guía práctica de una página para usar durante la semana.",
+  },
 ];
 
-const steps = [
-  "Revisión del punto de partida: lectura de resultados previos de batería (ARL o proveedor externo) o definición del alcance para una nueva aplicación.",
-  "Priorización técnica de áreas, cargos y dominios con exposición en riesgo alto o muy alto.",
-  "Diseño del plan según necesidad operativa: intervención post-batería, entrenamiento práctico o paquetes B2B de psicoterapia.",
-  "Ejecución focalizada con equipos, mandos medios o colaboradores clave, resguardando siempre la confidencialidad clínica.",
-  "Seguimiento de indicadores de participación, transferencia práctica y ajuste frente a barreras reales del entorno laboral.",
-  "Entrega de informe ejecutivo de gestión y recomendaciones de monitoreo continuo para el SG-SST.",
+const workshopTopics = [
+  "Manejo del estrés bajo presión y prevención del desgaste.",
+  "Manejo de emociones difíciles y toma de decisiones.",
+  "Comunicación clara y límites para líderes, coordinadores y equipos.",
+  "Primeros auxilios psicológicos en el entorno laboral.",
+];
+
+const psychotherapyHighlights = [
+  "Paquete cerrado de 5 sesiones individuales de psicoterapia para adultos, en modalidad presencial en Manizales u online.",
+  "Cuenta con precio preferencial por pago anticipado para la empresa (cotización según número de paquetes requeridos).",
+  "Enfoque de psicología clínica basada en evidencia, orientada a cambios prácticos y medibles en el bienestar y el desempeño.",
+  "Atención exclusivamente individual para adultos (no se ofrece terapia de pareja ni de familia).",
+  "Confidencialidad absoluta (secreto profesional): la empresa paga el paquete y, si se acuerda, recibe únicamente constancia administrativa de asistencia, nunca información privada, diagnósticos ni detalles de lo hablado en sesión.",
 ];
 
 const faqs = [
   {
-    question: "¿Podemos contratar la intervención si ya aplicamos la batería con la ARL u otro proveedor?",
+    question: "¿Qué incluye un taller práctico y experiencial de 2 horas?",
     answer:
-      "Sí. La línea de intervención post-batería está pensada específicamente para organizaciones que ya cuentan con un diagnóstico y necesitan ejecutar planes de intervención conductual reales sobre las áreas y dominios con riesgo alto o muy alto, en lugar de dejar el informe archivado.",
+      "Incluye la sesión facilitada de 2 horas en modalidad presencial en Manizales o virtual para empresas en Colombia, hoja de trabajo individual para cada asistente, práctica guiada en vivo, guía práctica de una página (impresa o digital) para aplicar durante la semana, listado de asistencia y un acta breve de realización.",
   },
   {
-    question: "¿En qué se diferencian los programas de entrenamiento práctico de una charla tradicional?",
+    question: "¿En qué se diferencia de las charlas tradicionales o de las ARL?",
     answer:
-      "A diferencia de las charlas masivas genéricas de una hora, los programas se estructuran como ciclos o talleres prácticos para equipos específicos alrededor de problemas operativos concretos —estrés bajo presión, autorregulación emocional, comunicación asertiva para mandos medios, resolución de conflictos y primeros auxilios psicológicos—, con foco en cambios medibles.",
+      "A diferencia de las charlas masivas genéricas de las ARL, donde el público escucha de forma pasiva frases motivacionales difíciles de sostener al día siguiente, estos talleres trabajan con grupos enfocados, ejercicios experienciales en vivo y situaciones reales del equipo para aplicar herramientas concretas desde el mismo día.",
   },
   {
-    question: "¿Cómo se garantiza la confidencialidad en los paquetes B2B de psicoterapia?",
+    question: "¿Cómo funciona el paquete de 5 sesiones de psicoterapia pagado por la empresa?",
     answer:
-      "La empresa financia paquetes cerrados de psicoterapia individual para adultos dirigidos a líderes, coordinadores o colaboradores clave. El proceso se rige por el secreto profesional clínico: la organización recibe únicamente información administrativa sobre el uso del paquete, nunca datos clínicos ni contenido de las sesiones.",
+      "La empresa adquiere uno o varios paquetes cerrados de 5 sesiones individuales de psicoterapia para adultos (presencial en Manizales u online) dirigidos a líderes, mandos medios o colaboradores que lo necesiten. El paquete cuenta con precio preferencial por pago anticipado y se coordina directamente la agenda con cada persona.",
   },
   {
-    question: "¿Qué enfoque clínico respalda la psicoterapia B2B y la consulta privada?",
+    question: "¿Cómo se protege la privacidad del trabajador frente a la empresa?",
     answer:
-      "El acompañamiento clínico se apoya en terapias contextuales de tercera generación basadas en la evidencia, principalmente Terapia de Aceptación y Compromiso (ACT) y herramientas de Terapia Dialéctico Conductual (DBT). La atención corresponde exclusivamente a psicoterapia individual para adultos; no se realiza terapia de pareja ni de familia.",
+      "La atención se rige por confidencialidad absoluta y secreto profesional. La empresa financia el paquete y, si se acuerda previamente, puede recibir únicamente una constancia administrativa de asistencia a las sesiones, pero nunca información privada, diagnósticos ni detalles de lo conversado en consulta.",
   },
   {
-    question: "¿También realizan la aplicación de la batería de riesgo psicosocial?",
+    question: "¿Cómo puedo solicitar una cotización para mi empresa?",
     answer:
-      "Sí. Cuando la organización requiere levantar su diagnóstico por primera vez o actualizar la medición vigente, se acompaña la planeación, aplicación, procesamiento e interpretación técnica de la batería de riesgo psicosocial según el alcance acordado.",
-  },
-  {
-    question: "¿Qué relación tienen estos servicios con las Resoluciones 2646 de 2008 y 2764 de 2022?",
-    answer:
-      "La Resolución 2646 de 2008 define las responsabilidades de identificación, evaluación, prevención, intervención y monitoreo permanente del riesgo psicosocial en el trabajo. La Resolución 2764 de 2022 adopta la batería de instrumentos, la guía técnica general y los protocolos específicos que orientan tanto la evaluación como la ejecución posterior.",
+      "Puedes escribir directamente por WhatsApp indicando si buscas un taller práctico de 2 horas (tamaño aproximado del grupo, modalidad presencial o virtual y tema de interés) o cuántos paquetes de 5 sesiones de psicoterapia necesitas. Con esos datos te envío una propuesta clara y ajustada a tu equipo.",
   },
 ];
 
@@ -116,32 +123,30 @@ export default function RiesgoPsicosocialEmpresasPage() {
         "@type": "WebPage",
         "@id": `${pageUrl}#webpage`,
         url: pageUrl,
-        name: "Gestión e intervención de riesgo psicosocial para empresas",
+        name: "Talleres corporativos y psicoterapia para empresas",
         description:
-          "Intervención post-batería de riesgo psicosocial, entrenamiento práctico para equipos y paquetes B2B de psicoterapia clínica para empresas en Colombia.",
+          "Prevención y manejo práctico del estrés laboral y el desgaste para empresas en Colombia mediante talleres prácticos y experienciales de 2 horas y paquetes corporativos de 5 sesiones de psicoterapia individual para trabajadores.",
         inLanguage: "es-CO",
         about: {
           "@type": "Thing",
-          name: "Gestión e intervención de factores de riesgo psicosocial en el trabajo",
+          name: "Prevención del estrés laboral, desgaste y riesgo psicosocial en empresas",
         },
       },
       {
         "@type": "Service",
         "@id": `${pageUrl}#service`,
-        name: "Gestión e intervención de riesgo psicosocial y programas clínicos para empresas",
+        name: "Talleres corporativos experienciales y paquetes de psicoterapia para empresas",
         description:
-          "Intervención post-batería de riesgo psicosocial, programas corporativos de entrenamiento práctico, paquetes B2B de psicoterapia individual (ACT/DBT) y aplicación de batería de riesgo psicosocial en Colombia.",
+          "Dos líneas corporativas concretas para Gerencia y Talento Humano: talleres prácticos y experienciales de 2 horas y paquetes cerrados de 5 sesiones de psicoterapia individual para trabajadores con precio preferencial por pago anticipado.",
         serviceType: [
-          "Intervención post-batería de riesgo psicosocial",
-          "Aplicación de batería de riesgo psicosocial",
-          "Programas corporativos de entrenamiento práctico",
-          "Paquetes B2B de psicoterapia individual para colaboradores",
+          "Talleres corporativos prácticos y experienciales de 2 horas",
+          "Paquete corporativo de 5 sesiones de psicoterapia individual para trabajadores",
         ],
         provider: {
           "@type": "Person",
           "@id": personId,
           name: "Jefferson Bastidas Mejía",
-          jobTitle: "Psicólogo y especialista en Salud Ocupacional",
+          jobTitle: "Psicólogo clínico y especialista en Seguridad y Salud en el Trabajo",
           url: `${SITE_URL}/sobre-jefferson-bastidas`,
         },
         areaServed: {
@@ -150,37 +155,28 @@ export default function RiesgoPsicosocialEmpresasPage() {
         },
         audience: {
           "@type": "BusinessAudience",
-          audienceType: "Empresas, áreas de talento humano y equipos de SG-SST",
+          audienceType: "Gerencia, áreas de Talento Humano y equipos de Seguridad y Salud en el Trabajo",
         },
         hasOfferCatalog: {
           "@type": "OfferCatalog",
-          name: "Líneas de servicio para empresas",
+          name: "Servicios corporativos",
           itemListElement: [
             {
               "@type": "Offer",
               itemOffered: {
                 "@type": "Service",
-                name: "Intervención post-batería y aplicación de batería de riesgo psicosocial",
+                name: "Talleres corporativos prácticos y experienciales de 2 horas",
                 description:
-                  "Ejecución de planes de intervención conductual sobre hallazgos de riesgo alto o muy alto tras evaluaciones realizadas con ARL o proveedor externo, y aplicación técnica de la batería bajo Resoluciones 2646 de 2008 y 2764 de 2022.",
+                  "Talleres de 2 horas presenciales en Manizales o virtuales para empresas en Colombia, con ejercicios prácticos en vivo, hoja de trabajo individual y guía práctica aplicable desde el mismo día sobre manejo del estrés bajo presión, emociones difíciles, comunicación y límites para líderes y primeros auxilios psicológicos.",
               },
             },
             {
               "@type": "Offer",
               itemOffered: {
                 "@type": "Service",
-                name: "Programas corporativos de entrenamiento práctico",
+                name: "Paquete corporativo de 5 sesiones de psicoterapia individual para trabajadores",
                 description:
-                  "Ciclos y talleres focalizados en manejo del estrés bajo presión, autorregulación emocional, comunicación asertiva para mandos medios, resolución de conflictos y primeros auxilios psicológicos.",
-              },
-            },
-            {
-              "@type": "Offer",
-              itemOffered: {
-                "@type": "Service",
-                name: "Paquetes B2B de psicoterapia para colaboradores",
-                description:
-                  "Paquetes cerrados de psicoterapia individual para adultos financiados por la empresa para líderes, coordinadores y colaboradores clave, con confidencialidad clínica y enfoque en terapias de tercera generación (ACT y DBT).",
+                  "Paquete cerrado de 5 sesiones individuales de psicoterapia para adultos (presencial en Manizales u online), financiado por la empresa con precio preferencial por pago anticipado, enfoque basado en evidencia orientado a cambios prácticos y confidencialidad absoluta bajo secreto profesional.",
               },
             },
           ],
@@ -198,7 +194,7 @@ export default function RiesgoPsicosocialEmpresasPage() {
           {
             "@type": "ListItem",
             position: 2,
-            name: "Riesgo psicosocial para empresas",
+            name: "Servicios para empresas",
             item: pageUrl,
           },
         ],
@@ -231,7 +227,7 @@ export default function RiesgoPsicosocialEmpresasPage() {
             <nav aria-label="Breadcrumb" className="text-sm text-stone-500 mb-8 md:mb-10">
               <Link href="/" className="hover:text-teal-700 transition-colors">Inicio</Link>
               <span className="mx-2">/</span>
-              <span>Riesgo psicosocial para empresas</span>
+              <span>Servicios para empresas</span>
             </nav>
 
             <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1.12fr)_minmax(0,0.88fr)] gap-10 lg:gap-14 items-center">
@@ -240,13 +236,13 @@ export default function RiesgoPsicosocialEmpresasPage() {
                   <AnimatedLineIcon>
                     <Building2 size={17} aria-hidden="true" />
                   </AnimatedLineIcon>
-                  Servicios para empresas
+                  Gerencia y Talento Humano
                 </span>
                 <h1 className="text-4xl sm:text-5xl md:text-6xl font-serif leading-[1.04] tracking-tight text-stone-900 break-words">
-                  Gestión e intervención de riesgo psicosocial para empresas
+                  Manejo práctico del estrés laboral y acompañamiento psicológico para empresas
                 </h1>
                 <p className="mt-5 md:mt-6 text-base sm:text-lg md:text-xl leading-7 sm:leading-8 text-stone-600 max-w-2xl">
-                  Acompañamiento técnico y clínico para organizaciones en Colombia que necesitan pasar del diagnóstico a la ejecución real: intervención post-batería, entrenamiento práctico para equipos, paquetes B2B de psicoterapia y aplicación de la batería de riesgo psicosocial.
+                  Dos soluciones concretas para prevenir el desgaste y cuidar el rendimiento de tu equipo: talleres corporativos prácticos y experienciales de 2 horas, y paquetes cerrados de 5 sesiones de psicoterapia individual para colaboradores con precio preferencial por pago anticipado.
                 </p>
 
                 <div className="mt-7 flex flex-col sm:flex-row gap-3.5 sm:items-center">
@@ -256,22 +252,22 @@ export default function RiesgoPsicosocialEmpresasPage() {
                     rel="noopener noreferrer"
                     className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 rounded-full bg-teal-700 px-7 py-3.5 text-base font-bold !text-white shadow-lg shadow-teal-900/15 transition-all hover:-translate-y-0.5 hover:bg-teal-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-300"
                   >
-                    Solicitar diagnóstico o cotización
+                    Solicitar información o cotización
                     <ArrowRight size={18} aria-hidden="true" />
                   </a>
                   <a
                     href="#servicios-empresas"
                     className="inline-flex w-full sm:w-auto items-center justify-center rounded-full border border-stone-300 bg-white/80 px-7 py-3.5 text-base font-semibold text-stone-700 transition-colors hover:border-teal-400 hover:bg-white hover:text-teal-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-200"
                   >
-                    Ver líneas de servicio
+                    Ver los dos servicios
                   </a>
                 </div>
 
                 <div className="mt-7 flex flex-wrap gap-2.5 text-xs sm:text-sm font-semibold text-stone-700">
-                  <span className="rounded-full border border-stone-200/90 bg-white/90 px-4 py-1.5">Intervención post-batería</span>
-                  <span className="rounded-full border border-stone-200/90 bg-white/90 px-4 py-1.5">Entrenamiento práctico</span>
-                  <span className="rounded-full border border-stone-200/90 bg-white/90 px-4 py-1.5">Psicoterapia B2B (ACT/DBT)</span>
-                  <span className="rounded-full border border-stone-200/90 bg-white/90 px-4 py-1.5">Batería y SG-SST</span>
+                  <span className="rounded-full border border-stone-200/90 bg-white/90 px-4 py-1.5">Talleres experienciales de 2 horas</span>
+                  <span className="rounded-full border border-stone-200/90 bg-white/90 px-4 py-1.5">Paquete de 5 sesiones de psicoterapia</span>
+                  <span className="rounded-full border border-stone-200/90 bg-white/90 px-4 py-1.5">Precio preferencial por pago anticipado</span>
+                  <span className="rounded-full border border-stone-200/90 bg-white/90 px-4 py-1.5">Presencial en Manizales y virtual</span>
                 </div>
               </div>
 
@@ -294,7 +290,7 @@ export default function RiesgoPsicosocialEmpresasPage() {
                   </div>
                   <Image
                     src={Headerpsicojeff}
-                    alt="Jefferson Bastidas Mejía, psicólogo especialista en Salud Ocupacional y riesgo psicosocial en Manizales y Eje Cafetero"
+                    alt="Jefferson Bastidas Mejía, psicólogo clínico y especialista en Seguridad y Salud en el Trabajo en Manizales"
                     width={Headerpsicojeff.width}
                     height={Headerpsicojeff.height}
                     className="relative z-10 w-full h-auto object-contain drop-shadow-2xl [mask-image:linear-gradient(to_bottom,black_85%,transparent_100%)]"
@@ -304,7 +300,7 @@ export default function RiesgoPsicosocialEmpresasPage() {
                   />
                 </div>
                 <p className="relative z-10 mt-3 w-full max-w-[460px] px-4 text-center font-serif text-base sm:text-lg font-semibold italic leading-relaxed text-teal-800">
-                  Jefferson Bastidas Mejía · Psicólogo y Especialista en Salud Ocupacional
+                  Jefferson Bastidas Mejía · Psicólogo Clínico y Especialista en SST
                 </p>
               </div>
             </div>
@@ -315,16 +311,16 @@ export default function RiesgoPsicosocialEmpresasPage() {
                   <AnimatedLineIcon>
                     <ShieldCheck size={34} className="shrink-0 text-teal-200" aria-hidden="true" />
                   </AnimatedLineIcon>
-                  <h2 className="text-2xl sm:text-3xl font-serif !text-white leading-tight lg:max-w-[240px]">
-                    Marco técnico y normativo
+                  <h2 className="text-2xl sm:text-3xl font-serif !text-white leading-tight lg:max-w-[260px]">
+                    Prevención de riesgo psicosocial
                   </h2>
                 </div>
                 <div className="grid gap-4 md:grid-cols-2 md:gap-8">
                   <p className="!text-stone-100/90 leading-7 md:leading-8">
-                    El trabajo se estructura con referencia a la Resolución 2646 de 2008, que establece responsabilidades no solo en la evaluación, sino en la intervención y el monitoreo permanente de la exposición a factores de riesgo psicosocial.
+                    Tanto los talleres prácticos de 2 horas como los paquetes de psicoterapia individual se alinean con las acciones de prevención y cuidado de la salud mental en el trabajo previstas en las Resoluciones 2646 de 2008 y 2764 de 2022.
                   </p>
                   <p className="!text-stone-100/90 leading-7 md:leading-8">
-                    La Resolución 2764 de 2022 adopta la batería de instrumentos, la guía técnica general y protocolos específicos para traducir los hallazgos en acciones concretas dentro del SG-SST.
+                    El objetivo es entregar acciones claras, útiles y documentables para tu equipo y el SG-SST, enfocadas en el manejo real del estrés y el desgaste laboral.
                   </p>
                 </div>
               </div>
@@ -335,21 +331,21 @@ export default function RiesgoPsicosocialEmpresasPage() {
         <section aria-labelledby="servicios-empresas" className="px-5 sm:px-6 py-20 md:py-24 bg-white">
           <div className="max-w-7xl mx-auto">
             <div className="max-w-3xl">
-              <span className="text-xs uppercase tracking-[0.18em] font-bold text-teal-700">Líneas de servicio</span>
+              <span className="text-xs uppercase tracking-[0.18em] font-bold text-teal-700">Servicios corporativos</span>
               <h2 id="servicios-empresas" className="mt-4 text-3xl md:text-5xl font-serif leading-tight">
-                Del informe diagnóstico a la intervención conductual real
+                Dos líneas concretas, directas y sin rodeos
               </h2>
               <p className="mt-5 text-lg leading-8 text-stone-600">
-                Cada línea corporativa atiende una brecha operativa específica y puede contratarse de forma independiente o articulada según el estado actual de tu organización. A estas se suma una línea clínica privada complementaria para referenciación o acceso directo.
+                Puedes contratar cualquiera de las dos líneas de forma independiente o combinarlas según las necesidades actuales de tus equipos y colaboradores.
               </p>
             </div>
 
             <div className="mt-12 overflow-hidden rounded-[1.75rem] bg-[linear-gradient(145deg,#173d38_0%,#102c29_100%)] p-4 shadow-[0_30px_80px_-50px_rgba(13,55,50,0.65)] sm:p-6 md:rounded-[2rem] md:p-8">
-              <div className="grid gap-4 lg:grid-cols-3 lg:gap-5">
-                {b2bServiceItems.map((item, index) => {
+              <div className="grid gap-5 lg:grid-cols-2 lg:gap-6">
+                {corporateLines.map((item, index) => {
                   const Icon = item.icon;
                   return (
-                    <article key={item.title} className="flex h-full flex-col rounded-[1.4rem] border border-white/15 bg-white/[0.045] p-6 sm:p-7">
+                    <article key={item.title} className="flex h-full flex-col rounded-[1.4rem] border border-white/15 bg-white/[0.045] p-6 sm:p-8">
                       <div className="flex items-center justify-between gap-4">
                         <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-teal-200/20 bg-teal-200/10 text-teal-200">
                           <AnimatedLineIcon delayMs={index * 80}>
@@ -359,7 +355,7 @@ export default function RiesgoPsicosocialEmpresasPage() {
                         <span className="text-sm font-bold tracking-widest text-teal-200/75">{item.number}</span>
                       </div>
                       <p className="mt-7 text-xs font-bold uppercase tracking-[0.15em] !text-teal-200">{item.category}</p>
-                      <h3 className="mt-2 font-serif text-2xl leading-tight !text-white">{item.title}</h3>
+                      <h3 className="mt-2 font-serif text-2xl sm:text-3xl leading-tight !text-white">{item.title}</h3>
                       <p className="mt-4 text-base leading-7 !text-stone-100">{item.text}</p>
                       <p className="mt-auto border-t border-white/15 pt-5 text-sm leading-6 !text-teal-100 sm:mt-8">
                         {item.detail}
@@ -369,101 +365,109 @@ export default function RiesgoPsicosocialEmpresasPage() {
                 })}
               </div>
             </div>
-
-            <article className="mt-6 rounded-[1.75rem] md:rounded-[2rem] border border-stone-200 bg-[#fffcf8] p-6 sm:p-8 md:p-10">
-              <div className="grid gap-6 lg:grid-cols-[1fr_auto] lg:items-center lg:gap-10">
-                <div>
-                  <div className="flex flex-wrap items-center gap-3">
-                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-teal-200 bg-teal-50 text-teal-800">
-                      <AnimatedLineIcon delayMs={200}>
-                        <UserRound size={20} aria-hidden="true" />
-                      </AnimatedLineIcon>
-                    </span>
-                    <span className="text-xs font-bold uppercase tracking-[0.16em] text-teal-700">
-                      04 · Línea clínica complementaria · Acceso directo o referenciación
-                    </span>
-                  </div>
-                  <h3 className="mt-4 font-serif text-2xl sm:text-3xl leading-tight text-stone-900">
-                    Psicoterapia individual privada (presencial en Manizales y online)
-                  </h3>
-                  <p className="mt-3 text-base leading-7 text-stone-600 max-w-3xl">
-                    Para adultos que buscan acompañamiento psicológico por cuenta propia —o colaboradores que talento humano prefiere referenciar fuera de un paquete corporativo—, está disponible la consulta clínica privada presencial en Manizales y online para toda Colombia. Se atiende exclusivamente psicoterapia individual para adultos (no se presta terapia de pareja ni terapia de familia), desde terapias contextuales de tercera generación (ACT y DBT).
-                  </p>
-                </div>
-
-                <div className="flex flex-col sm:flex-row lg:flex-col gap-3 shrink-0">
-                  <Link
-                    href="/psicoterapia-online"
-                    className="inline-flex items-center justify-center gap-2 rounded-full border border-teal-700 bg-teal-700 px-6 py-3 text-sm font-bold !text-white transition-all hover:-translate-y-0.5 hover:bg-teal-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-200"
-                  >
-                    Ver psicoterapia individual
-                    <ArrowRight size={16} aria-hidden="true" />
-                  </Link>
-                  <Link
-                    href="/motivos-de-consulta"
-                    className="inline-flex items-center justify-center gap-2 rounded-full border border-stone-300 bg-white px-6 py-3 text-sm font-semibold text-stone-700 transition-colors hover:border-teal-400 hover:text-teal-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-200"
-                  >
-                    Motivos de consulta
-                  </Link>
-                </div>
-              </div>
-            </article>
           </div>
         </section>
 
         <section className="px-5 sm:px-6 py-20 md:py-24 bg-[#f4f1eb]">
-          <div className="max-w-7xl mx-auto grid lg:grid-cols-[0.8fr_1.2fr] gap-12 lg:gap-16">
-            <div>
-              <span className="text-xs uppercase tracking-[0.18em] font-bold text-teal-700">Proceso de trabajo</span>
-              <h2 className="mt-4 text-3xl md:text-5xl font-serif leading-tight">De los resultados de la batería a la ejecución medible</h2>
-              <p className="mt-5 text-stone-600 text-lg leading-8">
-                Tanto si tu empresa ya cuenta con la medición de su ARL como si necesita aplicar la batería desde cero, el alcance se define antes de iniciar según población, áreas críticas y prioridades operativas.
-              </p>
-            </div>
+          <div className="max-w-7xl mx-auto">
+            <div className="grid lg:grid-cols-[0.85fr_1.15fr] gap-12 lg:gap-16 items-start">
+              <div>
+                <span className="text-xs uppercase tracking-[0.18em] font-bold text-teal-700">
+                  Línea 1 · Taller principal de 2 horas
+                </span>
+                <h2 className="mt-4 text-3xl md:text-5xl font-serif leading-tight">
+                  Criterio bajo presión: taller práctico y experiencial para manejar el estrés y tomar mejores decisiones en el trabajo
+                </h2>
+                <p className="mt-5 text-stone-600 text-lg leading-8">
+                  Duración estándar de 2 horas, en modalidad presencial en Manizales o virtual para empresas en Colombia. A diferencia de las charlas masivas genéricas de las ARL, este formato trabaja con grupos enfocados, ejercicios prácticos en vivo y herramientas aplicables desde el mismo día, sin clichés motivacionales.
+                </p>
 
-            <ol className="rounded-[2rem] border border-stone-200 bg-white overflow-hidden">
-              {steps.map((step, index) => (
-                <li key={step} className="grid grid-cols-[auto_1fr] gap-5 p-6 md:p-7 border-b border-stone-100 last:border-b-0">
-                  <span className="h-9 w-9 rounded-full bg-[#124c46] text-white flex items-center justify-center text-sm font-bold">{index + 1}</span>
-                  <p className="text-stone-700 leading-7 pt-1">{step}</p>
-                </li>
-              ))}
-            </ol>
+                <div className="mt-8 rounded-2xl border border-stone-200 bg-white p-6">
+                  <h3 className="font-serif text-xl sm:text-2xl text-stone-900">
+                    Temas disponibles en el mismo formato (2 horas o ciclos cortos)
+                  </h3>
+                  <ul className="mt-5 space-y-3.5">
+                    {workshopTopics.map((topic, index) => (
+                      <li key={topic} className="flex items-start gap-3 text-stone-700 leading-7">
+                        <AnimatedLineIcon delayMs={Math.min(index, 3) * 70} className="mt-1 shrink-0">
+                          <CheckCircle2 size={19} className="text-teal-700" aria-hidden="true" />
+                        </AnimatedLineIcon>
+                        <span>{topic}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+
+              <div>
+                <p className="text-xs uppercase tracking-[0.18em] font-bold text-teal-700 mb-4">
+                  Cómo se desarrolla la sesión de 2 horas
+                </p>
+                <ol className="rounded-[2rem] border border-stone-200 bg-white overflow-hidden">
+                  {workshopSteps.map((step, index) => (
+                    <li key={step.title} className="grid grid-cols-[auto_1fr] gap-5 p-6 md:p-7 border-b border-stone-100 last:border-b-0">
+                      <span className="h-9 w-9 rounded-full bg-[#124c46] text-white flex items-center justify-center text-sm font-bold shrink-0">
+                        {index + 1}
+                      </span>
+                      <div>
+                        <h3 className="font-serif text-xl text-stone-900 leading-snug">{step.title}</h3>
+                        <p className="mt-2 text-stone-600 leading-7">{step.description}</p>
+                      </div>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            </div>
           </div>
         </section>
 
         <section className="px-5 sm:px-6 py-20 md:py-24 bg-white">
           <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
             <div>
-              <span className="text-xs uppercase tracking-[0.18em] font-bold text-teal-700">Entrenamiento práctico</span>
-              <h2 className="mt-4 text-3xl md:text-5xl font-serif leading-tight">Programas aplicados a problemas operativos, no charlas genéricas</h2>
+              <span className="text-xs uppercase tracking-[0.18em] font-bold text-teal-700">
+                Línea 2 · Psicoterapia individual para trabajadores
+              </span>
+              <h2 className="mt-4 text-3xl md:text-5xl font-serif leading-tight">
+                Paquete corporativo de 5 sesiones con precio preferencial por pago anticipado
+              </h2>
               <p className="mt-5 text-lg leading-8 text-stone-600">
-                En lugar de conferencias masivas de una hora con bajo impacto en el puesto de trabajo, los ciclos de entrenamiento se trabajan con grupos acotados y escenarios reales del equipo para consolidar habilidades transferibles.
+                Pensado para empresas que desean respaldar de forma oportuna y confidencial a líderes, mandos medios o colaboradores que atraviesan desgaste laboral, estrés agudo o dificultades personales que están afectando su desempeño.
               </p>
               <ul className="mt-7 space-y-4">
-                {trainingTopics.map((item, index) => (
+                {psychotherapyHighlights.map((item, index) => (
                   <li key={item} className="flex items-start gap-3 text-stone-700 leading-7">
                     <AnimatedLineIcon delayMs={Math.min(index, 4) * 70} className="mt-1 shrink-0">
                       <CheckCircle2 size={20} className="text-teal-700" aria-hidden="true" />
                     </AnimatedLineIcon>
-                    {item}
+                    <span>{item}</span>
                   </li>
                 ))}
               </ul>
+              <div className="mt-8">
+                <a
+                  href={WHATSAPP_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2.5 rounded-full bg-teal-700 px-6 py-3 text-sm font-bold !text-white shadow-md shadow-teal-900/10 transition-all hover:-translate-y-0.5 hover:bg-teal-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-200"
+                >
+                  Solicitar cotización de paquetes por WhatsApp
+                  <ArrowRight size={16} aria-hidden="true" />
+                </a>
+              </div>
             </div>
 
             <div className="rounded-[1.75rem] md:rounded-[2rem] bg-[linear-gradient(145deg,#11100f_0%,#070706_100%)] text-white p-6 sm:p-8 md:p-10 ring-1 ring-white/10 shadow-xl shadow-stone-300/20">
               <span className="text-xs font-bold uppercase tracking-[0.18em] text-teal-300">
-                Dirección técnica y reserva clínica
+                Quién dirige los talleres y la atención
               </span>
               <h3 className="mt-3 text-2xl sm:text-3xl font-serif text-white leading-tight">
-                Respaldo clínico basado en evidencia y confidencialidad garantizada
+                Jefferson Bastidas Mejía
               </h3>
               <p className="mt-5 text-stone-200 leading-8">
-                Las intervenciones son dirigidas por Jefferson Bastidas Mejía, psicólogo y especialista en Salud Ocupacional, con formación en psicología clínica basada en la evidencia y terapias contextuales de tercera generación (ACT y DBT).
+                Psicólogo clínico y especialista en Seguridad y Salud en el Trabajo. Combina experiencia en entorno organizacional con práctica clínica basada en evidencia, orientada a resultados concretos y aplicables en el día a día.
               </p>
               <p className="mt-4 text-stone-300 leading-7 text-sm sm:text-base border-t border-white/10 pt-4">
-                En los paquetes B2B de psicoterapia para colaboradores, la empresa financia un cupo cerrado de sesiones para líderes o cargos clave, mientras el contenido terapéutico y la historia clínica permanecen bajo estricto secreto profesional.
+                Tanto en los talleres de 2 horas como en los paquetes de 5 sesiones individuales, el trato es directo, sin intermediarios y bajo estricto respeto por el secreto profesional.
               </p>
               <Link
                 href="/sobre-jefferson-bastidas"
@@ -479,7 +483,7 @@ export default function RiesgoPsicosocialEmpresasPage() {
           <div className="max-w-4xl mx-auto">
             <div className="text-center max-w-2xl mx-auto mb-12">
               <span className="text-xs uppercase tracking-[0.18em] font-bold text-teal-700">Preguntas frecuentes</span>
-              <h2 className="mt-4 text-3xl md:text-5xl font-serif">Criterios técnicos antes de iniciar</h2>
+              <h2 className="mt-4 text-3xl md:text-5xl font-serif">Respuestas claras antes de cotizar</h2>
             </div>
 
             <div className="space-y-4">
@@ -496,14 +500,14 @@ export default function RiesgoPsicosocialEmpresasPage() {
           </div>
         </section>
 
-        <section className="px-5 sm:px-6 pb-24 bg-[#fffcf8]">
+        <section className="px-5 sm:px-6 pb-16 bg-[#fffcf8]">
           <div className="max-w-5xl mx-auto rounded-[1.75rem] md:rounded-[2rem] bg-[linear-gradient(145deg,#155e56_0%,#0f4f49_100%)] text-white p-7 sm:p-9 md:p-12 text-center ring-1 ring-white/10 shadow-2xl shadow-teal-900/10">
-            <span className="text-teal-100 text-xs font-bold uppercase tracking-[0.18em]">Diagnóstico y cotización</span>
+            <span className="text-teal-100 text-xs font-bold uppercase tracking-[0.18em]">Cotización para empresas</span>
             <h2 className="mt-4 text-3xl sm:text-4xl md:text-5xl font-serif text-white leading-tight max-w-3xl mx-auto">
-              Definamos el alcance que necesita tu operación
+              Solicita una propuesta para tu equipo
             </h2>
             <p className="mt-5 text-stone-100/90 text-base sm:text-lg leading-8 max-w-2xl mx-auto">
-              Solicita un diagnóstico inicial o cotización para intervención post-batería, programas de entrenamiento práctico, paquetes B2B de psicoterapia o aplicación de batería de riesgo psicosocial.
+              Cuéntame si necesitas un taller práctico y experiencial de 2 horas o paquetes corporativos de 5 sesiones de psicoterapia con precio preferencial por pago anticipado.
             </p>
             <a
               href={WHATSAPP_URL}
@@ -511,8 +515,51 @@ export default function RiesgoPsicosocialEmpresasPage() {
               rel="noopener noreferrer"
               className="mt-8 inline-flex w-full sm:w-auto items-center justify-center gap-3 rounded-full bg-white px-7 py-3.5 font-bold text-[#124c46] hover:bg-teal-50 transition-all hover:-translate-y-0.5 shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/80"
             >
-              Solicitar diagnóstico o cotización <ArrowRight size={18} />
+              Solicitar información y cotización <ArrowRight size={18} />
             </a>
+          </div>
+        </section>
+
+        <section className="px-5 sm:px-6 pb-24 bg-[#fffcf8]" aria-label="Atención privada individual">
+          <div className="max-w-5xl mx-auto">
+            <article className="rounded-[1.5rem] border border-stone-200 bg-white p-6 sm:p-8">
+              <div className="grid gap-6 lg:grid-cols-[1fr_auto] lg:items-center lg:gap-10">
+                <div>
+                  <div className="flex flex-wrap items-center gap-3">
+                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-teal-200 bg-teal-50 text-teal-800">
+                      <AnimatedLineIcon delayMs={120}>
+                        <UserRound size={18} aria-hidden="true" />
+                      </AnimatedLineIcon>
+                    </span>
+                    <span className="text-xs font-bold uppercase tracking-[0.16em] text-teal-700">
+                      Consulta privada independiente
+                    </span>
+                  </div>
+                  <h2 className="mt-3 font-serif text-2xl leading-tight text-stone-900">
+                    ¿Buscas psicoterapia individual por cuenta propia?
+                  </h2>
+                  <p className="mt-2.5 text-sm sm:text-base leading-7 text-stone-600 max-w-3xl">
+                    Fuera de los convenios con empresas, también ofrezco psicoterapia individual privada para adultos en modalidad presencial en Manizales y online.
+                  </p>
+                </div>
+
+                <div className="flex flex-col sm:flex-row lg:flex-col gap-3 shrink-0">
+                  <Link
+                    href="/psicoterapia-online"
+                    className="inline-flex items-center justify-center gap-2 rounded-full border border-teal-700 bg-teal-700 px-5 py-2.5 text-sm font-bold !text-white transition-all hover:-translate-y-0.5 hover:bg-teal-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-200"
+                  >
+                    Ver psicoterapia online
+                    <ArrowRight size={15} aria-hidden="true" />
+                  </Link>
+                  <Link
+                    href="/motivos-de-consulta"
+                    className="inline-flex items-center justify-center gap-2 rounded-full border border-stone-300 bg-white px-5 py-2.5 text-sm font-semibold text-stone-700 transition-colors hover:border-teal-400 hover:text-teal-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-200"
+                  >
+                    Motivos de consulta
+                  </Link>
+                </div>
+              </div>
+            </article>
           </div>
         </section>
       </main>
