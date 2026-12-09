@@ -176,19 +176,19 @@ export default function Location() {
             aria-label="Psicoterapia online por ciudad"
             className="mt-6 pt-5 border-t border-teal-100/80 flex flex-wrap items-center gap-2.5"
           >
-            <span className="text-xs font-semibold uppercase tracking-[0.14em] text-stone-500 mr-1">
+            <span className="w-full sm:w-auto text-xs font-semibold uppercase tracking-[0.14em] text-stone-500 mr-1">
               Atención 100 % online en:
             </span>
             {ONLINE_CITY_ROUTES.map((city) => (
               <Link
                 key={city.key}
                 href={city.path}
-                className="group inline-flex items-center gap-1.5 rounded-full border border-teal-200/80 bg-white px-3.5 py-1.5 text-xs font-semibold text-stone-700 transition hover:border-teal-400 hover:bg-teal-50/70 hover:text-teal-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500"
+                className="group inline-flex max-w-full items-center gap-1.5 rounded-full border border-teal-200/80 bg-white px-3.5 py-1.5 text-xs font-semibold text-stone-700 transition hover:border-teal-400 hover:bg-teal-50/70 hover:text-teal-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500"
               >
-                <span>{city.name}</span>
+                <span>Psicólogo online en {city.name}</span>
                 <ArrowUpRight
                   size={13}
-                  className="text-teal-700/70 group-hover:text-teal-800 transition-colors"
+                  className="shrink-0 text-teal-700/70 group-hover:text-teal-800 transition-colors"
                   aria-hidden="true"
                 />
               </Link>

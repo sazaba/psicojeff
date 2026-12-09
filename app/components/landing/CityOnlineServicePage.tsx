@@ -123,7 +123,7 @@ export default function CityOnlineServicePage({
           "@id": personId,
           name: AUTHOR_NAME,
           jobTitle: "Psicólogo",
-          url: `${SITE_URL}/sobre-jefferson-bastidas`,
+          url: SITE_URL,
         },
         areaServed: {
           "@type": "City",

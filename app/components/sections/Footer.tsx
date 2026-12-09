@@ -2,6 +2,12 @@ import Link from "next/link";
 import { MapPin, Video } from "lucide-react";
 import AnimatedLineIcon from "@/app/components/ui/AnimatedLineIcon";
 import FooterAdminAccess from "@/app/components/sections/FooterAdminAccess";
+import { ONLINE_CITY_ROUTES } from "@/lib/seo/onlineCities";
+
+const footerCityOrder = ["pereira", "armenia", "bogota", "medellin", "cali"] as const;
+const footerCityLinks = footerCityOrder
+  .map((key) => ONLINE_CITY_ROUTES.find((city) => city.key === key))
+  .filter((city): city is (typeof ONLINE_CITY_ROUTES)[number] => Boolean(city));
 
 const exploreLinks = [
   { name: "Inicio", href: "/#inicio" },
@@ -81,8 +87,18 @@ export default function Footer() {
                   <p className="text-white font-medium">Psicoterapia online en toda Colombia</p>
                   <p className="mt-2 text-sm leading-7 text-stone-300">
                     Atención psicológica virtual para adultos desde Manizales,
-                    Chinchiná (Caldas), La Dorada (Caldas), Pereira, Armenia,
-                    Bogotá, Medellín, Cali,
+                    Chinchiná (Caldas), La Dorada (Caldas),{" "}
+                    {footerCityLinks.map((city) => (
+                      <span key={city.key}>
+                        <Link
+                          href={city.path}
+                          className="text-stone-200 underline decoration-stone-600 underline-offset-4 transition-colors hover:text-teal-300 hover:decoration-teal-400"
+                        >
+                          {city.name}
+                        </Link>
+                        ,{" "}
+                      </span>
+                    ))}
                     Barranquilla, Bucaramanga y otras ciudades del país.
                   </p>
                   <p className="mt-2 text-sm leading-6 text-stone-400">
