@@ -31,10 +31,10 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/images/jefferson-bastidas-psicologo-manizales.webp",
+        url: "/images/terapia-estres-laboral-burnout-manizales.webp",
         width: 1200,
         height: 1800,
-        alt: "Jefferson Bastidas Mejía, psicólogo para terapia de estrés laboral y burnout",
+        alt: "Psicólogo Jefferson Bastidas Mejía en sesión clínica de análisis funcional para estrés laboral y burnout",
       },
     ],
   },
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: PAGE_TITLE,
     description: PAGE_DESCRIPTION,
-    images: ["/images/jefferson-bastidas-psicologo-manizales.webp"],
+    images: ["/images/terapia-estres-laboral-burnout-manizales.webp"],
   },
 };
 
@@ -78,6 +78,10 @@ export default function EstresLaboralBurnoutPage() {
       canonicalPath={CANONICAL_PATH}
       breadcrumbLabel="Estrés laboral y síndrome de burnout"
       eyebrow="Psicoterapia clínica y Salud Ocupacional · Online y presencial"
+      heroImage={{
+        src: "/images/terapia-estres-laboral-burnout-manizales.webp",
+        alt: "Psicólogo Jefferson Bastidas Mejía en sesión clínica de análisis funcional con Matriz ACT para el manejo del estrés laboral y el síndrome de burnout",
+      }}
       serviceName="Psicoterapia para estrés laboral y síndrome de burnout en adultos"
       serviceType="Psicoterapia individual online y presencial para estrés laboral y síndrome de burnout"
       metaDescription={PAGE_DESCRIPTION}

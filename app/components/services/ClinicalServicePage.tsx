@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, CheckCircle2, MessageCircle, MinusCircle } from "lucide-react";
 import AnimatedLineIcon from "@/app/components/ui/AnimatedLineIcon";
@@ -36,6 +37,11 @@ export interface ClinicalServicePageProps {
   crossLink: ServiceCrossLink;
   faqsHeading: string;
   faqs: ServiceFaqItem[];
+  heroImage?: {
+    src: string;
+    alt: string;
+    objectPositionClassName?: string;
+  };
   children: ReactNode;
 }
 
@@ -101,6 +107,7 @@ export default function ClinicalServicePage({
   crossLink,
   faqsHeading,
   faqs,
+  heroImage,
   children,
 }: ClinicalServicePageProps) {
   const canonicalUrl = `${SITE_URL}${canonicalPath}`;
@@ -116,6 +123,7 @@ export default function ClinicalServicePage({
         name: serviceName,
         serviceType,
         description: metaDescription,
+        ...(heroImage ? { image: `${SITE_URL}${heroImage.src}` } : {}),
         inLanguage: "es-CO",
         provider: {
           "@type": "Person",
@@ -208,7 +216,7 @@ export default function ClinicalServicePage({
 
       <main>
         <section className="border-b border-stone-200/70 bg-gradient-to-b from-teal-50/60 to-[#fffcf8] px-6 pb-16 pt-32 md:pb-20 md:pt-40">
-          <div className="mx-auto max-w-4xl">
+          <div className={heroImage ? "mx-auto max-w-6xl" : "mx-auto max-w-4xl"}>
             <nav aria-label="Migas de pan" className="mb-8 text-sm text-stone-500">
               <Link href="/" className="transition-colors hover:text-teal-700">
                 Inicio
@@ -230,35 +238,60 @@ export default function ClinicalServicePage({
               </span>
             </nav>
 
-            <p className="mb-4 text-xs font-bold uppercase tracking-[0.2em] text-teal-700">
-              {eyebrow}
-            </p>
+            <div
+              className={
+                heroImage
+                  ? "grid grid-cols-1 items-center gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(280px,360px)] lg:gap-12"
+                  : ""
+              }
+            >
+              <div>
+                <p className="mb-4 text-xs font-bold uppercase tracking-[0.2em] text-teal-700">
+                  {eyebrow}
+                </p>
 
-            <h1 className="font-serif text-4xl font-semibold leading-[1.12] tracking-[-0.02em] text-stone-950 md:text-5xl">
-              {h1}
-            </h1>
+                <h1 className="font-serif text-4xl font-semibold leading-[1.12] tracking-[-0.02em] text-stone-950 md:text-5xl">
+                  {h1}
+                </h1>
 
-            <div className="mt-7 space-y-4 text-base leading-8 text-stone-600 md:text-lg">
-              {introParagraphs.map((paragraph) => (
-                <p key={paragraph}>{paragraph}</p>
-              ))}
-            </div>
+                <div className="mt-7 space-y-4 text-base leading-8 text-stone-600 md:text-lg">
+                  {introParagraphs.map((paragraph) => (
+                    <p key={paragraph}>{paragraph}</p>
+                  ))}
+                </div>
 
-            <div className="mt-9 flex flex-wrap items-center gap-4">
-              <a
-                href={whatsappHref}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex min-h-12 items-center justify-center gap-2.5 rounded-full bg-teal-700 px-7 py-3.5 text-sm font-bold text-white shadow-[0_12px_30px_-14px_rgba(15,118,110,0.65)] transition hover:-translate-y-0.5 hover:bg-teal-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-300"
-              >
-                <MessageCircle size={18} aria-hidden="true" />
-                {heroCtaLabel}
-                <ArrowUpRight size={16} aria-hidden="true" />
-              </a>
+                <div className="mt-9 flex flex-wrap items-center gap-4">
+                  <a
+                    href={whatsappHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-12 items-center justify-center gap-2.5 rounded-full bg-teal-700 px-7 py-3.5 text-sm font-bold text-white shadow-[0_12px_30px_-14px_rgba(15,118,110,0.65)] transition hover:-translate-y-0.5 hover:bg-teal-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-300"
+                  >
+                    <MessageCircle size={18} aria-hidden="true" />
+                    {heroCtaLabel}
+                    <ArrowUpRight size={16} aria-hidden="true" />
+                  </a>
 
-              <span className="text-xs font-semibold uppercase tracking-[0.14em] text-stone-500">
-                Online en Colombia y exterior · Presencial en Manizales
-              </span>
+                  <span className="text-xs font-semibold uppercase tracking-[0.14em] text-stone-500">
+                    Online en Colombia y exterior · Presencial en Manizales
+                  </span>
+                </div>
+              </div>
+
+              {heroImage && (
+                <div className="mx-auto w-full max-w-[320px] lg:max-w-[360px]">
+                  <div className="relative aspect-[3/4] w-full overflow-hidden rounded-[2rem] border border-white/80 bg-stone-100 shadow-xl shadow-stone-300/40">
+                    <Image
+                      src={heroImage.src}
+                      alt={heroImage.alt}
+                      fill
+                      priority
+                      className={`object-cover ${heroImage.objectPositionClassName ?? "object-[50%_22%]"}`}
+                      sizes="(max-width: 1024px) 320px, 360px"
+                    />
+                  </div>
+                </div>
+              )}
             </div>
           </div>
         </section>

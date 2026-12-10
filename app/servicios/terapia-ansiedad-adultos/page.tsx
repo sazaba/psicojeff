@@ -31,10 +31,10 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/images/jefferson-bastidas-psicologo-manizales.webp",
+        url: "/images/terapia-ansiedad-adultos-manizales.webp",
         width: 1200,
         height: 1800,
-        alt: "Jefferson Bastidas Mejía, psicólogo para terapia de ansiedad en adultos",
+        alt: "Sesión de psicoterapia para la ansiedad en adultos con ejercicio de regulación somática junto al psicólogo Jefferson Bastidas",
       },
     ],
   },
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: PAGE_TITLE,
     description: PAGE_DESCRIPTION,
-    images: ["/images/jefferson-bastidas-psicologo-manizales.webp"],
+    images: ["/images/terapia-ansiedad-adultos-manizales.webp"],
   },
 };
 
@@ -75,6 +75,10 @@ export default function TerapiaAnsiedadAdultosPage() {
       canonicalPath={CANONICAL_PATH}
       breadcrumbLabel="Terapia para la ansiedad en adultos"
       eyebrow="Psicoterapia individual para adultos · Online y presencial"
+      heroImage={{
+        src: "/images/terapia-ansiedad-adultos-manizales.webp",
+        alt: "Sesión de psicoterapia para la ansiedad en adultos con ejercicio de regulación somática y respiración guiada junto al psicólogo Jefferson Bastidas",
+      }}
       serviceName="Terapia para la ansiedad en adultos"
       serviceType="Psicoterapia individual online y presencial para ansiedad en adultos"
       metaDescription={PAGE_DESCRIPTION}
