@@ -1,5 +1,6 @@
 import { Compass, Gem, Sparkles, Target, Waves, Wind } from "lucide-react";
 import AnimatedLineIcon from "@/app/components/ui/AnimatedLineIcon";
+import bilateralStyles from "./CalmaBilateral.module.css";
 
 const approachPillars = [
   {
@@ -51,13 +52,14 @@ const calmPillars = [
 
 export default function ValueProposition() {
   return (
-    <section className="relative bg-stone-950 text-stone-200 py-20 md:py-28 px-6 overflow-hidden">
+    <section className="relative bg-stone-950 text-stone-200 py-20 md:py-28 overflow-x-clip">
       <div
         aria-hidden="true"
         className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(13,148,136,0.16),transparent_48%)] pointer-events-none"
       />
 
-      <div className="max-w-7xl mx-auto relative z-10">
+      <div className="px-6 relative z-10">
+        <div className="max-w-7xl mx-auto">
         <div className="max-w-3xl">
           <div className="flex items-center gap-3 mb-5">
             <span className="h-px w-10 bg-teal-500" aria-hidden="true" />
@@ -108,7 +110,7 @@ export default function ValueProposition() {
           id="proceso"
           className="mt-12 pt-10 border-t border-white/10"
         >
-          <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-3 mb-7">
+          <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-3">
             <div>
               <p className="text-xs font-bold uppercase tracking-[0.2em] text-teal-400">
                 Calma Vitalizada
@@ -121,7 +123,21 @@ export default function ValueProposition() {
               Arquitectura interna para pasar de la sobrecarga a una vida más enfocada, centrada y tranquila.
             </p>
           </div>
+        </div>
+        </div>
+      </div>
 
+      <div aria-hidden="true" className="relative z-10 w-full my-7">
+        <div className={bilateralStyles.track}>
+          <span className="absolute inset-x-0 top-1/2 -translate-y-1/2 h-px w-full bg-teal-400/20" />
+          <span
+            className={`${bilateralStyles.dot} block w-4 h-4 rounded-full bg-teal-400 ring-4 ring-teal-400/25 motion-reduce:animate-none motion-reduce:mx-auto`}
+          />
+        </div>
+      </div>
+
+      <div className="px-6 relative z-10">
+        <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {calmPillars.map((pillar, index) => {
               const Icon = pillar.icon;

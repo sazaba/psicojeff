@@ -1,0 +1,58 @@
+/*
+ * Animación bilateral visual para la sección "Calma Vitalizada".
+ * Centraliza --bilateral-duration (ciclo completo ida y vuelta) para ajustar el ritmo por pantalla.
+ */
+.track {
+  --bilateral-duration: 1.8s;
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 1.5rem;
+  padding-inline: 0.25rem;
+  box-sizing: border-box;
+  container-type: inline-size;
+}
+
+@media (min-width: 640px) {
+  .track {
+    --bilateral-duration: 2.4s;
+  }
+}
+
+@media (min-width: 1024px) {
+  .track {
+    --bilateral-duration: 3s;
+  }
+}
+
+@media (min-width: 1536px) {
+  .track {
+    --bilateral-duration: 3.6s;
+  }
+}
+
+.dot {
+  position: relative;
+  flex-shrink: 0;
+  will-change: transform;
+  animation: bilateralSweep var(--bilateral-duration) ease-in-out infinite;
+}
+
+@keyframes bilateralSweep {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(calc(100cqw - 100%));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dot {
+    animation: none;
+    transform: none;
+    margin-inline: auto;
+  }
+}
