@@ -12,12 +12,12 @@ export default function SobreJeffersonBastidasPage() {
   return (
     <SeoPillarPage
       heroImage={{
-        src: "/images/jefferson-bastidas-perfil-profesional.webp",
-        alt: "Retrato profesional de Jefferson Bastidas Mejía, psicólogo en Manizales, en su escritorio de consulta",
+        src: "/images/jefferson-bastidas-consulta-psicologica.webp",
+        alt: "Jefferson Bastidas Mejía, psicólogo clínico en Manizales, en su consultorio",
       }}
       secondaryImage={{
-        src: "/images/jefferson-bastidas-consulta-psicologica.webp",
-        alt: "Jefferson Bastidas Mejía en su consultorio psicológico preparando materiales de sesión",
+        src: "/images/jefferson-bastidas-perfil-profesional.webp",
+        alt: "Retrato profesional de Jefferson Bastidas Mejía en su escritorio de consulta en Manizales",
         caption: "Atención psicológica individual para adultos en Manizales y modalidad online en Colombia.",
       }}
       showHeroOrbit

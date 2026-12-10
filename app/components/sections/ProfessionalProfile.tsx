@@ -40,10 +40,10 @@ export default function ProfessionalProfile() {
         <div className="relative w-full max-w-md mx-auto lg:max-w-full">
           <div className="relative rounded-2xl overflow-hidden aspect-[4/5] group shadow-xl">
             <Image
-              src="/images/jefferson-bastidas-perfil-profesional.webp"
-              alt="Retrato profesional de Jefferson Bastidas Mejía, psicólogo en Manizales, en su escritorio de consulta"
+              src="/images/jefferson-bastidas-consulta-psicologica.webp"
+              alt="Jefferson Bastidas Mejía, psicólogo clínico en Manizales, en su consultorio"
               fill
-              className="object-cover object-[50%_20%] transition-transform duration-700 group-hover:scale-[1.02]"
+              className="object-cover object-[50%_22%] transition-transform duration-700 group-hover:scale-[1.02]"
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 45vw, 560px"
               quality={82}
             />
