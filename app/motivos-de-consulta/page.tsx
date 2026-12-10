@@ -192,10 +192,10 @@ export default function MotivosDeConsultaPage() {
               <div className="mx-auto w-full max-w-[260px] lg:max-w-none">
                 <div className="relative aspect-[3/4] w-full overflow-hidden rounded-[2rem] border border-white bg-stone-200 shadow-lg">
                   <Image
-                    src="/images/jefferson-bastidas-consulta-psicologica.webp"
-                    alt="Jefferson Bastidas Mejía en su consultorio de psicoterapia individual para adultos"
+                    src="/images/motivos-de-consulta-psicologia-manizales.webp"
+                    alt="Modelo anatómico de un cerebro sobre el escritorio del consultorio junto a una vela cálida encendida"
                     fill
-                    className="object-cover object-[50%_20%]"
+                    className="object-cover object-[50%_60%]"
                     sizes="(max-width: 1024px) 260px, 280px"
                   />
                 </div>
