@@ -3,7 +3,7 @@
  * Centraliza --bilateral-duration (ciclo completo ida y vuelta) para ajustar el ritmo por pantalla.
  */
 .track {
-  --bilateral-duration: 1.8s;
+  --bilateral-duration: 3s;
   position: relative;
   display: flex;
   align-items: center;
@@ -16,19 +16,19 @@
 
 @media (min-width: 640px) {
   .track {
-    --bilateral-duration: 2.4s;
+    --bilateral-duration: 4.5s;
   }
 }
 
 @media (min-width: 1024px) {
   .track {
-    --bilateral-duration: 3s;
+    --bilateral-duration: 6s;
   }
 }
 
 @media (min-width: 1536px) {
   .track {
-    --bilateral-duration: 3.6s;
+    --bilateral-duration: 7.5s;
   }
 }
 
