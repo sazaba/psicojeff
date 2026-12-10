@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import imageJeff from "@/app/assets/Jeffseo.webp";
 
 interface AuthorTrustCardProps {
   compact?: boolean;
@@ -17,12 +16,12 @@ export default function AuthorTrustCard({ compact = false }: AuthorTrustCardProp
       <div className="flex flex-col sm:flex-row gap-5 items-start">
         <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-2xl bg-stone-200">
           <Image
-            src={imageJeff}
-            alt="Jefferson Bastidas Mejía, psicólogo"
+            src="/images/jefferson-bastidas-psicologo-manizales.webp"
+            alt="Jefferson Bastidas Mejía, psicólogo en Manizales"
             fill
-            className="object-cover"
+            className="object-cover object-[50%_20%]"
             sizes="80px"
-            quality={75}
+            quality={80}
           />
         </div>
 

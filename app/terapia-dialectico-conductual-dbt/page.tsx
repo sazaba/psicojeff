@@ -11,6 +11,10 @@ export const metadata = buildSeoMetadata({
 export default function TerapiaDialecticoConductualDbtPage() {
   return (
     <SeoPillarPage
+      heroImage={{
+        src: "/images/sesion-presencial-psicoterapia-manizales.webp",
+        alt: "Sesión presencial de psicoterapia contextual con enfoque ACT y herramientas DBT en Manizales",
+      }}
       eyebrow="Enfoque terapéutico"
       title="Terapia Dialéctico Conductual (DBT): habilidades y regulación emocional"
       lead="Un enfoque conductual que integra aceptación y cambio, con habilidades estructuradas para responder de forma más efectiva ante emociones intensas, impulsos y situaciones interpersonales exigentes."

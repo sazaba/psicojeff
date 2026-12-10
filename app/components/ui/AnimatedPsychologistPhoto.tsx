@@ -1,20 +1,25 @@
 import Image from "next/image";
-import Headerpsicojeff from "@/app/assets/Headerpsicojeff.webp";
 import styles from "@/app/components/sections/HeroOrbit.module.css";
 
+const DEFAULT_HERO_IMAGE = "/images/jefferson-bastidas-psicologo-manizales.webp";
+
 export interface AnimatedPsychologistPhotoProps {
+  src?: string;
   alt: string;
   priority?: boolean;
   sizes?: string;
   className?: string;
+  aspectClassName?: string;
   showBackdropGlow?: boolean;
 }
 
 export default function AnimatedPsychologistPhoto({
+  src = DEFAULT_HERO_IMAGE,
   alt,
   priority = true,
   sizes = "(max-width: 640px) 280px, (max-width: 1024px) 340px, 420px",
   className = "max-w-[500px]",
+  aspectClassName = "aspect-[2/3]",
   showBackdropGlow = false,
 }: AnimatedPsychologistPhotoProps) {
   return (
@@ -38,14 +43,18 @@ export default function AnimatedPsychologistPhoto({
         </span>
       </div>
 
-      <Image
-        src={Headerpsicojeff}
-        alt={alt}
-        className="relative z-10 h-auto w-full object-contain drop-shadow-2xl [mask-image:linear-gradient(to_bottom,black_85%,transparent_100%)]"
-        priority={priority}
-        placeholder="blur"
-        sizes={sizes}
-      />
+      <div
+        className={`relative z-10 w-full ${aspectClassName} overflow-hidden rounded-[2rem] border border-white/70 bg-stone-100 shadow-2xl`}
+      >
+        <Image
+          src={src}
+          alt={alt}
+          fill
+          className="object-cover object-[50%_20%]"
+          priority={priority}
+          sizes={sizes}
+        />
+      </div>
     </div>
   );
 }

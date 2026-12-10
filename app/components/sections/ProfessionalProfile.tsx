@@ -2,7 +2,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { BadgeCheck } from "lucide-react";
 import AnimatedLineIcon from "@/app/components/ui/AnimatedLineIcon";
-import profesionalpsicojeff from "@/app/assets/profesionalpsicojeff.webp";
 import ProfessionalCredentialsClient, {
   type CredentialItem,
 } from "@/app/components/sections/ProfessionalCredentialsClient";
@@ -41,13 +40,12 @@ export default function ProfessionalProfile() {
         <div className="relative w-full max-w-md mx-auto lg:max-w-full">
           <div className="relative rounded-2xl overflow-hidden aspect-[4/5] group shadow-xl">
             <Image
-              src={profesionalpsicojeff}
-              alt="Jefferson Bastidas Mejía, psicólogo en Manizales"
+              src="/images/jefferson-bastidas-perfil-profesional.webp"
+              alt="Retrato profesional de Jefferson Bastidas Mejía, psicólogo en Manizales, en su escritorio de consulta"
               fill
-              className="object-cover object-top transition-transform duration-700 group-hover:scale-[1.02]"
+              className="object-cover object-[50%_20%] transition-transform duration-700 group-hover:scale-[1.02]"
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 45vw, 560px"
               quality={82}
-              placeholder="blur"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-stone-900/30 via-transparent to-transparent opacity-50 pointer-events-none" />
           </div>

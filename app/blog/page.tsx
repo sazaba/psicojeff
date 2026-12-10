@@ -5,7 +5,6 @@ import Image from "next/image";
 import { ArrowLeft, Calendar, Clock, ArrowRight, Star } from "lucide-react";
 import { prisma } from "@/lib/prisma";
 import { RETIRED_BLOG_SLUGS } from "@/lib/seo/retiredBlogSlugs";
-import imageJeff from "@/app/assets/Jeffseo.webp";
 import Navbar from "@/app/components/ui/Navbar";
 import Footer from "@/app/components/sections/Footer";
 
@@ -42,10 +41,10 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: imageJeff.src,
-        width: 800,
-        height: 800,
-        alt: "Jefferson Bastidas Mejía - Psicólogo",
+        url: "/images/jefferson-bastidas-psicologo-manizales.webp",
+        width: 1200,
+        height: 1800,
+        alt: "Jefferson Bastidas Mejía, psicólogo en Manizales",
       },
     ],
   },
@@ -54,7 +53,7 @@ export const metadata: Metadata = {
     title: "Blog de Psicología y Salud Mental | Jefferson Bastidas",
     description:
       "Artículos sobre psicología, ansiedad, estrés, bienestar emocional y terapias contextuales.",
-    images: [imageJeff.src],
+    images: ["/images/jefferson-bastidas-psicologo-manizales.webp"],
   },
 };
 
@@ -85,20 +84,48 @@ export default async function BlogIndex() {
       <Navbar />
       <main className="min-h-screen bg-stone-50 pb-20 pt-32">
       <div className="container mx-auto px-6">
-        <div className="mb-12">
+        <div className="mb-12 flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+          <div>
+            <Link
+              href="/"
+              className="inline-flex items-center text-stone-500 hover:text-teal-600 transition-colors mb-6 group"
+            >
+              <ArrowLeft size={20} className="mr-2 group-hover:-translate-x-1 transition-transform" />
+              Volver al inicio
+            </Link>
+            <h1 className="text-4xl md:text-5xl font-serif font-bold text-stone-800 mb-4">
+              Bitácora Terapéutica
+            </h1>
+            <p className="text-stone-600 text-lg max-w-2xl">
+              Un espacio de reflexión sobre psicología integral, trauma y bienestar emocional.
+            </p>
+          </div>
+
           <Link
-            href="/"
-            className="inline-flex items-center text-stone-500 hover:text-teal-600 transition-colors mb-6 group"
+            href="/sobre-jefferson-bastidas"
+            className="group flex items-center gap-4 rounded-2xl border border-stone-200/80 bg-white p-3.5 shadow-sm transition-all hover:border-teal-200 hover:shadow-md max-w-sm"
           >
-            <ArrowLeft size={20} className="mr-2 group-hover:-translate-x-1 transition-transform" />
-            Volver al inicio
+            <div className="relative h-24 w-20 shrink-0 overflow-hidden rounded-xl bg-stone-200">
+              <Image
+                src="/images/jefferson-bastidas-consulta-psicologica.webp"
+                alt="Jefferson Bastidas Mejía en su espacio de consulta psicológica"
+                fill
+                className="object-cover object-[50%_20%]"
+                sizes="80px"
+              />
+            </div>
+            <div className="min-w-0">
+              <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-teal-700">
+                Autor de la bitácora
+              </p>
+              <p className="mt-1 font-serif text-base font-bold text-stone-900 group-hover:text-teal-700 transition-colors">
+                Jefferson Bastidas Mejía
+              </p>
+              <p className="mt-0.5 text-xs leading-5 text-stone-500">
+                Psicólogo clínico · Terapias contextuales (ACT y DBT)
+              </p>
+            </div>
           </Link>
-          <h1 className="text-4xl md:text-5xl font-serif font-bold text-stone-800 mb-4">
-            Bitácora Terapéutica
-          </h1>
-          <p className="text-stone-600 text-lg max-w-2xl">
-            Un espacio de reflexión sobre psicología integral, trauma y bienestar emocional.
-          </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">

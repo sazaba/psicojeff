@@ -270,11 +270,13 @@ export default function CityOnlineServicePage({
 
               <div className="flex justify-center lg:col-span-5 lg:justify-end">
                 <AnimatedPsychologistPhoto
+                  src="/images/psicoterapia-online-jefferson-bastidas.webp"
                   alt={photoAlt}
                   priority
                   showBackdropGlow
-                  sizes="(max-width: 640px) 260px, (max-width: 1024px) 320px, 400px"
-                  className="mx-auto max-w-[260px] sm:max-w-[320px] lg:mx-0 lg:max-w-[400px]"
+                  aspectClassName="aspect-[3/4]"
+                  sizes="(max-width: 640px) 260px, (max-width: 1024px) 320px, 380px"
+                  className="mx-auto max-w-[260px] sm:max-w-[320px] lg:mx-0 lg:max-w-[380px]"
                 />
               </div>
             </div>

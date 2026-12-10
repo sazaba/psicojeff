@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useEffect, useRef, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Globe, Loader2, MapPin, Navigation, Video } from "lucide-react";
 import AnimatedLineIcon from "@/app/components/ui/AnimatedLineIcon";
@@ -58,8 +59,8 @@ export default function Location() {
         </div>
 
         {/* Presencial en Manizales */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 min-h-[460px] rounded-3xl overflow-hidden shadow-xl shadow-stone-200/70 border border-stone-200/70 bg-white">
-          <div className="p-8 md:p-12 flex flex-col justify-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 min-h-[460px] rounded-3xl overflow-hidden shadow-xl shadow-stone-200/70 border border-stone-200/70 bg-white">
+          <div className="lg:col-span-5 p-8 md:p-10 flex flex-col justify-center">
             <span className="inline-flex items-center gap-2 text-teal-700 font-bold tracking-widest text-xs uppercase mb-4">
               <AnimatedLineIcon>
                 <MapPin size={15} aria-hidden="true" />
@@ -96,7 +97,17 @@ export default function Location() {
             </div>
           </div>
 
-          <div className="relative h-[360px] lg:h-auto bg-stone-100 overflow-hidden flex items-center justify-center">
+          <div className="lg:col-span-3 relative aspect-[3/4] sm:aspect-[4/3] lg:aspect-auto lg:min-h-[460px] bg-stone-100 overflow-hidden">
+            <Image
+              src="/images/sesion-presencial-psicoterapia-manizales.webp"
+              alt="Sesión presencial de psicoterapia en Manizales con Jefferson Bastidas utilizando la Matriz ACT"
+              fill
+              className="object-cover object-[50%_20%]"
+              sizes="(max-width: 1024px) 100vw, 25vw"
+            />
+          </div>
+
+          <div className="lg:col-span-4 relative h-[320px] lg:h-auto lg:min-h-[460px] bg-stone-100 overflow-hidden flex items-center justify-center">
             {shouldLoadMap ? (
               <iframe
                 src={LOCATION.mapSrc}
@@ -135,40 +146,52 @@ export default function Location() {
           id="ciudades-online"
           className="mt-8 rounded-3xl border border-teal-100 bg-gradient-to-b from-[#f6fcf9] to-white p-6 md:p-10 shadow-sm"
         >
-          <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
-            <div className="max-w-2xl">
-              <span className="inline-flex items-center gap-2 text-teal-700 font-bold tracking-widest text-xs uppercase mb-2">
-                <AnimatedLineIcon>
-                  <Video size={15} aria-hidden="true" />
-                </AnimatedLineIcon>
-                Online en Colombia y exterior
-              </span>
-              <h3 className="text-2xl md:text-3xl font-serif text-stone-800">
-                Psicoterapia virtual desde cualquier ciudad
-              </h3>
-              <p className="mt-3 text-sm md:text-base text-stone-600 leading-relaxed">
-                Atención psicológica por videollamada para adultos desde Bogotá, Medellín, Cali, Pereira, Armenia y cualquier otra ciudad de Colombia o el exterior.
-              </p>
-              <p className="mt-2 inline-flex items-center gap-2 text-xs font-medium text-stone-500">
-                <AnimatedLineIcon delayMs={80}>
-                  <Globe size={15} className="text-teal-700 shrink-0" aria-hidden="true" />
-                </AnimatedLineIcon>
-                Consulta presencial únicamente en Manizales · Modalidad 100 % online para el resto del país y el exterior.
-              </p>
+          <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_220px] gap-8 items-center">
+            <div className="flex flex-col gap-6">
+              <div className="max-w-2xl">
+                <span className="inline-flex items-center gap-2 text-teal-700 font-bold tracking-widest text-xs uppercase mb-2">
+                  <AnimatedLineIcon>
+                    <Video size={15} aria-hidden="true" />
+                  </AnimatedLineIcon>
+                  Online en Colombia y exterior
+                </span>
+                <h3 className="text-2xl md:text-3xl font-serif text-stone-800">
+                  Psicoterapia virtual desde cualquier ciudad
+                </h3>
+                <p className="mt-3 text-sm md:text-base text-stone-600 leading-relaxed">
+                  Atención psicológica por videollamada para adultos desde Bogotá, Medellín, Cali, Pereira, Armenia y cualquier otra ciudad de Colombia o el exterior.
+                </p>
+                <p className="mt-2 inline-flex items-center gap-2 text-xs font-medium text-stone-500">
+                  <AnimatedLineIcon delayMs={80}>
+                    <Globe size={15} className="text-teal-700 shrink-0" aria-hidden="true" />
+                  </AnimatedLineIcon>
+                  Consulta presencial únicamente en Manizales · Modalidad 100 % online para el resto del país y el exterior.
+                </p>
+              </div>
+
+              <div className="shrink-0">
+                <Link
+                  href="/psicoterapia-online"
+                  className="group inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-teal-700 px-6 py-3 text-sm font-bold !text-white hover:!text-white visited:!text-white shadow-sm transition hover:bg-teal-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-200"
+                >
+                  Conoce la psicoterapia online
+                  <ArrowRight
+                    size={17}
+                    className="text-white group-hover:translate-x-1 transition-transform"
+                    aria-hidden="true"
+                  />
+                </Link>
+              </div>
             </div>
 
-            <div className="shrink-0">
-              <Link
-                href="/psicoterapia-online"
-                className="group inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-teal-700 px-6 py-3 text-sm font-bold !text-white hover:!text-white visited:!text-white shadow-sm transition hover:bg-teal-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-200"
-              >
-                Conoce la psicoterapia online
-                <ArrowRight
-                  size={17}
-                  className="text-white group-hover:translate-x-1 transition-transform"
-                  aria-hidden="true"
-                />
-              </Link>
+            <div className="relative mx-auto w-full max-w-[240px] lg:max-w-none aspect-[3/4] overflow-hidden rounded-2xl border border-teal-100 bg-stone-100 shadow-md">
+              <Image
+                src="/images/psicoterapia-online-jefferson-bastidas.webp"
+                alt="Jefferson Bastidas Mejía en una sesión de psicoterapia online por videollamada"
+                fill
+                className="object-cover object-[50%_20%]"
+                sizes="(max-width: 1024px) 240px, 220px"
+              />
             </div>
           </div>
 

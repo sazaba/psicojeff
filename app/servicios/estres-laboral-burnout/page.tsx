@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import imageJeff from "@/app/assets/Jeffseo.webp";
 import ClinicalServicePage, {
   ServiceBulletList,
 } from "@/app/components/services/ClinicalServicePage";
@@ -32,10 +31,10 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: imageJeff.src,
-        width: 800,
-        height: 800,
-        alt: "Psicólogo Jefferson Bastidas Mejía - Terapia para estrés laboral y burnout",
+        url: "/images/jefferson-bastidas-psicologo-manizales.webp",
+        width: 1200,
+        height: 1800,
+        alt: "Jefferson Bastidas Mejía, psicólogo para terapia de estrés laboral y burnout",
       },
     ],
   },
@@ -43,7 +42,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: PAGE_TITLE,
     description: PAGE_DESCRIPTION,
-    images: [imageJeff.src],
+    images: ["/images/jefferson-bastidas-psicologo-manizales.webp"],
   },
 };
 

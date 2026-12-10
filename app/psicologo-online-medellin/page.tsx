@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import imageJeff from "@/app/assets/Jeffseo.webp";
 import CityOnlineServicePage from "@/app/components/landing/CityOnlineServicePage";
 import { AUTHOR_NAME, SITE_URL } from "@/lib/seo/metadata";
 
@@ -30,10 +29,10 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: imageJeff.src,
-        width: 800,
-        height: 800,
-        alt: "Jefferson Bastidas Mejía - Psicoterapia online para adultos en Medellín",
+        url: "/images/psicoterapia-online-jefferson-bastidas.webp",
+        width: 1200,
+        height: 1600,
+        alt: "Jefferson Bastidas Mejía en sesión de psicoterapia online para adultos en Medellín",
       },
     ],
   },
@@ -41,7 +40,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: PAGE_TITLE,
     description: PAGE_DESCRIPTION,
-    images: [imageJeff.src],
+    images: ["/images/psicoterapia-online-jefferson-bastidas.webp"],
   },
 };
 

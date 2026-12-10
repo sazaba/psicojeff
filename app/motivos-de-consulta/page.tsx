@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowUpRight,
@@ -171,19 +172,35 @@ export default function MotivosDeConsultaPage() {
               <span aria-current="page" className="text-stone-700">Motivos de consulta</span>
             </nav>
 
-            <p className="text-xs font-bold uppercase tracking-[0.22em] text-teal-700">
-              Motivos de consulta
-            </p>
-            <h1 className="mt-4 max-w-4xl font-serif text-4xl leading-[0.98] tracking-[-0.035em] text-stone-950 sm:text-5xl md:text-6xl">
-              Acompañamiento psicológico según lo que estás viviendo
-            </h1>
-            <p className="mt-7 max-w-3xl text-base leading-8 text-stone-600 md:text-lg">
-              Psicoterapia individual exclusiva para adultos desde terapias de
-              tercera generación (ACT y DBT), regulación emocional y acciones
-              orientadas a valores. Explora los principales motivos de consulta
-              para valorar si este espacio es pertinente para tu momento actual,
-              en modalidad online para toda Colombia o presencial en Manizales.
-            </p>
+            <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[minmax(0,1fr)_280px] lg:gap-12">
+              <div>
+                <p className="text-xs font-bold uppercase tracking-[0.22em] text-teal-700">
+                  Motivos de consulta
+                </p>
+                <h1 className="mt-4 max-w-4xl font-serif text-4xl leading-[0.98] tracking-[-0.035em] text-stone-950 sm:text-5xl md:text-6xl">
+                  Acompañamiento psicológico según lo que estás viviendo
+                </h1>
+                <p className="mt-7 max-w-3xl text-base leading-8 text-stone-600 md:text-lg">
+                  Psicoterapia individual exclusiva para adultos desde terapias de
+                  tercera generación (ACT y DBT), regulación emocional y acciones
+                  orientadas a valores. Explora los principales motivos de consulta
+                  para valorar si este espacio es pertinente para tu momento actual,
+                  en modalidad online para toda Colombia o presencial en Manizales.
+                </p>
+              </div>
+
+              <div className="mx-auto w-full max-w-[260px] lg:max-w-none">
+                <div className="relative aspect-[3/4] w-full overflow-hidden rounded-[2rem] border border-white bg-stone-200 shadow-lg">
+                  <Image
+                    src="/images/jefferson-bastidas-consulta-psicologica.webp"
+                    alt="Jefferson Bastidas Mejía en su consultorio de psicoterapia individual para adultos"
+                    fill
+                    className="object-cover object-[50%_20%]"
+                    sizes="(max-width: 1024px) 260px, 280px"
+                  />
+                </div>
+              </div>
+            </div>
           </div>
         </section>
 

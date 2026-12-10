@@ -1,5 +1,4 @@
 import SeoPillarPage from "@/app/components/seo/SeoPillarPage";
-import Headerpsicojeff from "@/app/assets/Headerpsicojeff.webp";
 import { buildSeoMetadata } from "@/lib/seo/metadata";
 
 export const metadata = buildSeoMetadata({
@@ -13,8 +12,8 @@ export default function PsicoterapiaOnlinePage() {
   return (
     <SeoPillarPage
       heroImage={{
-        src: Headerpsicojeff,
-        alt: "Jefferson Bastidas Mejía, psicólogo que ofrece psicoterapia online para adultos",
+        src: "/images/psicoterapia-online-jefferson-bastidas.webp",
+        alt: "Jefferson Bastidas Mejía atendiendo una sesión de psicoterapia online por videollamada",
       }}
       eyebrow="Psicoterapia virtual · Atención en Colombia"
       title="Psicólogo online en Colombia: psicoterapia virtual para adultos"

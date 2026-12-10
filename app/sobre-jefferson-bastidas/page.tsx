@@ -1,5 +1,4 @@
 import SeoPillarPage from "@/app/components/seo/SeoPillarPage";
-import Headerpsicojeff from "@/app/assets/Headerpsicojeff.webp";
 import { buildSeoMetadata } from "@/lib/seo/metadata";
 
 export const metadata = buildSeoMetadata({
@@ -13,8 +12,13 @@ export default function SobreJeffersonBastidasPage() {
   return (
     <SeoPillarPage
       heroImage={{
-        src: Headerpsicojeff,
-        alt: "Jefferson Bastidas Mejía, psicólogo en Manizales y psicoterapia online",
+        src: "/images/jefferson-bastidas-perfil-profesional.webp",
+        alt: "Retrato profesional de Jefferson Bastidas Mejía, psicólogo en Manizales, en su escritorio de consulta",
+      }}
+      secondaryImage={{
+        src: "/images/jefferson-bastidas-consulta-psicologica.webp",
+        alt: "Jefferson Bastidas Mejía en su consultorio psicológico preparando materiales de sesión",
+        caption: "Atención psicológica individual para adultos en Manizales y modalidad online en Colombia.",
       }}
       showHeroOrbit
       eyebrow="Perfil profesional"

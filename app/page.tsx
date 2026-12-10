@@ -9,9 +9,9 @@ import TargetAudience from "@/app/components/sections/TargetAudience";
 import FAQ from "@/app/components/sections/Faq";
 import Footer from "@/app/components/sections/Footer";
 import dynamic from "next/dynamic";
-import imageJeff from "@/app/assets/Jeffseo.webp";
 
 const siteUrl = "https://psicologojeffersonbastidas.com";
+const personImage = `${siteUrl}/images/jefferson-bastidas-psicologo-manizales.webp`;
 const homeSocialImage = `${siteUrl}/Logo.webp`;
 
 export const metadata: Metadata = {
@@ -81,7 +81,7 @@ export default async function Home() {
         "@id": personId,
         name: "Jefferson Bastidas Mejía",
         jobTitle: "Psicólogo",
-        image: `${siteUrl}${imageJeff.src}`,
+        image: personImage,
         url: siteUrl,
         knowsAbout: [
           "Terapia de Aceptación y Compromiso (ACT)",
@@ -106,7 +106,7 @@ export default async function Home() {
         "@id": santaElenaId,
         name: "Consulta psicológica Jefferson Bastidas Mejía - Centro Médico Santa Elena",
         url: siteUrl,
-        image: `${siteUrl}${imageJeff.src}`,
+        image: personImage,
         priceRange: "$100.000 COP",
         founder: { "@id": personId },
         address: {

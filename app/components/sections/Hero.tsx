@@ -12,10 +12,12 @@ export default function Hero() {
             <div className="absolute top-10 left-1/2 -translate-x-1/2 w-3/4 h-3/4 bg-teal-200/30 rounded-full blur-[60px] -z-10 transform-gpu" />
 
             <AnimatedPsychologistPhoto
-              alt="Psicólogo Jefferson Bastidas - Terapia Online y Presencial"
+              src="/images/jefferson-bastidas-psicologo-manizales.webp"
+              alt="Jefferson Bastidas Mejía, psicólogo en Manizales, en su consultorio junto a un modelo anatómico del cerebro"
               priority
-              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 500px"
-              className="max-w-[500px]"
+              sizes="(max-width: 768px) 90vw, (max-width: 1200px) 45vw, 440px"
+              className="max-w-[420px] lg:max-w-[440px]"
+              aspectClassName="aspect-[3/4]"
             />
             <p className="relative z-10 mt-4 w-full max-w-[500px] px-4 text-center font-serif text-lg font-semibold italic leading-relaxed text-teal-800 md:text-xl">
               Impactar vidas a través del bienestar mental con significado y propósito

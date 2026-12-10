@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import imageJeff from "@/app/assets/Jeffseo.webp";
 
 export const SITE_URL = "https://psicologojeffersonbastidas.com";
 export const AUTHOR_NAME = "Jefferson Bastidas Mejía";
+export const DEFAULT_SOCIAL_IMAGE = "/images/jefferson-bastidas-psicologo-manizales.webp";
 
 interface SeoMetadataInput {
   title: string;
@@ -31,10 +31,10 @@ export function buildSeoMetadata({
       type: "website",
       images: [
         {
-          url: imageJeff.src,
-          width: 800,
-          height: 800,
-          alt: "Psicólogo Jefferson Bastidas Mejía",
+          url: DEFAULT_SOCIAL_IMAGE,
+          width: 1200,
+          height: 1800,
+          alt: "Jefferson Bastidas Mejía, psicólogo en Manizales y psicoterapia online",
         },
       ],
     },
@@ -42,7 +42,7 @@ export function buildSeoMetadata({
       card: "summary_large_image",
       title,
       description,
-      images: [imageJeff.src],
+      images: [DEFAULT_SOCIAL_IMAGE],
     },
   };
 }

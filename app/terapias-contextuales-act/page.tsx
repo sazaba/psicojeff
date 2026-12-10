@@ -11,6 +11,10 @@ export const metadata = buildSeoMetadata({
 export default function TerapiasContextualesActPage() {
   return (
     <SeoPillarPage
+      heroImage={{
+        src: "/images/sesion-presencial-psicoterapia-manizales.webp",
+        alt: "Sesión presencial de psicoterapia ACT en Manizales con Jefferson Bastidas sosteniendo la Matriz de Polk",
+      }}
       eyebrow="Enfoque terapéutico"
       title="Terapia de Aceptación y Compromiso (ACT): flexibilidad psicológica y valores"
       lead="Un enfoque de terapia contextual orientado a desarrollar mayor flexibilidad psicológica, relacionarse de otra manera con pensamientos y emociones difíciles y avanzar hacia acciones conectadas con lo que realmente importa."

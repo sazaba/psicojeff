@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import { Playfair_Display, Lato } from "next/font/google";
 import "./globals.css";
-import imageJeff from "@/app/assets/Jeffseo.webp";
 
 const siteUrl = "https://psicologojeffersonbastidas.com";
+const defaultSocialImage = "/images/jefferson-bastidas-psicologo-manizales.webp";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -35,16 +35,16 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: imageJeff.src,
-        width: 800,
-        height: 800,
-        alt: "Psicólogo Jefferson Bastidas Mejía",
+        url: defaultSocialImage,
+        width: 1200,
+        height: 1800,
+        alt: "Jefferson Bastidas Mejía, psicólogo en Manizales y psicoterapia online",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    images: [imageJeff.src],
+    images: [defaultSocialImage],
   },
   robots: {
     index: true,

@@ -8,7 +8,6 @@ import { prisma } from "@/lib/prisma";
 import ShareButton from "@/app/components/ui/ShareButton";
 import AuthorTrustCard from "@/app/components/seo/AuthorTrustCard";
 import RelatedPosts from "@/app/components/seo/RelatedPosts";
-import imageJeff from "@/app/assets/Jeffseo.webp";
 import { findGlossaryTermsInText } from "@/lib/seo/glossary";
 import { isRetiredBlogSlug, RETIRED_BLOG_SLUGS } from "@/lib/seo/retiredBlogSlugs";
 import Navbar from "@/app/components/ui/Navbar";
@@ -44,7 +43,7 @@ function cleanDescription(value: string) {
 }
 
 function absoluteImageUrl(value?: string | null) {
-  if (!value) return `${siteUrl}${imageJeff.src}`;
+  if (!value) return `${siteUrl}/images/jefferson-bastidas-psicologo-manizales.webp`;
   if (/^https?:\/\//i.test(value)) return value;
   return `${siteUrl}${value.startsWith("/") ? value : `/${value}`}`;
 }

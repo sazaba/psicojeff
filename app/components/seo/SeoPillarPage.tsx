@@ -31,7 +31,8 @@ interface SeoPillarPageProps {
   schemaType?: "Service" | "ProfilePage";
   areaServed?: string;
   areaServedType?: "Country" | "AdministrativeArea";
-  heroImage?: { src: StaticImageData; alt: string };
+  heroImage?: { src: string | StaticImageData; alt: string };
+  secondaryImage?: { src: string | StaticImageData; alt: string; caption?: string };
   showHeroOrbit?: boolean;
   showOnlineCities?: boolean;
 }
@@ -99,6 +100,7 @@ export default function SeoPillarPage({
   areaServed = "Manizales, Caldas, Colombia",
   areaServedType = "AdministrativeArea",
   heroImage,
+  secondaryImage,
   showHeroOrbit,
   showOnlineCities = false,
 }: SeoPillarPageProps) {
@@ -245,14 +247,17 @@ export default function SeoPillarPage({
                         </span>
                       </div>
                     )}
-                    <Image
-                      src={heroImage.src}
-                      alt={heroImage.alt}
-                      className="relative z-10 h-auto w-full object-contain drop-shadow-xl [mask-image:linear-gradient(to_bottom,black_88%,transparent_100%)]"
-                      priority
-                      placeholder="blur"
-                      sizes="(max-width: 1024px) 340px, 360px"
-                    />
+                    <div className="relative z-10 aspect-[3/4] w-full overflow-hidden rounded-[2rem] border border-white/70 bg-stone-100 shadow-xl">
+                      <Image
+                        src={heroImage.src}
+                        alt={heroImage.alt}
+                        fill
+                        className="object-cover object-[50%_20%]"
+                        priority
+                        {...(typeof heroImage.src !== "string" ? { placeholder: "blur" as const } : {})}
+                        sizes="(max-width: 1024px) 340px, 360px"
+                      />
+                    </div>
                   </div>
                   {renderHeroOrbit && (
                     <p className="relative z-10 mt-4 w-full px-4 text-center font-serif text-lg font-semibold italic leading-relaxed text-teal-800 md:text-xl">
@@ -295,40 +300,61 @@ export default function SeoPillarPage({
               ))}
             </article>
 
-            <aside className="lg:sticky lg:top-28 rounded-3xl border border-teal-100 bg-white p-7 shadow-sm">
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-teal-700 mb-3">
-                Orientación inicial
-              </p>
-              <h2 className="font-serif text-2xl text-stone-900 mb-4">
-                {canonicalPath === "/psicoterapia-online"
-                  ? "¿Quieres consultar por una primera sesión online?"
-                  : "¿Quieres saber si este enfoque encaja contigo?"}
-              </h2>
-              <p className="text-stone-600 leading-7 mb-6">
-                {canonicalPath === "/psicoterapia-online"
-                  ? "Atención para adultos en Colombia. Tarifa publicada: $100.000 COP por sesión de 90 a 120 minutos. Consulta horarios y confirma las condiciones antes de agendar."
-                  : "Puedes solicitar información sobre modalidad, disponibilidad y el proceso de atención antes de agendar."}
-              </p>
-              <a
-                href="https://wa.link/2x3i8s"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex w-full justify-center rounded-full bg-teal-600 px-6 py-3.5 font-bold text-white hover:bg-teal-700 transition-colors"
-              >
-                Consultar disponibilidad por WhatsApp
-              </a>
-              <Link
-                href="/blog"
-                className="mt-4 inline-flex w-full justify-center rounded-full border border-stone-200 px-6 py-3.5 font-semibold text-stone-700 hover:border-teal-300 hover:text-teal-700 transition-colors"
-              >
-                Explorar artículos
-              </Link>
-              <Link
-                href="/glosario"
-                className="mt-3 inline-flex w-full justify-center rounded-full border border-stone-200 px-6 py-3.5 font-semibold text-stone-700 hover:border-teal-300 hover:text-teal-700 transition-colors"
-              >
-                Consultar glosario
-              </Link>
+            <aside className="lg:sticky lg:top-28 space-y-6">
+              {secondaryImage && (
+                <figure className="overflow-hidden rounded-3xl border border-stone-200/80 bg-white shadow-sm">
+                  <div className="relative aspect-[3/4] w-full bg-stone-100">
+                    <Image
+                      src={secondaryImage.src}
+                      alt={secondaryImage.alt}
+                      fill
+                      className="object-cover object-[50%_20%]"
+                      sizes="(max-width: 1024px) 100vw, 320px"
+                    />
+                  </div>
+                  {secondaryImage.caption && (
+                    <figcaption className="px-5 py-3.5 text-xs leading-5 text-stone-500">
+                      {secondaryImage.caption}
+                    </figcaption>
+                  )}
+                </figure>
+              )}
+
+              <div className="rounded-3xl border border-teal-100 bg-white p-7 shadow-sm">
+                <p className="text-xs font-bold uppercase tracking-[0.18em] text-teal-700 mb-3">
+                  Orientación inicial
+                </p>
+                <h2 className="font-serif text-2xl text-stone-900 mb-4">
+                  {canonicalPath === "/psicoterapia-online"
+                    ? "¿Quieres consultar por una primera sesión online?"
+                    : "¿Quieres saber si este enfoque encaja contigo?"}
+                </h2>
+                <p className="text-stone-600 leading-7 mb-6">
+                  {canonicalPath === "/psicoterapia-online"
+                    ? "Atención para adultos en Colombia. Tarifa publicada: $100.000 COP por sesión de 90 a 120 minutos. Consulta horarios y confirma las condiciones antes de agendar."
+                    : "Puedes solicitar información sobre modalidad, disponibilidad y el proceso de atención antes de agendar."}
+                </p>
+                <a
+                  href="https://wa.link/2x3i8s"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex w-full justify-center rounded-full bg-teal-600 px-6 py-3.5 font-bold text-white hover:bg-teal-700 transition-colors"
+                >
+                  Consultar disponibilidad por WhatsApp
+                </a>
+                <Link
+                  href="/blog"
+                  className="mt-4 inline-flex w-full justify-center rounded-full border border-stone-200 px-6 py-3.5 font-semibold text-stone-700 hover:border-teal-300 hover:text-teal-700 transition-colors"
+                >
+                  Explorar artículos
+                </Link>
+                <Link
+                  href="/glosario"
+                  className="mt-3 inline-flex w-full justify-center rounded-full border border-stone-200 px-6 py-3.5 font-semibold text-stone-700 hover:border-teal-300 hover:text-teal-700 transition-colors"
+                >
+                  Consultar glosario
+                </Link>
+              </div>
             </aside>
           </div>
         </section>
