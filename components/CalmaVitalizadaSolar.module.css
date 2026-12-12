@@ -1,0 +1,37 @@
+@keyframes sunBreathe {
+  0%,
+  100% {
+    transform: translate(-50%, -50%) scale(1);
+    box-shadow:
+      0 0 0 8px rgba(233, 168, 91, 0.16),
+      0 0 28px rgba(216, 133, 50, 0.28),
+      0 10px 24px rgba(15, 110, 97, 0.12);
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.045);
+    box-shadow:
+      0 0 0 14px rgba(233, 168, 91, 0.24),
+      0 0 40px rgba(216, 133, 50, 0.4),
+      0 12px 30px rgba(15, 110, 97, 0.16);
+  }
+}
+
+.sunPulse {
+  animation: sunBreathe 7s ease-in-out infinite;
+  will-change: transform, box-shadow;
+}
+
+.sunPulsePaused {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sunPulse {
+    animation: none;
+    transform: translate(-50%, -50%);
+    box-shadow:
+      0 0 0 10px rgba(233, 168, 91, 0.18),
+      0 0 28px rgba(216, 133, 50, 0.28),
+      0 10px 24px rgba(15, 110, 97, 0.12);
+  }
+}

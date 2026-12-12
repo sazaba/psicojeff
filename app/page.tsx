@@ -3,6 +3,7 @@ import { prisma } from "@/lib/prisma";
 import Navbar from "@/app/components/ui/Navbar";
 import Hero from "@/app/components/sections/Hero";
 import PainPoints from "@/app/components/sections/PainPoints";
+import CalmaVitalizadaSolar from "@/components/CalmaVitalizadaSolar";
 import ProfessionalProfile from "@/app/components/sections/ProfessionalProfile";
 import ValueProposition from "@/app/components/sections/ValueProposition";
 import TargetAudience from "@/app/components/sections/TargetAudience";
@@ -147,6 +148,8 @@ export default async function Home() {
         <section id="motivos">
           <PainPoints />
         </section>
+
+        <CalmaVitalizadaSolar />
 
         <section>
           <TargetAudience />
