@@ -93,7 +93,11 @@ export default function ValueProposition() {
         <div className={bilateralStyles.track}>
           <span className="absolute inset-x-0 top-1/2 -translate-y-1/2 h-px w-full bg-gradient-to-r from-[#0F6E61]/15 via-[#9CE2D5] to-[#0F6E61]/15" />
           <span
-            className={`${bilateralStyles.dot} block w-4 h-4 rounded-full bg-gradient-to-br from-[#157F70] to-[#0F6E61] ring-4 ring-[#9CE2D5]/55 shadow-[0_0_14px_rgba(216,133,50,0.38),0_0_6px_rgba(15,110,97,0.3)] motion-reduce:animate-none motion-reduce:mx-auto`}
+            style={{
+              background:
+                "radial-gradient(circle at 34% 30%, #F7D494 0%, #E9A85B 46%, #D88532 100%)",
+            }}
+            className={`${bilateralStyles.dot} block w-4 h-4 rounded-full ring-4 ring-[#E9A85B]/35 shadow-[0_0_16px_rgba(216,133,50,0.48),0_0_6px_rgba(233,168,91,0.55)] motion-reduce:animate-none motion-reduce:mx-auto`}
           />
         </div>
       </div>
