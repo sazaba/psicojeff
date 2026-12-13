@@ -59,6 +59,21 @@ const nextConfig: NextConfig = {
         destination: "/psicoterapia-online",
         permanent: true,
       },
+      {
+        source: "/psicologo-online-armenia",
+        destination: "/psicoterapia-online",
+        statusCode: 301,
+      },
+      {
+        source: "/psicologo-online-medellin",
+        destination: "/psicoterapia-online",
+        statusCode: 301,
+      },
+      {
+        source: "/psicologo-online-bogota",
+        destination: "/psicoterapia-online",
+        statusCode: 301,
+      },
     ];
   },
   async headers() {
