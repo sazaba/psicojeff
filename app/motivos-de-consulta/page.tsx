@@ -215,12 +215,12 @@ export default function MotivosDeConsultaPage() {
                 <>
                   <div>
                     <div className="flex items-start justify-between gap-4">
-                      <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-stone-950 text-white">
+                      <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-[#D2E5DF] bg-[#EAF4F1] text-[#1C7A6C]">
                         <AnimatedLineIcon delayMs={(index % 3) * 75}>
                           <Icon size={20} strokeWidth={1.7} aria-hidden="true" />
                         </AnimatedLineIcon>
                       </span>
-                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-stone-200 bg-white text-stone-500 transition-all group-hover:border-stone-950 group-hover:bg-stone-950 group-hover:text-white">
+                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[#DCE8E3] bg-white text-[#4B5D59] transition-all group-hover:border-[#1C7A6C] group-hover:bg-[#1C7A6C] group-hover:text-white">
                         {motivo.external ? (
                           <MessageCircle size={17} aria-hidden="true" />
                         ) : (

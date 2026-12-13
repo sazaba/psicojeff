@@ -192,7 +192,7 @@ export default function BlogCarouselClient({ posts }: { posts: BlogCarouselPost[
         <div className="mt-8 text-center">
           <Link
             href="/blog"
-            className="inline-block px-8 py-3 border border-stone-300 rounded-full text-stone-600 font-semibold hover:bg-stone-800 hover:text-white transition-colors"
+            className="inline-block px-8 py-3 border border-[#B8D5CC] bg-white rounded-full text-[#174D44] font-semibold hover:bg-[#F4F9F7] hover:border-[#1C7A6C] transition-colors"
           >
             Ver todos los artículos
           </Link>

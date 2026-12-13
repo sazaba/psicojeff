@@ -95,7 +95,7 @@ export default function Testimonials({ dbReviewCount = 88 }: TestimonialsProps) 
               href="https://share.google/5gs2judHeh0di1b4W"
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full flex items-center justify-center gap-2 bg-stone-900 hover:bg-stone-800 text-white text-sm font-semibold py-3.5 px-8 rounded-xl transition-colors"
+              className="w-full flex items-center justify-center gap-2 bg-white border border-[#B8D5CC] hover:bg-[#F4F9F7] text-[#174D44] text-sm font-semibold py-3.5 px-8 rounded-xl transition-colors"
             >
               Ver reseñas en Google
               <ArrowRight size={16} aria-hidden="true" />

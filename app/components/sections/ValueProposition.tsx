@@ -8,48 +8,48 @@ const approachPillars = [
     title: "Psicología de Precisión",
     subtitle: 'Del "¿por qué?" al "¿cómo?"',
     text: "Comprender tu historia es un punto de partida, pero no basta. Trabajamos con estrategias concretas para destrabar patrones actuales y actuar con claridad.",
-    accent: "text-teal-400",
+    accent: "text-[#1C7A6C]",
   },
   {
     icon: Gem,
     title: "Atención Personalizada",
     subtitle: "Máximo 4 consultantes al día",
     text: "Un espacio de dedicación real, lejos del ritmo acelerado de las consultas masivas, para profundizar con calma en lo que estás viviendo.",
-    accent: "text-cyan-300",
+    accent: "text-[#1C7A6C]",
   },
   {
     icon: Sparkles,
     title: "Síntesis Integral",
     subtitle: "Ciencia, valores y propósito",
     text: "Integración de terapias contextuales de tercera generación (ACT y DBT) con una mirada humana orientada a lo que realmente importa para ti.",
-    accent: "text-emerald-300",
+    accent: "text-[#1C7A6C]",
   },
 ] as const;
 
 export default function ValueProposition() {
   return (
     <>
-      <section className="relative bg-stone-950 text-stone-200 py-20 md:py-28 overflow-x-clip">
+      <section className="relative bg-[#FAF7F2] text-[#4B5D59] py-20 md:py-28 border-t border-[#E2ECE8] overflow-x-clip">
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(13,148,136,0.16),transparent_48%)] pointer-events-none"
+          className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(28,122,108,0.08),transparent_48%)] pointer-events-none"
         />
 
         <div className="px-6 relative z-10">
           <div className="max-w-7xl mx-auto">
             <div className="max-w-3xl">
               <div className="flex items-center gap-3 mb-5">
-                <span className="h-px w-10 bg-teal-500" aria-hidden="true" />
-                <span className="text-teal-400 font-bold tracking-[0.2em] text-xs uppercase">
+                <span className="h-px w-10 bg-[#1C7A6C]" aria-hidden="true" />
+                <span className="text-[#1C7A6C] font-bold tracking-[0.2em] text-xs uppercase">
                   Enfoque y proceso
                 </span>
               </div>
 
-              <h2 className="text-3xl md:text-5xl font-serif text-white leading-tight mb-5">
+              <h2 className="text-3xl md:text-5xl font-serif text-[#1F2E2B] leading-tight mb-5">
                 Más que alivio momentáneo: herramientas claras para tu vida cotidiana
               </h2>
 
-              <p className="text-base md:text-lg text-stone-400 leading-relaxed max-w-2xl">
+              <p className="text-base md:text-lg text-[#4B5D59] leading-relaxed max-w-2xl">
                 No vienes solo a ser escuchado; vienes a entrenar estrategias prácticas y sostenibles que te permitan avanzar con calma y dirección.
               </p>
             </div>
@@ -61,20 +61,20 @@ export default function ValueProposition() {
                 return (
                   <article
                     key={item.title}
-                    className="p-7 rounded-3xl bg-stone-900/75 border border-white/10 hover:border-teal-500/30 transition-colors"
+                    className="p-7 rounded-3xl bg-white border border-[#DCE8E3] shadow-sm hover:border-[#B8D5CC] transition-colors"
                   >
-                    <div className="mb-5 inline-flex p-3 rounded-2xl bg-white/5 border border-white/10">
+                    <div className="mb-5 inline-flex p-3 rounded-2xl bg-[#F4F9F7] border border-[#DCE8E3]">
                       <AnimatedLineIcon delayMs={index * 80}>
                         <Icon className={`w-6 h-6 ${item.accent}`} aria-hidden="true" />
                       </AnimatedLineIcon>
                     </div>
-                    <h3 className="text-xl md:text-2xl font-serif text-white mb-1.5">
+                    <h3 className="text-xl md:text-2xl font-serif text-[#1F2E2B] mb-1.5">
                       {item.title}
                     </h3>
-                    <p className="text-teal-400 font-semibold text-xs uppercase tracking-wider mb-4">
+                    <p className="text-[#1C7A6C] font-semibold text-xs uppercase tracking-wider mb-4">
                       {item.subtitle}
                     </p>
-                    <p className="text-stone-400 leading-relaxed text-sm md:text-base">
+                    <p className="text-[#4B5D59] leading-relaxed text-sm md:text-base">
                       {item.text}
                     </p>
                   </article>

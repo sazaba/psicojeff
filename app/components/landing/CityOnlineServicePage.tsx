@@ -412,16 +412,16 @@ export default function CityOnlineServicePage({
               </p>
             </aside>
 
-            <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-teal-800 via-[#145765] to-slate-900 px-7 py-12 text-center text-white shadow-[0_30px_90px_-40px_rgba(15,23,42,0.5)] md:px-12 md:py-16">
+            <div className="relative overflow-hidden rounded-[2rem] border border-[#D2E5DF] bg-gradient-to-br from-[#EDF6F3] to-[#FAF7F2] px-7 py-12 text-center text-[#1F2E2B] shadow-sm md:px-12 md:py-16">
               <div
-                className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full bg-cyan-300/15 blur-3xl"
+                className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full bg-[#1C7A6C]/10 blur-3xl"
                 aria-hidden="true"
               />
               <div className="relative mx-auto max-w-2xl">
-                <h2 className="font-serif text-3xl font-semibold leading-tight text-white md:text-4xl">
+                <h2 className="font-serif text-3xl font-semibold leading-tight text-[#1F2E2B] md:text-4xl">
                   {finalCta.heading}
                 </h2>
-                <p className="mt-4 text-base leading-8 text-white/90 md:text-lg">
+                <p className="mt-4 text-base leading-8 text-[#4B5D59] md:text-lg">
                   {finalCta.text}
                 </p>
                 <div className="mt-8">
@@ -429,7 +429,7 @@ export default function CityOnlineServicePage({
                     href={whatsappHref}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex min-h-12 items-center justify-center gap-2.5 rounded-full bg-white px-7 py-3.5 text-sm font-bold !text-teal-900 shadow-lg transition hover:-translate-y-0.5 hover:bg-teal-50 hover:!text-teal-950 visited:!text-teal-900 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-300"
+                    className="inline-flex min-h-12 items-center justify-center gap-2.5 rounded-full bg-[#1C7A6C] px-7 py-3.5 text-sm font-bold !text-white shadow-md shadow-[#1C7A6C]/20 transition hover:-translate-y-0.5 hover:bg-[#156357] hover:!text-white visited:!text-white focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#B8D5CC]"
                   >
                     <MessageCircle size={18} aria-hidden="true" />
                     {finalCta.buttonLabel}

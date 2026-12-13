@@ -38,7 +38,9 @@ export default function FooterAdminAccess() {
   }, []);
 
   useEffect(() => {
-    void checkSession();
+    const initialCheck = window.setTimeout(() => {
+      void checkSession();
+    }, 0);
 
     const refreshWhenVisible = () => {
       if (document.visibilityState === "visible") void checkSession();
@@ -48,6 +50,7 @@ export default function FooterAdminAccess() {
     document.addEventListener("visibilitychange", refreshWhenVisible);
     window.addEventListener("focus", refreshOnFocus);
     return () => {
+      window.clearTimeout(initialCheck);
       document.removeEventListener("visibilitychange", refreshWhenVisible);
       window.removeEventListener("focus", refreshOnFocus);
     };
@@ -56,7 +59,7 @@ export default function FooterAdminAccess() {
   return (
     <Link
       href={signedIn ? "/admin" : "/login"}
-      className={`inline-flex min-h-11 min-w-11 items-center justify-center rounded-xl border border-stone-800 text-stone-400 transition-colors hover:border-teal-700 hover:bg-stone-900 hover:text-teal-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500`}
+      className={`inline-flex min-h-11 min-w-11 items-center justify-center rounded-xl border border-[#DCE8E3] bg-white text-[#4B5D59] transition-colors hover:border-[#B8D5CC] hover:bg-[#F4F9F7] hover:text-[#1C7A6C] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1C7A6C]`}
       aria-label={signedIn ? "Ir al panel de administración" : "Acceso administrativo"}
       title={signedIn ? "Volver al panel" : "Acceso privado"}
       rel="nofollow"

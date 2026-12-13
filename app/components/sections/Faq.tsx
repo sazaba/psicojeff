@@ -144,7 +144,7 @@ export default function FAQ() {
             href="https://wa.link/2x3i8s"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block px-8 py-3.5 rounded-full bg-stone-800 text-white font-bold hover:bg-stone-700 transition-colors shadow-md"
+            className="inline-block px-8 py-3.5 rounded-full bg-[#1C7A6C] !text-white hover:!text-white visited:!text-white font-bold hover:bg-[#156357] transition-colors shadow-md"
           >
             Consultar disponibilidad
           </a>

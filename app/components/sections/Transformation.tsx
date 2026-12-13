@@ -47,8 +47,8 @@ const pillars = [
     subtitle: "Claridad & Valores",
     icon: <FocusIcon />,
     description: "Dejamos de lado las distracciones y preocupaciones que te alejan de tus objetivos. Logras claridad sobre tu norte y cómo avanzar en función de tus valores.",
-    color: "bg-teal-900/40 border-teal-800 text-teal-100", 
-    gradient: "from-teal-900 to-stone-900"
+    color: "bg-[#EAF4F1] border-[#D2E5DF] text-[#1F2E2B]", 
+    gradient: "from-[#EDF6F3] to-[#FAF7F2]"
   },
   {
     id: "center",
@@ -56,8 +56,8 @@ const pillars = [
     subtitle: "Presencia & Gestión",
     icon: <CenterIcon />,
     description: "Desarrollamos herramientas para gestionar tus emociones y pensamientos sin que te controlen. Aprendes a no perderte en la reactividad o el caos interno.",
-    color: "bg-purple-900/40 border-purple-800 text-purple-100",
-    gradient: "from-purple-900 to-stone-900"
+    color: "bg-[#EAF4F1] border-[#D2E5DF] text-[#1F2E2B]",
+    gradient: "from-[#EDF6F3] to-[#FAF7F2]"
   },
   {
     id: "calm",
@@ -65,8 +65,8 @@ const pillars = [
     subtitle: "Estabilidad & Confianza",
     icon: <CalmIcon />,
     description: "Logrando una sensación de estabilidad que te permita tomar mejores decisiones y actuar con confianza real, no desde el miedo o la urgencia.",
-    color: "bg-cyan-900/40 border-cyan-800 text-cyan-100",
-    gradient: "from-cyan-900 to-stone-900"
+    color: "bg-[#EAF4F1] border-[#D2E5DF] text-[#1F2E2B]",
+    gradient: "from-[#EDF6F3] to-[#FAF7F2]"
   }
 ];
 
@@ -85,20 +85,19 @@ export default function Transformation() {
   const [activePillar, setActivePillar] = useState<string | null>("center");
 
   return (
-    <section className="relative py-24 px-6 bg-stone-950 overflow-hidden text-stone-200">
+    <section className="relative py-24 px-6 bg-[#F4F9F7] border-t border-[#E2ECE8] overflow-hidden text-[#4B5D59]">
       
-      {/* FONDO ANIMADO DARK MODE */}
+      {/* FONDO ANIMADO SUAVE */}
       <div className="absolute inset-0 pointer-events-none">
           <motion.div 
              animate={nebulaAnimation}
-             className="absolute top-0 left-0 w-[600px] h-[600px] bg-teal-900/20 rounded-full blur-[120px]"
+             className="absolute top-0 left-0 w-[600px] h-[600px] bg-[#1C7A6C]/10 rounded-full blur-[120px]"
           />
           <motion.div 
              animate={nebulaAnimation}
              transition={{ duration: 10, repeat: Infinity, ease: "easeInOut", delay: 5 }}
-             className="absolute bottom-0 right-0 w-[500px] h-[500px] bg-purple-900/20 rounded-full blur-[120px]"
+             className="absolute bottom-0 right-0 w-[500px] h-[500px] bg-[#E9A85B]/15 rounded-full blur-[120px]"
           />
-          <div className="absolute inset-0 opacity-[0.05] bg-[url('https://www.transparenttextures.com/patterns/stardust.png')]" />
       </div>
 
       <div className="max-w-7xl mx-auto w-full relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
@@ -112,8 +111,8 @@ export default function Transformation() {
                     viewport={{ once: true }}
                     className="flex items-center gap-3 mb-6"
                 >
-                    <Sparkles size={16} className="text-teal-400" />
-                    <span className="text-teal-400 font-bold tracking-[0.2em] text-xs uppercase">
+                    <Sparkles size={16} className="text-[#1C7A6C]" />
+                    <span className="text-[#1C7A6C] font-bold tracking-[0.2em] text-xs uppercase">
                         Resultados Tangibles
                     </span>
                 </motion.div>
@@ -122,9 +121,9 @@ export default function Transformation() {
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
-                    className="text-4xl md:text-5xl lg:text-6xl font-serif text-white mb-6 leading-tight"
+                    className="text-4xl md:text-5xl lg:text-6xl font-serif text-[#1F2E2B] mb-6 leading-tight"
                 >
-                    Calma <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-200 to-cyan-400">Vitalizada</span>
+                    Calma <span className="text-[#1C7A6C]">Vitalizada</span>
                 </motion.h2>
                 
                 <motion.p
@@ -132,14 +131,14 @@ export default function Transformation() {
                     whileInView={{ opacity: 1 }}
                     viewport={{ once: true }}
                     transition={{ delay: 0.2 }}
-                    className="text-stone-400 text-lg leading-relaxed max-w-lg"
+                    className="text-[#4B5D59] text-lg leading-relaxed max-w-lg"
                 >
-                    Cuando mis pacientes describen cómo se sienten después de cada sesión, tres palabras se repiten: <span className="text-white font-medium italic">enfocados, centrados y tranquilos.</span>
+                    Cuando mis pacientes describen cómo se sienten después de cada sesión, tres palabras se repiten: <span className="text-[#1F2E2B] font-medium italic">enfocados, centrados y tranquilos.</span>
                 </motion.p>
             </div>
 
             <motion.div 
-                className="relative rounded-3xl overflow-hidden border border-white/10 shadow-2xl shadow-black/40 group aspect-video lg:aspect-[4/3] bg-gradient-to-br from-[#E8DCCA] via-[#D6C0B0] to-[#BFA08E]"
+                className="relative rounded-3xl overflow-hidden border border-[#DCE8E3] shadow-sm group aspect-video lg:aspect-[4/3] bg-gradient-to-br from-[#E8DCCA] via-[#D6C0B0] to-[#BFA08E]"
                 initial={{ opacity: 0, scale: 0.95 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
@@ -151,10 +150,10 @@ export default function Transformation() {
                     fill
                     className="object-cover transition-transform duration-700 group-hover:scale-105 opacity-100"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-stone-900/90 via-stone-900/10 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-stone-900/75 via-stone-900/15 to-transparent" />
                 <div className="absolute bottom-6 left-6 right-6 z-10">
                     <p className="text-white font-serif text-xl md:text-2xl leading-snug drop-shadow-md">
-                        "No es solo alivio momentáneo. Es arquitectura interna para la vida."
+                        &ldquo;No es solo alivio momentáneo. Es arquitectura interna para la vida.&rdquo;
                     </p>
                 </div>
             </motion.div>
@@ -173,29 +172,29 @@ export default function Transformation() {
                         onHoverStart={() => setActivePillar(pillar.id)}
                         className={`relative rounded-3xl overflow-hidden cursor-pointer border transition-all duration-500 ease-out
                             ${isActive 
-                                ? `lg:flex-[3] ${pillar.color} shadow-lg shadow-teal-900/10` // En móvil eliminamos el flex-[3]
-                                : 'lg:flex-[1] bg-stone-900/50 border-stone-800 hover:bg-stone-800/80'}
+                                ? `lg:flex-[3] ${pillar.color} shadow-sm` // En móvil eliminamos el flex-[3]
+                                : 'lg:flex-[1] bg-white border-[#DCE8E3] hover:border-[#B8D5CC] hover:bg-[#FAF7F2] shadow-sm'}
                             flex flex-col w-full
                         `}
                     >
                         {/* Gradiente de Fondo */}
-                        <div className={`absolute inset-0 bg-gradient-to-br ${pillar.gradient} opacity-0 transition-opacity duration-500 ${isActive ? 'opacity-20' : ''}`} />
+                        <div className={`absolute inset-0 bg-gradient-to-br ${pillar.gradient} opacity-0 transition-opacity duration-500 ${isActive ? 'opacity-60' : ''}`} />
 
                         {/* Cabecera de la Card */}
                         <div className="relative z-10 p-6 md:p-8 flex flex-row items-center gap-6 h-full min-h-[100px] lg:min-h-0">
                              
                              <div className="flex items-center gap-4 min-w-max">
-                                 <div className={`p-3 rounded-2xl bg-white/10 backdrop-blur-md transition-transform duration-500 ${isActive ? 'scale-110 text-white' : 'scale-100 text-stone-500'}`}>
+                                 <div className={`p-3 rounded-2xl bg-white border border-[#DCE8E3] transition-transform duration-500 ${isActive ? 'scale-110 text-[#1C7A6C]' : 'scale-100 text-[#4B5D59]'}`}>
                                      {pillar.icon}
                                  </div>
                                  
-                                 <h3 className={`font-serif text-xl md:text-2xl transition-colors duration-300 ${isActive ? 'text-white' : 'text-stone-500'}`}>
+                                 <h3 className={`font-serif text-xl md:text-2xl transition-colors duration-300 ${isActive ? 'text-[#1F2E2B]' : 'text-[#4B5D59]'}`}>
                                      {pillar.title}
                                  </h3>
                              </div>
 
                              {!isActive && (
-                                 <div className="ml-auto text-stone-600">
+                                 <div className="ml-auto text-[#1C7A6C]">
                                      <ArrowRight size={20} />
                                  </div>
                              )}
@@ -208,12 +207,12 @@ export default function Transformation() {
                                         animate={{ opacity: 1, x: 0 }}
                                         exit={{ opacity: 0, x: 10 }}
                                         transition={{ duration: 0.4, delay: 0.1 }}
-                                        className="hidden lg:block pl-6 border-l border-white/10 ml-4"
+                                        className="hidden lg:block pl-6 border-l border-[#D2E5DF] ml-4"
                                     >
-                                        <h4 className="text-xs font-bold uppercase tracking-widest text-white/60 mb-2">
+                                        <h4 className="text-xs font-bold uppercase tracking-widest text-[#1C7A6C] mb-2">
                                             {pillar.subtitle}
                                         </h4>
-                                        <p className="text-lg text-stone-200 leading-relaxed font-light">
+                                        <p className="text-lg text-[#4B5D59] leading-relaxed font-normal">
                                             {pillar.description}
                                         </p>
                                     </motion.div>
@@ -233,10 +232,10 @@ export default function Transformation() {
                                     transition={{ duration: 0.3, ease: "easeOut" }}
                                     className="lg:hidden px-6 pb-6 pt-0 relative z-10"
                                 >
-                                     <h4 className="text-xs font-bold uppercase tracking-widest text-white/60 mb-2 block">
+                                     <h4 className="text-xs font-bold uppercase tracking-widest text-[#1C7A6C] mb-2 block">
                                             {pillar.subtitle}
                                      </h4>
-                                     <p className="text-stone-300 leading-relaxed text-sm">
+                                     <p className="text-[#4B5D59] leading-relaxed text-sm">
                                          {pillar.description}
                                      </p>
                                 </motion.div>

@@ -104,20 +104,20 @@ export default function TargetAudience() {
               key={card.title}
               className={`rounded-3xl p-7 md:p-8 min-h-[245px] flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1 ${
                 card.primary
-                  ? "md:col-span-2 bg-teal-900 text-white shadow-xl shadow-teal-900/15"
-                  : "bg-white border border-stone-100 text-stone-800 shadow-sm"
+                  ? "md:col-span-2 bg-gradient-to-br from-[#EDF6F3] to-[#FAF7F2] border border-[#D2E5DF] text-[#1F2E2B] shadow-sm"
+                  : "bg-white border border-[#DCE8E3] text-[#1F2E2B] shadow-sm"
               }`}
             >
-              <div className={`w-16 h-12 ${card.primary ? "text-teal-200" : "text-teal-600"}`}>
+              <div className={`w-16 h-12 ${card.primary ? "text-[#1C7A6C]" : "text-[#1C7A6C]"}`}>
                 <AnimatedLineIcon delayMs={(index % 3) * 75} className="w-full h-full">
                   <CardIcon index={index} primary={card.primary} />
                 </AnimatedLineIcon>
               </div>
               <div className="mt-8">
-                <h3 className={`text-xl font-bold font-serif mb-3 ${card.primary ? "text-white" : "text-stone-800"}`}>
+                <h3 className="text-xl font-bold font-serif mb-3 text-[#1F2E2B]">
                   {card.title}
                 </h3>
-                <p className={`text-sm leading-relaxed ${card.primary ? "text-teal-100" : "text-stone-600"}`}>
+                <p className="text-sm leading-relaxed text-[#4B5D59]">
                   {card.description}
                 </p>
               </div>
