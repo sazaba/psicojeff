@@ -26,7 +26,7 @@ export default function HomeOnlineCities({ showExploreLink = true }: HomeOnlineC
             Atención online para adultos en Pereira, Armenia, Medellín, Bogotá, Cali y otras ciudades de Colombia. El consultorio presencial de Jefferson está en Manizales.
           </p>
         </div>
-        <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+        <div className="mx-auto mt-10 grid max-w-md grid-cols-1 gap-4">
           {ONLINE_CITY_ROUTES.map((city, index) => (
               <Link
                 key={city.key}
@@ -74,7 +74,7 @@ export default function HomeOnlineCities({ showExploreLink = true }: HomeOnlineC
           </div>
         ) : (
           <p className="mx-auto mt-8 max-w-2xl text-center text-sm leading-7 text-stone-600">
-            La modalidad online se ofrece desde estas y otras ciudades de Colombia. Los horarios, condiciones y pertinencia del acompañamiento se revisan de manera individual.
+            La modalidad online se ofrece desde Pereira y otras ciudades de Colombia. Los horarios, condiciones y pertinencia del acompañamiento se revisan de manera individual.
           </p>
         )}
         <p className="mx-auto mt-6 max-w-2xl text-center text-xs leading-6 text-stone-500">

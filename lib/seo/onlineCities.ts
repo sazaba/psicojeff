@@ -1,5 +1,5 @@
 export interface OnlineCityRoute {
-  key: "pereira" | "cali";
+  key: "pereira";
   name: string;
   department: string;
   path: string;
@@ -11,11 +11,5 @@ export const ONLINE_CITY_ROUTES: readonly OnlineCityRoute[] = [
     name: "Pereira",
     department: "Risaralda",
     path: "/psicologo-online-pereira",
-  },
-  {
-    key: "cali",
-    name: "Cali",
-    department: "Valle del Cauca",
-    path: "/psicologo-online-cali",
   },
 ] as const;

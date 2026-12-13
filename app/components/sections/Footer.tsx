@@ -4,7 +4,7 @@ import AnimatedLineIcon from "@/app/components/ui/AnimatedLineIcon";
 import FooterAdminAccess from "@/app/components/sections/FooterAdminAccess";
 import { ONLINE_CITY_ROUTES } from "@/lib/seo/onlineCities";
 
-const footerCityOrder = ["pereira", "cali"] as const;
+const footerCityOrder = ["pereira"] as const;
 const footerCityLinks = footerCityOrder
   .map((key) => ONLINE_CITY_ROUTES.find((city) => city.key === key))
   .filter((city): city is (typeof ONLINE_CITY_ROUTES)[number] => Boolean(city));
@@ -99,7 +99,7 @@ export default function Footer() {
                         ,{" "}
                       </span>
                     ))}
-                    Armenia, Bogotá, Medellín, Barranquilla, Bucaramanga y otras ciudades del país.
+                    Armenia, Bogotá, Medellín, Cali, Barranquilla, Bucaramanga y otras ciudades del país.
                   </p>
                   <p className="mt-2 text-sm leading-6 text-[#4B5D59]">
                     Atención presencial únicamente en Manizales. En las demás

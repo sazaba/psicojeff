@@ -74,6 +74,11 @@ const nextConfig: NextConfig = {
         destination: "/psicoterapia-online",
         statusCode: 301,
       },
+      {
+        source: "/psicologo-online-cali",
+        destination: "/psicoterapia-online",
+        statusCode: 301,
+      },
     ];
   },
   async headers() {
