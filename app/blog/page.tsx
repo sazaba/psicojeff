@@ -122,7 +122,7 @@ export default async function BlogIndex() {
                 Jefferson Bastidas Mejía
               </p>
               <p className="mt-0.5 text-xs leading-5 text-stone-500">
-                Psicólogo clínico · Terapias contextuales (ACT y DBT)
+                Psicólogo · Terapias contextuales (ACT y DBT)
               </p>
             </div>
           </Link>
