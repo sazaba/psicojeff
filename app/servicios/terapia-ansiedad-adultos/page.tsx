@@ -60,7 +60,7 @@ const faqs = [
   {
     question: "¿Cuál es el valor de la sesión?",
     answer:
-      "La sesión individual (de 90 a 120 minutos) tiene un valor de $100.000 COP. También está disponible un paquete de 5 sesiones por $350.000 COP con pago anticipado, ideal para dar continuidad al proceso.",
+      "La sesión individual (de 90 a 120 minutos) tiene un valor de $100.000 COP.",
   },
   {
     question: "¿Puedo iniciar psicoterapia si ya estoy tomando medicación psiquiátrica?",
