@@ -23,7 +23,7 @@ export default function HomeOnlineCities({ showExploreLink = true }: HomeOnlineC
             Psicoterapia virtual desde tu ciudad
           </h2>
           <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-stone-600 sm:text-lg sm:leading-8">
-            Atención online para adultos en Pereira, Chinchiná, La Dorada, Armenia, Medellín, Bogotá, Cali y otras ciudades de Colombia. El consultorio presencial de Jefferson está en Manizales.
+            Atención online para adultos en Pereira, Chinchiná, La Dorada, Armenia, Medellín, Bogotá, Cali, Barranquilla, Bucaramanga y otras ciudades de Colombia. El consultorio presencial de Jefferson está en Manizales.
           </p>
         </div>
         <div className="mx-auto mt-10 grid max-w-md grid-cols-1 gap-4">

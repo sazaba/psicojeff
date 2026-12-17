@@ -59,7 +59,7 @@ export default function PsicoterapiaOnlinePage() {
         {
           heading: "Psicoterapia por videollamada en toda Colombia y el exterior",
           paragraphs: [
-            "El servicio de psicoterapia online está dirigido a personas adultas en todo el territorio colombiano y a colombianos que residen en el exterior. La atención presencial existe únicamente en Manizales; para el resto del país y fuera de Colombia el acompañamiento se realiza exclusivamente por videollamada.",
+            "El servicio de psicoterapia online está dirigido a personas adultas en todo el territorio colombiano —incluidas ciudades como Bogotá, Medellín, Cali, Barranquilla y Bucaramanga— y a colombianos que residen en el exterior. La atención presencial existe únicamente en Manizales; para el resto del país y fuera de Colombia el acompañamiento se realiza exclusivamente por videollamada.",
             "Si buscas información específica para consultar desde Pereira, puedes revisar la página dedicada incluida en esta misma página. La disponibilidad y la pertinencia clínica de cada proceso se confirman siempre antes de agendar.",
           ],
         },
