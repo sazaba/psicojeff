@@ -159,7 +159,7 @@ export default function Location() {
                   Psicoterapia virtual desde cualquier ciudad
                 </h3>
                 <p className="mt-3 text-sm md:text-base text-stone-600 leading-relaxed">
-                  Atención psicológica por videollamada para adultos desde Bogotá, Medellín, Cali, Pereira, Armenia y cualquier otra ciudad de Colombia o el exterior.
+                  Atención psicológica por videollamada para adultos desde Bogotá, Medellín, Cali, Pereira, Armenia (Quindío) y cualquier otra ciudad de Colombia o el exterior.
                 </p>
                 <p className="mt-2 inline-flex items-center gap-2 text-xs font-medium text-stone-500">
                   <AnimatedLineIcon delayMs={80}>

@@ -99,7 +99,7 @@ export default function Footer() {
                         ,{" "}
                       </span>
                     ))}
-                    Armenia, Bogotá, Medellín, Cali, Barranquilla, Bucaramanga y otras ciudades del país.
+                    Armenia (Quindío), Bogotá, Medellín, Cali, Barranquilla, Bucaramanga y otras ciudades del país.
                   </p>
                   <p className="mt-2 text-sm leading-6 text-[#4B5D59]">
                     Atención presencial únicamente en Manizales. En las demás

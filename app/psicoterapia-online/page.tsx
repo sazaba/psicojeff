@@ -66,7 +66,7 @@ export default function PsicoterapiaOnlinePage() {
         {
           heading: "Psicoterapia online en el Eje Cafetero: Caldas, Risaralda y Quindío",
           paragraphs: [
-            "Jefferson ofrece psicoterapia online para adultos del Eje Cafetero, incluidas personas que viven en Pereira, Armenia, Manizales, Chinchiná, La Dorada y otros municipios de Caldas, Risaralda y Quindío. La videollamada permite solicitar acompañamiento sin desplazamientos intermunicipales.",
+            "Jefferson ofrece psicoterapia online para adultos del Eje Cafetero, incluidas personas que viven en Pereira, Armenia (Quindío), Manizales, Chinchiná, La Dorada y otros municipios de Caldas, Risaralda y Quindío. La videollamada permite solicitar acompañamiento sin desplazamientos intermunicipales.",
             "El vínculo con esta región forma parte de la identidad profesional del sitio, pero cada proceso se orienta por la historia particular de quien consulta. Vivir en una ciudad u otra no determina automáticamente el motivo de consulta ni las necesidades terapéuticas.",
           ],
         },
