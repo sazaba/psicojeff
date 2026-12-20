@@ -1,3 +1,4 @@
+import Link from "next/link";
 import SeoPillarPage from "@/app/components/seo/SeoPillarPage";
 import { buildSeoMetadata } from "@/lib/seo/metadata";
 
@@ -88,7 +89,16 @@ export default function PsicoterapiaOnlinePage() {
           heading: "¿Qué necesitas para una sesión de terapia online?",
           paragraphs: [
             "Necesitas un dispositivo con cámara y micrófono, conexión estable a internet y un lugar privado en el que puedas conversar sin interrupciones. Las condiciones de confidencialidad, el manejo de información y los límites de la atención se aclaran antes de comenzar.",
-            "No todas las situaciones clínicas son adecuadas para una modalidad exclusivamente virtual. La pertinencia del servicio se evalúa de forma individual y, cuando corresponda, se orienta sobre otras alternativas de atención.",
+            <>
+              No todas las situaciones clínicas son adecuadas para una modalidad exclusivamente virtual. La pertinencia del servicio se evalúa de forma individual y, cuando corresponda, se orienta sobre otras alternativas de atención. Si estás evaluando opciones antes de agendar, puedes revisar estos{" "}
+              <Link
+                href="/blog/como-elegir-un-psicologo-online-en-colombia-5-criterios-clinicos-para-evitar-improvisaciones"
+                className="text-teal-700 underline decoration-teal-700/40 underline-offset-4 hover:text-teal-800 transition-colors"
+              >
+                criterios clínicos para elegir un psicólogo online en Colombia
+              </Link>
+              .
+            </>,
           ],
         },
         {

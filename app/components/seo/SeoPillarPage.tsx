@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import Link from "next/link";
 import Image, { type StaticImageData } from "next/image";
 import Navbar from "@/app/components/ui/Navbar";
@@ -10,7 +11,7 @@ import { getGlossaryTerm } from "@/lib/seo/glossary";
 
 export interface SeoSection {
   heading: string;
-  paragraphs: string[];
+  paragraphs: ReactNode[];
   bullets?: string[];
 }
 
@@ -282,8 +283,8 @@ export default function SeoPillarPage({
                     {section.heading}
                   </h2>
                   <div className="space-y-4 text-base md:text-lg leading-8 text-stone-600">
-                    {section.paragraphs.map((paragraph) => (
-                      <p key={paragraph}>{paragraph}</p>
+                    {section.paragraphs.map((paragraph, index) => (
+                      <p key={`${section.heading}-${index}`}>{paragraph}</p>
                     ))}
                   </div>
                   {section.bullets && section.bullets.length > 0 && (

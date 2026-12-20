@@ -341,6 +341,18 @@ export default async function BlogPostPage({ params }: { params: Params }) {
 
           <div className="safe-content relative z-20" dangerouslySetInnerHTML={{ __html: cleanContent }} />
 
+          {post.slug === "peligros-pseudoterapias" && (
+            <div className="safe-content relative z-20">
+              <p>
+                Si estás considerando iniciar un proceso por videollamada y quieres evitar propuestas sin respaldo, puedes consultar estos{" "}
+                <Link href="/blog/como-elegir-un-psicologo-online-en-colombia-5-criterios-clinicos-para-evitar-improvisaciones">
+                  criterios clínicos para elegir un psicólogo online en Colombia
+                </Link>
+                .
+              </p>
+            </div>
+          )}
+
           {glossaryMatches.length > 0 && (
             <section className="mt-14 rounded-3xl border border-teal-100 bg-teal-50/40 p-7 md:p-8">
               <span className="text-xs font-bold uppercase tracking-[0.18em] text-teal-700">
