@@ -82,7 +82,16 @@ export default function PsicoterapiaOnlinePage() {
           heading: "Psicoterapia en español para personas del Eje Cafetero que emigraron",
           paragraphs: [
             "Quienes han emigrado desde el Eje Cafetero pueden atravesar cambios en sus relaciones, rutinas, sentido de pertenencia y adaptación. Para algunas personas, hablar en español con un profesional familiarizado con su contexto cultural es un aspecto importante al buscar acompañamiento.",
-            "Si resides fuera de Colombia, puedes consultar si es posible recibir atención virtual en tu caso. Antes de iniciar es necesario revisar las condiciones profesionales y normativas aplicables según el país en el que te encuentres; la disponibilidad internacional no se presume.",
+            <>
+              Si resides fuera de Colombia, puedes consultar si es posible recibir atención virtual en tu caso. Antes de iniciar es necesario revisar las condiciones profesionales y normativas aplicables según el país en el que te encuentres; la disponibilidad internacional no se presume. Para orientarte mejor antes de consultar, puedes revisar esta{" "}
+              <Link
+                href="/blog/como-elegir-un-psicologo-online-en-espanol-si-vives-en-ee-uu-o-europa"
+                className="text-teal-700 underline decoration-teal-700/40 underline-offset-4 hover:text-teal-800 transition-colors"
+              >
+                guía para elegir un psicólogo online en español desde EE. UU. o Europa
+              </Link>
+              .
+            </>,
           ],
         },
         {

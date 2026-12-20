@@ -353,6 +353,18 @@ export default async function BlogPostPage({ params }: { params: Params }) {
             </div>
           )}
 
+          {post.slug === "duelo-migratorio-fases-sintomas-y-como-transitarlo-sin-culpa-en-el-exterior" && (
+            <div className="safe-content relative z-20">
+              <p>
+                Si estás atravesando este proceso fuera de tu país y consideras buscar acompañamiento profesional en tu idioma, puedes consultar esta{" "}
+                <Link href="/blog/como-elegir-un-psicologo-online-en-espanol-si-vives-en-ee-uu-o-europa">
+                  guía para elegir un psicólogo online en español desde EE. UU. o Europa
+                </Link>
+                .
+              </p>
+            </div>
+          )}
+
           {glossaryMatches.length > 0 && (
             <section className="mt-14 rounded-3xl border border-teal-100 bg-teal-50/40 p-7 md:p-8">
               <span className="text-xs font-bold uppercase tracking-[0.18em] text-teal-700">
