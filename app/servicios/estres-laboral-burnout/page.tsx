@@ -8,7 +8,7 @@ const CANONICAL_PATH = "/servicios/estres-laboral-burnout";
 const CANONICAL_URL = `${SITE_URL}${CANONICAL_PATH}`;
 const PAGE_TITLE = "Terapia para Estrés Laboral y Burnout | Psicólogo Online";
 const PAGE_DESCRIPTION =
-  "Psicoterapia individual para agotamiento crónico y síndrome de burnout. Enfoque clínico ACT/DBT y experiencia en Salud Ocupacional. Sesiones de 90 a 120 min.";
+  "Psicoterapia individual para agotamiento crónico y síndrome de burnout. Enfoque clínico ACT/DBT y experiencia en Salud Ocupacional. Sesiones de 60 a 90 min.";
 
 const WHATSAPP_HREF =
   "https://api.whatsapp.com/send?phone=573143903651&text=Hola%20Jefferson%2C%20me%20gustar%C3%ADa%20consultar%20disponibilidad%20para%20iniciar%20psicoterapia%20por%20estr%C3%A9s%20laboral%20y%20s%C3%ADndrome%20de%20burnout.";
@@ -62,7 +62,7 @@ const faqs = [
   {
     question: "¿Cuál es la duración y el costo de las sesiones?",
     answer:
-      "Cada sesión dura entre 90 y 120 minutos. El valor de la sesión individual es de $100.000 COP, o puedes optar por un paquete anticipado de 5 sesiones por $350.000 COP.",
+      "Cada sesión dura de 60 a 90 minutos. El valor de la sesión individual es de $100.000 COP, o puedes optar por un paquete anticipado de 5 sesiones por $350.000 COP.",
   },
   {
     question:
@@ -190,13 +190,13 @@ export default function EstresLaboralBurnoutPage() {
 
       <section>
         <h2 className="font-serif text-3xl font-semibold leading-tight text-stone-950 md:text-4xl">
-          Sesiones de 90 a 120 minutos: espacio real para analizar y decidir
+          Sesiones de 60 a 90 minutos: espacio real para analizar y decidir
         </h2>
         <p className="mt-5 text-base leading-8 text-stone-600 md:text-lg">
           Un cuadro de desgaste profesional complejo involucra factores
           emocionales, conductuales y decisiones laborales de alto impacto (como
           renegociar condiciones o evaluar un cambio de trabajo). Las sesiones de
-          90 a 120 minutos permiten ir más allá del desahogo puntual para diseñar
+          60 a 90 minutos permiten ir más allá del desahogo puntual para diseñar
           estrategias prácticas que puedas aplicar desde la misma semana en tu
           entorno laboral.
         </p>

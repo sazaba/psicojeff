@@ -6,7 +6,7 @@ const CANONICAL_PATH = "/psicologo-online-pereira";
 const CANONICAL_URL = `${SITE_URL}${CANONICAL_PATH}`;
 const PAGE_TITLE = "Psicólogo online en Pereira | Continuidad clínica ACT y DBT";
 const PAGE_DESCRIPTION =
-  "Sostén tu proceso terapéutico en Pereira con sesiones online desde Manizales: 90 a 120 min, enfoque ACT y DBT para adultos y tarifa de $100.000 COP.";
+  "Sostén tu proceso terapéutico en Pereira con sesiones online desde Manizales: 60 a 90 min, enfoque ACT y DBT para adultos y tarifa de $100.000 COP.";
 
 const WHATSAPP_HREF =
   "https://api.whatsapp.com/send?phone=573143903651&text=Hola%20Jefferson%2C%20vivo%20en%20Pereira%20y%20quiero%20consultar%20horarios%20para%20psicoterapia%20individual%20online.";
@@ -54,7 +54,7 @@ export default function PsicologoOnlinePereiraPage() {
       eyebrow="Atención virtual para Pereira · Atendida desde Manizales"
       serviceName="Psicoterapia individual online para adultos en Pereira"
       serviceType="Psicoterapia individual virtual con enfoque ACT y DBT"
-      serviceDescription="Servicio de psicoterapia individual 100 % online dirigido a adultos en Pereira que buscan continuidad terapéutica y claridad práctica. Atendido desde Manizales mediante terapias de tercera generación (ACT y DBT) en sesiones de 90 a 120 minutos con tarifa de $100.000 COP."
+      serviceDescription="Servicio de psicoterapia individual 100 % online dirigido a adultos en Pereira que buscan continuidad terapéutica y claridad práctica. Atendido desde Manizales mediante terapias de tercera generación (ACT y DBT) en sesiones de 60 a 90 minutos con tarifa de $100.000 COP."
       h1="Psicólogo online en Pereira: continuidad terapéutica y claridad práctica"
       subtitle="Psicoterapia individual por videollamada para adultos con agendas exigentes que necesitan sostener un proceso clínico sin interrupciones."
       introParagraphs={[
@@ -62,7 +62,7 @@ export default function PsicologoOnlinePereiraPage() {
         "Ofrezco psicoterapia individual exclusivamente para adultos comprometidos con su proceso, con atención 100 % online para Pereira desde mi práctica clínica en Manizales. El trabajo se apoya en terapias de tercera generación —Terapia de Aceptación y Compromiso (ACT) y habilidades de Terapia Dialéctico Conductual (DBT)— con el propósito de cultivar flexibilidad psicológica y acciones coherentes con tus valores.",
       ]}
       heroCtaLabel="Consultar horarios para Pereira"
-      heroMetaNote="100 % online desde Manizales · Sesiones de 90 a 120 min · $100.000 COP"
+      heroMetaNote="100 % online desde Manizales · Sesiones de 60 a 90 min · $100.000 COP"
       photoAlt="Jefferson Bastidas Mejía, psicólogo online que atiende adultos en Pereira desde Manizales"
       whatsappHref={WHATSAPP_HREF}
       focusSection={{
@@ -109,7 +109,7 @@ export default function PsicologoOnlinePereiraPage() {
         heading: "Transparencia sobre la modalidad y condiciones del proceso",
         paragraphs: [
           "Es importante ser directo desde el primer contacto: mi consultorio presencial funciona exclusivamente en Manizales y no tengo sede física en Pereira. Toda consulta para residentes en Pereira se realiza 100 % online por videollamada privada.",
-          "Cada sesión individual tiene una duración de 90 a 120 minutos y una tarifa de $100.000 COP. Este bloque amplio evita cortes abruptos, permite profundizar en el motivo de consulta y deja tiempo suficiente para acordar pasos prácticos antes de cerrar.",
+          "Cada sesión individual tiene una duración de 60 a 90 minutos y una tarifa de $100.000 COP. Este bloque amplio evita cortes abruptos, permite profundizar en el motivo de consulta y deja tiempo suficiente para acordar pasos prácticos antes de cerrar.",
         ],
         details: [
           {
@@ -129,7 +129,7 @@ export default function PsicologoOnlinePereiraPage() {
           },
           {
             label: "Duración y tarifa",
-            value: "Entre 90 y 120 minutos por encuentro · $100.000 COP por sesión.",
+            value: "De 60 a 90 minutos por encuentro · $100.000 COP por sesión.",
           },
         ],
       }}
@@ -141,7 +141,7 @@ export default function PsicologoOnlinePereiraPage() {
             "Toda consulta para residentes en Pereira se desarrolla 100 % online por videollamada desde Manizales, con agenda estable y seguimiento estructurado sin necesidad de traslados.",
         },
         {
-          question: "¿Cómo se aprovecha una sesión de 90 a 120 minutos dentro de una agenda exigente?",
+          question: "¿Cómo se aprovecha una sesión de 60 a 90 minutos dentro de una agenda exigente?",
           answer:
             "Al eliminar los desplazamientos, el tiempo invertido se dedica por completo al trabajo clínico. Un bloque amplio permite profundizar en el motivo de consulta, practicar herramientas en vivo y cerrar con acuerdos claros sin interrumpir el proceso a mitad de sesión.",
         },

@@ -8,7 +8,7 @@ const CANONICAL_PATH = "/servicios/terapia-ansiedad-adultos";
 const CANONICAL_URL = `${SITE_URL}${CANONICAL_PATH}`;
 const PAGE_TITLE = "Terapia para la Ansiedad en Adultos | Enfoque ACT Online";
 const PAGE_DESCRIPTION =
-  "Psicoterapia individual online para adultos con ansiedad y rumiación. Enfoque ACT y DBT en sesiones de 90 a 120 min. Atención en Colombia, exterior y Manizales.";
+  "Psicoterapia individual online para adultos con ansiedad y rumiación. Enfoque ACT y DBT en sesiones de 60 a 90 min. Atención en Colombia, exterior y Manizales.";
 
 const WHATSAPP_HREF =
   "https://api.whatsapp.com/send?phone=573143903651&text=Hola%20Jefferson%2C%20me%20gustar%C3%ADa%20consultar%20disponibilidad%20para%20iniciar%20terapia%20para%20la%20ansiedad%20en%20adultos.";
@@ -60,7 +60,7 @@ const faqs = [
   {
     question: "¿Cuál es el valor de la sesión?",
     answer:
-      "La sesión individual (de 90 a 120 minutos) tiene un valor de $100.000 COP.",
+      "La sesión individual (de 60 a 90 minutos) tiene un valor de $100.000 COP.",
   },
   {
     question: "¿Puedo iniciar psicoterapia si ya estoy tomando medicación psiquiátrica?",
@@ -174,12 +174,12 @@ export default function TerapiaAnsiedadAdultosPage() {
 
           <div className="rounded-2xl border border-stone-200/80 bg-white p-6 shadow-sm md:p-7">
             <h3 className="font-serif text-xl font-semibold text-stone-900 md:text-2xl">
-              Sesiones de 90 a 120 minutos para trabajar con profundidad
+              Sesiones de 60 a 90 minutos para trabajar con profundidad
             </h3>
             <p className="mt-3 text-base leading-7 text-stone-600">
               Las sesiones estándar de 45 minutos suelen cortarse justo cuando el
               paciente logra identificar el núcleo del problema. Trabajar en
-              bloques de hora y media a dos horas permite realizar el análisis
+              bloques de entre 1 hora y 1 hora y media permite realizar el análisis
               funcional, practicar ejercicios experienciales dentro de la sesión
               y cerrar con acuerdos claros aplicables a tu semana.
             </p>
@@ -258,7 +258,7 @@ export default function TerapiaAnsiedadAdultosPage() {
             },
             {
               lead: "Duración por sesión:",
-              text: "Entre 90 y 120 minutos.",
+              text: "De 60 a 90 minutos.",
             },
           ]}
         />
