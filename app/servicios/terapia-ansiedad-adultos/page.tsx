@@ -60,7 +60,7 @@ const faqs = [
   {
     question: "¿Cuál es el valor de la sesión?",
     answer:
-      "La sesión individual (de 60 a 90 minutos) tiene un valor de $100.000 COP.",
+      "La sesión individual (de 60 a 90 minutos) tiene un valor de $110.000 COP.",
   },
   {
     question: "¿Puedo iniciar psicoterapia si ya estoy tomando medicación psiquiátrica?",

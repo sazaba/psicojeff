@@ -69,7 +69,7 @@ export default function OnlineConsultationCta() {
             </p>
 
             <p className="mt-5 font-serif text-[clamp(1.8rem,6.5vw,2.5rem)] font-bold leading-tight tracking-tight text-[#123b3b]">
-              $100.000 COP
+              $110.000 COP
             </p>
             <p className="mt-2 text-base font-medium text-stone-700">
               Tarifa publicada por sesión

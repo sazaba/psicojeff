@@ -108,7 +108,7 @@ export default async function Home() {
         name: "Consulta psicológica Jefferson Bastidas Mejía - Centro Médico Santa Elena",
         url: siteUrl,
         image: personImage,
-        priceRange: "$100.000 COP",
+        priceRange: "$110.000 COP",
         founder: { "@id": personId },
         address: {
           "@type": "PostalAddress",

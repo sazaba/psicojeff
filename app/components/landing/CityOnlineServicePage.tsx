@@ -147,7 +147,7 @@ export default function CityOnlineServicePage({
         },
         offers: {
           "@type": "Offer",
-          price: "100000",
+          price: "110000",
           priceCurrency: "COP",
           availability: "https://schema.org/InStock",
           url: canonicalUrl,

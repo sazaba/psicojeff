@@ -62,7 +62,7 @@ const faqs = [
   {
     question: "¿Cuál es la duración y el costo de las sesiones?",
     answer:
-      "Cada sesión dura de 60 a 90 minutos. El valor de la sesión individual es de $100.000 COP, o puedes optar por un paquete anticipado de 5 sesiones por $350.000 COP.",
+      "Cada sesión dura de 60 a 90 minutos. El valor de la sesión individual es de $110.000 COP, o puedes optar por un paquete anticipado de 5 sesiones por $350.000 COP.",
   },
   {
     question:

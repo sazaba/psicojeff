@@ -12,13 +12,13 @@ const faqData = [
     id: "costo",
     question: "¿Cuál es el valor de la consulta?",
     answerText:
-      "La consulta tiene un valor de 100.000 COP. Puedes confirmar las condiciones y medios de pago antes de agendar.",
+      "La consulta tiene un valor de $110.000 COP. Puedes confirmar las condiciones y medios de pago antes de agendar.",
     icon: Wallet,
     answer: (
       <div className="space-y-4">
         <div className="rounded-xl border border-stone-200 bg-stone-50/70 p-4 text-center">
           <p className="text-xs uppercase tracking-wide text-stone-500">Sesión individual</p>
-          <p className="mt-1 text-2xl font-bold text-stone-800">$100.000 COP</p>
+          <p className="mt-1 text-2xl font-bold text-stone-800">$110.000 COP</p>
         </div>
         <p className="text-sm text-stone-500">
           Los medios de pago y condiciones vigentes se confirman antes de agendar tu sesión.
