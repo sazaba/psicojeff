@@ -88,7 +88,7 @@ export default function PsicoterapiaOnlinePage() {
                 href="/blog/como-elegir-un-psicologo-online-en-espanol-si-vives-en-ee-uu-o-europa"
                 className="text-teal-700 underline decoration-teal-700/40 underline-offset-4 hover:text-teal-800 transition-colors"
               >
-                guía para elegir un psicólogo online en español desde EE. UU. o Europa
+                guía para elegir un psicólogo online en español desde Colombia, España, EE. UU. o el resto de Europa
               </Link>
               .
             </>,
